@@ -1,0 +1,12 @@
+{
+ "question_id": "cost-invisalign",
+ "question": "Invisalign cost in Bangalore",
+ "block": "cost",
+ "system": "chatgpt",
+ "run": 2,
+ "model": "gpt-5.6-luna",
+ "cost_usd": 0.013016,
+ "elapsed_s": 7.4,
+ "fetched_at": "2026-12-22T06:31:09.628299+00:00",
+ "answer_text": "In **Bangalore, genuine Invisalign treatment typically costs about ₹1.5 lakh–₹3.5 lakh**:\n\n- **Mild/minor corrections:** from **₹1,50,000**\n- **Moderate cases/full-arch or bite correction:** from **₹2,50,000**\n- **Complex cases:** from **₹3,50,000+** ([invisalign.in](https://www.invisalign.in/cost-page?utm_source=openai))\n\nLocal Bangalore providers publish ranges of roughly **₹1.2 lakh–₹3.5 lakh**, while some complex cases may go up to **₹4 lakh or more**. ([dantavinyas.in](https://dantavinyas.in/invisalign/?utm_source=openai))\n\nThe final quote depends on:\n\n- Number of trays and treatment duration\n- Crowding, gaps, overbite/underbite, or jaw-bite issues\n- Whether refinements are included\n- X-rays, scans, attachments, extractions, and retainers\n- The orthodontist/provider’s experience\n\n**Practical estimate:** For many adult cases in Bangalore, budget around **₹2–₹3 lakh**. Ask for a written quote confirming whether it includes scans, all refinement trays, follow-up visits, and retainers. Invisalign’s official India pricing is indicative; the treating provider determines the final cost. ([invisalign.in](https://www.invisalign.in/cost-page?utm_source=openai))"
+}

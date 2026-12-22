@@ -1,0 +1,655 @@
+{
+ "answers": 72,
+ "mentioned": 5,
+ "leaderboard": [
+  {
+   "name": "Apollo Dental",
+   "answers": 22,
+   "blocks": {
+    "ortho": 5,
+    "locality": 9,
+    "urgency": 3,
+    "service": 5
+   },
+   "systems": {
+    "gemini": 12,
+    "chatgpt": 10
+   },
+   "questions": [
+    "aligners-brookefield",
+    "best-brookefield",
+    "best-whitefield",
+    "braces-near-kundalahalli",
+    "clinic-beml",
+    "emergency-whitefield",
+    "implants-whitefield",
+    "ortho-marathahalli",
+    "smile-design-brookefield"
+   ]
+  },
+  {
+   "name": "Ivory Dental Solutions",
+   "answers": 12,
+   "blocks": {
+    "ortho": 5,
+    "locality": 3,
+    "service": 4
+   },
+   "systems": {
+    "chatgpt": 5,
+    "gemini": 7
+   },
+   "questions": [
+    "aligners-brookefield",
+    "best-kundalahalli",
+    "braces-near-kundalahalli",
+    "ortho-marathahalli",
+    "smile-design-brookefield"
+   ]
+  },
+  {
+   "name": "Partha Dental",
+   "answers": 11,
+   "blocks": {
+    "ortho": 5,
+    "locality": 2,
+    "service": 4
+   },
+   "systems": {
+    "chatgpt": 5,
+    "gemini": 6
+   },
+   "questions": [
+    "aligners-brookefield",
+    "best-brookefield",
+    "implants-whitefield",
+    "invisible-braces-city",
+    "smile-design-brookefield"
+   ]
+  },
+  {
+   "name": "Smaya's Dento Care",
+   "answers": 11,
+   "blocks": {
+    "locality": 1,
+    "urgency": 1,
+    "service": 5,
+    "ortho": 4
+   },
+   "systems": {
+    "chatgpt": 7,
+    "gemini": 4
+   },
+   "questions": [
+    "best-whitefield",
+    "emergency-whitefield",
+    "implants-whitefield",
+    "invisalign-provider-whitefield",
+    "invisible-braces-city",
+    "whitening-whitefield"
+   ]
+  },
+  {
+   "name": "Ivory Smiles Dental Clinic",
+   "answers": 11,
+   "blocks": {
+    "service": 8,
+    "ortho": 3
+   },
+   "systems": {
+    "chatgpt": 6,
+    "gemini": 5
+   },
+   "questions": [
+    "implants-whitefield",
+    "invisalign-provider-whitefield",
+    "whitening-whitefield"
+   ]
+  },
+  {
+   "name": "Clove Dental",
+   "answers": 10,
+   "blocks": {
+    "locality": 5,
+    "service": 2,
+    "ortho": 3
+   },
+   "systems": {
+    "gemini": 9,
+    "chatgpt": 1
+   },
+   "questions": [
+    "best-kundalahalli",
+    "best-whitefield",
+    "clinic-beml",
+    "implants-whitefield",
+    "invisible-braces-city",
+    "ortho-marathahalli",
+    "smile-design-brookefield"
+   ]
+  },
+  {
+   "name": "Dental Avenue",
+   "answers": 9,
+   "blocks": {
+    "ortho": 4,
+    "locality": 2,
+    "service": 3
+   },
+   "systems": {
+    "chatgpt": 3,
+    "gemini": 6
+   },
+   "questions": [
+    "aligners-brookefield",
+    "best-brookefield",
+    "smile-design-brookefield"
+   ]
+  },
+  {
+   "name": "toothsi / makeO",
+   "answers": 9,
+   "blocks": {
+    "ortho": 6,
+    "locality": 1,
+    "service": 2
+   },
+   "systems": {
+    "chatgpt": 2,
+    "gemini": 7
+   },
+   "questions": [
+    "aligners-brookefield",
+    "best-brookefield",
+    "invisible-braces-city",
+    "smile-design-brookefield"
+   ]
+  },
+  {
+   "name": "Manipal Hospitals",
+   "answers": 8,
+   "blocks": {
+    "locality": 2,
+    "urgency": 2,
+    "service": 3,
+    "ortho": 1
+   },
+   "systems": {
+    "gemini": 6,
+    "chatgpt": 2
+   },
+   "questions": [
+    "best-whitefield",
+    "emergency-whitefield",
+    "implants-whitefield",
+    "invisalign-provider-whitefield",
+    "whitening-whitefield"
+   ]
+  },
+  {
+   "name": "Dentalign",
+   "answers": 7,
+   "blocks": {
+    "locality": 4,
+    "ortho": 3
+   },
+   "systems": {
+    "chatgpt": 4,
+    "gemini": 3
+   },
+   "questions": [
+    "best-whitefield",
+    "ortho-whitefield"
+   ]
+  },
+  {
+   "name": "Imex Care Clinic",
+   "answers": 7,
+   "blocks": {
+    "locality": 4,
+    "ortho": 2,
+    "service": 1
+   },
+   "systems": {
+    "gemini": 3,
+    "chatgpt": 4
+   },
+   "questions": [
+    "best-whitefield",
+    "braces-near-kundalahalli",
+    "invisalign-provider-whitefield",
+    "kundalahalli-gate",
+    "whitening-whitefield"
+   ]
+  },
+  {
+   "name": "Self",
+   "answers": 6,
+   "blocks": {
+    "ortho": 2,
+    "cost": 4
+   },
+   "systems": {
+    "gemini": 4,
+    "chatgpt": 2
+   },
+   "questions": [
+    "braces-near-kundalahalli",
+    "cost-braces"
+   ]
+  },
+  {
+   "name": "Smiles On Dental Clinic",
+   "answers": 5,
+   "blocks": {
+    "ortho": 3,
+    "locality": 1,
+    "service": 1
+   },
+   "systems": {
+    "chatgpt": 3,
+    "gemini": 2
+   },
+   "questions": [
+    "aligners-brookefield",
+    "best-brookefield",
+    "smile-design-brookefield"
+   ]
+  },
+  {
+   "name": "HK Orthodontics & Dental Clinic",
+   "answers": 5,
+   "blocks": {
+    "ortho": 5
+   },
+   "systems": {
+    "chatgpt": 2,
+    "gemini": 3
+   },
+   "questions": [
+    "invisalign-provider-whitefield",
+    "ortho-whitefield"
+   ]
+  },
+  {
+   "name": "The Smile Clinic",
+   "answers": 4,
+   "blocks": {
+    "service": 4
+   },
+   "systems": {
+    "gemini": 2,
+    "chatgpt": 2
+   },
+   "questions": [
+    "implants-whitefield",
+    "whitening-whitefield"
+   ]
+  },
+  {
+   "name": "Dr. Divyashree Rajendra",
+   "answers": 4,
+   "blocks": {
+    "ortho": 4
+   },
+   "systems": {
+    "chatgpt": 2,
+    "gemini": 2
+   },
+   "questions": [
+    "ortho-whitefield"
+   ]
+  },
+  {
+   "name": "In",
+   "answers": 3,
+   "blocks": {
+    "ortho": 1,
+    "service": 2
+   },
+   "systems": {
+    "gemini": 3
+   },
+   "questions": [
+    "aligners-brookefield",
+    "whitening-whitefield"
+   ]
+  },
+  {
+   "name": "Daily Wear",
+   "answers": 3,
+   "blocks": {
+    "ortho": 3
+   },
+   "systems": {
+    "gemini": 3
+   },
+   "questions": [
+    "aligners-brookefield",
+    "invisible-braces-city"
+   ]
+  },
+  {
+   "name": "My practical recommendation",
+   "answers": 3,
+   "blocks": {
+    "locality": 3
+   },
+   "systems": {
+    "chatgpt": 3
+   },
+   "questions": [
+    "best-brookefield",
+    "best-kundalahalli",
+    "best-whitefield"
+   ]
+  },
+  {
+   "name": "Dr. Mallayya R. Pujari",
+   "answers": 3,
+   "blocks": {
+    "locality": 3
+   },
+   "systems": {
+    "gemini": 3
+   },
+   "questions": [
+    "best-brookefield",
+    "best-kundalahalli"
+   ]
+  },
+  {
+   "name": "Specialty",
+   "answers": 3,
+   "blocks": {
+    "locality": 1,
+    "ortho": 1,
+    "urgency": 1
+   },
+   "systems": {
+    "gemini": 2,
+    "chatgpt": 1
+   },
+   "questions": [
+    "best-brookefield",
+    "braces-near-kundalahalli",
+    "emergency-whitefield"
+   ]
+  },
+  {
+   "name": "Orthodontist",
+   "answers": 3,
+   "blocks": {
+    "locality": 2,
+    "ortho": 1
+   },
+   "systems": {
+    "gemini": 3
+   },
+   "questions": [
+    "best-brookefield",
+    "invisible-braces-city"
+   ]
+  },
+  {
+   "name": "Gajanana Smile Care Dental Clinic",
+   "answers": 3,
+   "blocks": {
+    "locality": 2,
+    "service": 1
+   },
+   "systems": {
+    "chatgpt": 2,
+    "gemini": 1
+   },
+   "questions": [
+    "best-kundalahalli",
+    "smile-design-brookefield"
+   ]
+  },
+  {
+   "name": "Nestling Dental Trend Zone",
+   "answers": 3,
+   "blocks": {
+    "locality": 1,
+    "ortho": 2
+   },
+   "systems": {
+    "chatgpt": 2,
+    "gemini": 1
+   },
+   "questions": [
+    "best-kundalahalli",
+    "braces-near-kundalahalli"
+   ]
+  },
+  {
+   "name": "Smile Zone Dental Speciality Centre",
+   "answers": 3,
+   "blocks": {
+    "locality": 3
+   },
+   "systems": {
+    "gemini": 3
+   },
+   "questions": [
+    "best-whitefield",
+    "clinic-beml"
+   ]
+  }
+ ],
+ "domains": [
+  {
+   "domain": "practo.com",
+   "count": 15,
+   "systems": {
+    "chatgpt": 15
+   }
+  },
+  {
+   "domain": "apollodental.in",
+   "count": 11,
+   "systems": {
+    "chatgpt": 11
+   }
+  },
+  {
+   "domain": "parthadental.com",
+   "count": 6,
+   "systems": {
+    "chatgpt": 6
+   }
+  },
+  {
+   "domain": "imexcare.com",
+   "count": 6,
+   "systems": {
+    "chatgpt": 6
+   }
+  },
+  {
+   "domain": "ivorysmilesdentalclinic.com",
+   "count": 6,
+   "systems": {
+    "chatgpt": 6
+   }
+  },
+  {
+   "domain": "dentalavenuebangalore.com",
+   "count": 3,
+   "systems": {
+    "chatgpt": 3
+   }
+  },
+  {
+   "domain": "ivory.dental",
+   "count": 3,
+   "systems": {
+    "chatgpt": 3
+   }
+  },
+  {
+   "domain": "vids.ac.in",
+   "count": 3,
+   "systems": {
+    "chatgpt": 3
+   }
+  },
+  {
+   "domain": "maxaligndental.com",
+   "count": 3,
+   "systems": {
+    "chatgpt": 3
+   }
+  },
+  {
+   "domain": "dantavinyas.in",
+   "count": 3,
+   "systems": {
+    "chatgpt": 3
+   }
+  },
+  {
+   "domain": "growingsmilesdentists.com",
+   "count": 3,
+   "systems": {
+    "chatgpt": 3
+   }
+  },
+  {
+   "domain": "rxdx.in",
+   "count": 3,
+   "systems": {
+    "chatgpt": 3
+   }
+  },
+  {
+   "domain": "smayas.com",
+   "count": 3,
+   "systems": {
+    "chatgpt": 3
+   }
+  },
+  {
+   "domain": "makeo.app",
+   "count": 2,
+   "systems": {
+    "chatgpt": 2
+   }
+  },
+  {
+   "domain": "assets.ctfassets.net",
+   "count": 2,
+   "systems": {
+    "chatgpt": 2
+   }
+  },
+  {
+   "domain": "truesmileorthodontist.in",
+   "count": 2,
+   "systems": {
+    "chatgpt": 2
+   }
+  },
+  {
+   "domain": "healthfinder.in",
+   "count": 2,
+   "systems": {
+    "chatgpt": 2
+   }
+  },
+  {
+   "domain": "dentalis.in",
+   "count": 2,
+   "systems": {
+    "chatgpt": 2
+   }
+  },
+  {
+   "domain": "credencedental.com",
+   "count": 2,
+   "systems": {
+    "chatgpt": 2
+   }
+  },
+  {
+   "domain": "drraghavendran.drxpro.in",
+   "count": 2,
+   "systems": {
+    "chatgpt": 2
+   }
+  },
+  {
+   "domain": "sridentalclinics.com",
+   "count": 2,
+   "systems": {
+    "chatgpt": 2
+   }
+  },
+  {
+   "domain": "clovedental.in",
+   "count": 2,
+   "systems": {
+    "chatgpt": 2
+   }
+  },
+  {
+   "domain": "devitafacialcare.in",
+   "count": 2,
+   "systems": {
+    "chatgpt": 2
+   }
+  },
+  {
+   "domain": "nationaldentalcare.in",
+   "count": 2,
+   "systems": {
+    "chatgpt": 2
+   }
+  },
+  {
+   "domain": "smilemaxdentalclinic.com",
+   "count": 2,
+   "systems": {
+    "chatgpt": 2
+   }
+  }
+ ],
+ "mentions": [
+  {
+   "q": "aligners-brookefield",
+   "question": "clear aligners in Brookefield Bangalore",
+   "system": "chatgpt",
+   "run": 1,
+   "excerpt": "ar aligners and Invisalign.\n   - Phone listed: **+91 98807 97497**. ([dentalavenuebangalore.com](https://dentalavenuebangalore.com/services/clear-aligners-in-brookefield-bangalore?utm_source=openai))\n\n2. **Smiles On Dental Clinic – BEML Layout, Brookefield**\n   - Address: 294, 8th Main Road, BEML Layout 6th Stage.\n   - Offers invisible braces, aligners and Invisalign.\n   - Phone listed: **+91 97380 18755**. ([invisiblebracesdentalclinic.com](https://invisiblebracesdentalclinic.com/?utm_source=openai))\n\n3. **Partha Dental Clinic – Brookefield**\n   - Offers Partha Aligners and Invisalign, with digital scanning and orthodontist-led planning.\n   - Their Bangalore clear-aligner plans are advertised from approximately **₹75,000**, but your actual quote depends on case complexity. ([parthadental.com](https://parthadental.com/dental-skin-hair-clinic-brookefield/?utm_source=openai))"
+  },
+  {
+   "q": "aligners-brookefield",
+   "question": "clear aligners in Brookefield Bangalore",
+   "system": "chatgpt",
+   "run": 2,
+   "excerpt": "ony, Brookefield; specifically advertises clear-aligner treatment. ([dentalavenuebangalore.com](https://dentalavenuebangalore.com/services/clear-aligners-in-brookefield-bangalore?utm_source=openai)) |\n| **Smiles On Dental Clinic** | BEML Layout, Brookefield; offers invisible braces/aligners and digital treatment planning. ([practo.com](https://www.practo.com/Bangalore/clinic/smiles-on-whitefield?utm_source=openai)) |\n| **Partha Dental – Brookefield** | Offers Partha Aligners and Invisalign; the Brookefield branch is listed as open 9 AM–9 PM daily. ([parthadental.com](https://parthadental.com/dental-skin-hair-clinic-brookefield/?utm_source=openai)) |\n| **Toothsi – AECS Layout/Brookefield** | Offers orthodontist consultations, 3D assessment, and clear aligners. ([makeo.app](https://makeo.app/toothsi/experience-centre/bangalore/brookfield-2871?utm_source=openai)) |"
+  },
+  {
+   "q": "aligners-brookefield",
+   "question": "clear aligners in Brookefield Bangalore",
+   "system": "gemini",
+   "run": 2,
+   "excerpt": "due to high demand among working professionals and students seeking a discreet alternative to traditional metal braces.\n\n---\n\n### **Top Dental Clinics Offering Clear Aligners in & near Brookefield**\n\n1. **Smiles On Dental Clinic**\n   * **Location:** BEML Layout, Brookefield\n   * **Details:** Led by experienced orthodontists offering both custom clear aligners and **Invisalign** treatment. Equipped with digital scanning capabilities for precise alignment planning.\n\n2. **Toothsi / MakeO Experience Centre**\n   * **Location:** AECS Layout / Brookefield\n   * **Details:** Specializes directly in clear aligners. They offer 3D smile scans at their centre (or via home visits) and digitally custom-crafted aligner trays.\n\n3. **Dental Avenue**\n   * **Location:** Brookefield, Bengaluru\n   * **Details:** Provides 3D digital intraoral scanning, customized aligner plans, digital smile previews, and flexible EMI options."
+  },
+  {
+   "q": "best-brookefield",
+   "question": "best dentist in Brookefield Bangalore",
+   "system": "chatgpt",
+   "run": 1,
+   "excerpt": "158, 10th Cross Road, ITPL Main Road; phone listed as **+91 96326 79069**. ([healthfinder.in](https://healthfinder.in/hospital/32-smiles-multispeciality-dental-clinics-bangalore/?utm_source=openai))\n\n- **Best-rated established clinic:** **Smiles On Orthodontic Dental Clinic**  \n  Listed at **4.9/5 with around 687 reviews**, near Kundalahalli/BEML Layout. Particularly worth considering for orthodontic or alignment-related treatment. ([healthfinder.in](https://healthfinder.in/bangalore/dental-clinics/brookefield/?utm_source=openai))\n\n- **Good option for braces/orthodontics:** **AECS Dental**  \n  Rated **4.8/5 from about 389 reviews** and reviews specifically mention orthodontic treatment. It is on 60 Feet Road, AECS Layout, near Kundalahalli. ([healthfinder.in](https://healthfinder.in/hospital/aecs-dental/?utm_source=openai))\n\n- **Good for implants or oral surgery:** **Dr. Lokesh Babu**"
+  },
+  {
+   "q": "smile-design-brookefield",
+   "question": "smile designing in Brookefield Bangalore",
+   "system": "gemini",
+   "run": 2,
+   "excerpt": "y consultations.\n3. **Ivory Dental Solutions** *(Brookefield / AECS Layout area)*: Specializes in composite bonding, porcelain veneers, gummy smile correction, and 3D digital imaging preview software.\n4. **Smiles On Dental Clinic** *(Brookefield)*: Focuses on restorative and cosmetic dental care, clear aligners, and aesthetic tooth transformations.\n5. **Partha Dental Skin & Hair Clinic** *(Brookefield)*: Provides routine cosmetic procedures including teeth whitening, crowns, and aligners.\n\n---\n\n### Treatments Included in a Smile Makeover\nDepending on your cosmetic goals and structural requirements, a smile design plan may combine one or more of the following procedures:\n\n* **Digital Smile Design (DSD) Mock-up:** Visual simulation and 3D digital planning allowing you to preview your new smile before procedure commitment."
+  }
+ ]
+}

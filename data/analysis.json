@@ -1,0 +1,296 @@
+{
+ "answers_total": 72,
+ "mentioned_count": 5,
+ "presence_pct": 7,
+ "own_site_cited": 1,
+ "per_system": {
+  "chatgpt": {
+   "answers": 36,
+   "mentioned": 3
+  },
+  "gemini": {
+   "answers": 36,
+   "mentioned": 2
+  }
+ },
+ "per_block": {
+  "locality": {
+   "mentioned": 1,
+   "answers": 20
+  },
+  "ortho": {
+   "mentioned": 3,
+   "answers": 24
+  },
+  "service": {
+   "mentioned": 1,
+   "answers": 12
+  },
+  "cost": {
+   "mentioned": 0,
+   "answers": 12
+  },
+  "urgency": {
+   "mentioned": 0,
+   "answers": 4
+  }
+ },
+ "question_table": [
+  {
+   "id": "best-brookefield",
+   "block": "locality",
+   "text": "best dentist in Brookefield Bangalore",
+   "chatgpt": "1/2",
+   "gemini": "0/2"
+  },
+  {
+   "id": "best-kundalahalli",
+   "block": "locality",
+   "text": "best dentist in Kundalahalli",
+   "chatgpt": "0/2",
+   "gemini": "0/2"
+  },
+  {
+   "id": "kundalahalli-gate",
+   "block": "locality",
+   "text": "dentist near Kundalahalli Gate",
+   "chatgpt": "0/2",
+   "gemini": "0/2"
+  },
+  {
+   "id": "clinic-beml",
+   "block": "locality",
+   "text": "dental clinic in BEML Layout Bangalore",
+   "chatgpt": "0/2",
+   "gemini": "0/2"
+  },
+  {
+   "id": "best-whitefield",
+   "block": "locality",
+   "text": "best dental clinic in Whitefield Bangalore",
+   "chatgpt": "0/2",
+   "gemini": "0/2"
+  },
+  {
+   "id": "ortho-whitefield",
+   "block": "ortho",
+   "text": "best orthodontist in Whitefield Bangalore",
+   "chatgpt": "0/2",
+   "gemini": "0/2"
+  },
+  {
+   "id": "invisalign-provider-whitefield",
+   "block": "ortho",
+   "text": "Invisalign provider in Whitefield Bangalore",
+   "chatgpt": "0/2",
+   "gemini": "0/2"
+  },
+  {
+   "id": "aligners-brookefield",
+   "block": "ortho",
+   "text": "clear aligners in Brookefield Bangalore",
+   "chatgpt": "2/2",
+   "gemini": "1/2"
+  },
+  {
+   "id": "braces-near-kundalahalli",
+   "block": "ortho",
+   "text": "dentist near me for braces in Kundalahalli",
+   "chatgpt": "0/2",
+   "gemini": "0/2"
+  },
+  {
+   "id": "invisible-braces-city",
+   "block": "ortho",
+   "text": "invisible braces in Bangalore",
+   "chatgpt": "0/2",
+   "gemini": "0/2"
+  },
+  {
+   "id": "ortho-marathahalli",
+   "block": "ortho",
+   "text": "orthodontist in Marathahalli",
+   "chatgpt": "0/2",
+   "gemini": "0/2"
+  },
+  {
+   "id": "implants-whitefield",
+   "block": "service",
+   "text": "dental implants treatment in Whitefield",
+   "chatgpt": "0/2",
+   "gemini": "0/2"
+  },
+  {
+   "id": "smile-design-brookefield",
+   "block": "service",
+   "text": "smile designing in Brookefield Bangalore",
+   "chatgpt": "0/2",
+   "gemini": "1/2"
+  },
+  {
+   "id": "whitening-whitefield",
+   "block": "service",
+   "text": "teeth whitening near Whitefield Bangalore",
+   "chatgpt": "0/2",
+   "gemini": "0/2"
+  },
+  {
+   "id": "cost-invisalign",
+   "block": "cost",
+   "text": "Invisalign cost in Bangalore",
+   "chatgpt": "0/2",
+   "gemini": "0/2"
+  },
+  {
+   "id": "cost-braces",
+   "block": "cost",
+   "text": "braces cost in Bangalore",
+   "chatgpt": "0/2",
+   "gemini": "0/2"
+  },
+  {
+   "id": "cost-implant",
+   "block": "cost",
+   "text": "single tooth implant cost in Bangalore",
+   "chatgpt": "0/2",
+   "gemini": "0/2"
+  },
+  {
+   "id": "emergency-whitefield",
+   "block": "urgency",
+   "text": "emergency dentist in Whitefield open now",
+   "chatgpt": "0/2",
+   "gemini": "0/2"
+  }
+ ],
+ "competitor_leaderboard": [
+  [
+   "Highlights",
+   13
+  ],
+  [
+   "Ivory Smiles Dental Clinic",
+   9
+  ],
+  [
+   "Invisalign",
+   8
+  ],
+  [
+   "Smaya’s Dento Care",
+   6
+  ],
+  [
+   "Dental Avenue",
+   5
+  ],
+  [
+   "Ivory Dental Solutions",
+   5
+  ],
+  [
+   "Specialties",
+   5
+  ],
+  [
+   "Imex Care Clinic",
+   5
+  ],
+  [
+   "Whitefield, Bengaluru",
+   5
+  ],
+  [
+   "HK Orthodontics & Dental Clinic",
+   5
+  ],
+  [
+   "Kundalahalli, Bengaluru",
+   4
+  ],
+  [
+   "Metal Braces",
+   4
+  ],
+  [
+   "Ceramic Braces",
+   4
+  ],
+  [
+   "Lingual braces",
+   4
+  ],
+  [
+   "Retainers",
+   4
+  ],
+  [
+   "Partha Dental Clinic – Brookefield",
+   3
+  ],
+  [
+   "Smiles On Dental Clinic",
+   3
+  ],
+  [
+   "Ivory Dental",
+   3
+  ],
+  [
+   "Daily Wear",
+   3
+  ],
+  [
+   "My practical recommendation",
+   3
+  ],
+  [
+   "Dr. Mallayya R. Pujari",
+   3
+  ],
+  [
+   "Specialty",
+   3
+  ],
+  [
+   "Gajanana Smile Care Dental Clinic",
+   3
+  ],
+  [
+   "Key Specialist",
+   3
+  ],
+  [
+   "Key Specialists",
+   3
+  ]
+ ],
+ "total_cost_usd": 1.53,
+ "mentioned_in": [
+  {
+   "q": "aligners-brookefield",
+   "system": "chatgpt",
+   "run": 1
+  },
+  {
+   "q": "aligners-brookefield",
+   "system": "chatgpt",
+   "run": 2
+  },
+  {
+   "q": "aligners-brookefield",
+   "system": "gemini",
+   "run": 2
+  },
+  {
+   "q": "best-brookefield",
+   "system": "chatgpt",
+   "run": 1
+  },
+  {
+   "q": "smile-design-brookefield",
+   "system": "gemini",
+   "run": 2
+  }
+ ]
+}

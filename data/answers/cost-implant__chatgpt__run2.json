@@ -1,0 +1,12 @@
+{
+ "question_id": "cost-implant",
+ "question": "single tooth implant cost in Bangalore",
+ "block": "cost",
+ "system": "chatgpt",
+ "run": 2,
+ "model": "gpt-5.6-luna",
+ "cost_usd": 0.013205,
+ "elapsed_s": 9.4,
+ "fetched_at": "2026-12-22T06:31:33.941670+00:00",
+ "answer_text": "In **Bangalore/Bengaluru**, a **single-tooth dental implant usually costs about ₹30,000–₹65,000 all-inclusive**—implant fixture, abutment, and crown. Premium brands or zirconia crowns may cost **₹60,000–₹75,000+**. ([maxaligndental.com](https://www.maxaligndental.com/blogs/dental-implants-cost-bengaluru?utm_source=openai))\n\n### Typical price range\n- **Standard implant + crown:** ₹25,000–₹45,000  \n- **Premium implant system:** ₹45,000–₹70,000  \n- **Zirconia/E-max crown:** often ₹8,000–₹18,000 depending on material  \n- **CBCT scan:** approximately ₹2,500–₹4,000  \n- **Bone grafting, if needed:** roughly ₹8,000–₹30,000 extra ([theexcellencedental.com](https://theexcellencedental.com/single-tooth-implant-bangalore/?utm_source=openai))\n\nBefore accepting a quote, confirm that it includes **the implant screw, abutment, final crown, scans, surgery, follow-ups, and temporary tooth**. Some clinics advertise the implant fixture alone, which can make the initial price look much lower. ([devitafacialcare.in](https://devitafacialcare.in/treatments/dental-implant-in-rajajinagar-bangalore?utm_source=openai))\n\nA realistic budget for a routine case at a reputable Bangalore clinic is **₹40,000–₹60,000 per tooth**. The final price requires an examination and usually a 3D CBCT scan."
+}

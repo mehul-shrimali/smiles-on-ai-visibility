@@ -1,0 +1,56 @@
+
+### https://www.smayasdentocare.com/
+  bytes=222063 title=Smaya's Dento Care: Best Dental Clinic in Whitefield, Bangalore | Dentist near Whitefield
+  h1=[]
+  words~1434 | rupee-prices:0 | FAQ:0 | hours:5 | schema:['BreadcrumbList', 'EntryPoint', 'ImageObject', 'ListItem', 'PropertyValueSpecification', 'ReadAction', 'SearchAction', 'WebPage', 'WebSite']
+  doctors:['Dr. Kalyan', 'Dr. Kalyan Reddy', 'Dr. Reddy']
+  h2s=['BOOK', 'CALL US', 'FIND US', 'Minimalist biomimetic\ndentistry today.\nA heal', 'Dr. Kalyan Reddy', "Bengaluru's Top Invisalign® Practice,\n8 Years", 'What’s Diamond Top 1%?', 'Our Services', 'Aligners / Invisalign', 'Teeth Whitening', 'Dental Implants', 'Traditional Braces']
+  text:  Smaya's Dento Care: Best Dental Clinic in Whitefield, Bangalore | Dentist near Whitefield Skip to main content Minimalist biomimetic dentistry today. A healthier tomorrow. Our Philosophy • INDIVIDUAL APPROACH At Smaya’s Dento Care, we believe every smile is unique. Our individual approach ensures personalized treatment plans tailored to your specific dental needs and goals. • INNOVATIVE TECHNOLOGIES Smaya’s Dento Care embraces innovative technol
+
+### https://www.smayasdentocare.com/best-dentist-in-whitefield.html
+  bytes=34043 title=Dentists in Whitefield-Best Dentist in Whitefield
+  h1=['', 'Best Dentist in Whitefield']
+  words~231 | rupee-prices:0 | FAQ:4 | hours:2 | schema:['Rating', 'Service', 'WebSite']
+  doctors:['Dr. Raksha Reddy', 'Dr. Saddam BDS', 'Dr. Saumya Agarwal']
+  h2s=['About Us', 'About Us', 'Our Team of Doctors', 'Quick Links', 'Our Services', '&nbsp;', 'Contact Us']
+  text:  Dentists in Whitefield-Best Dentist in Whitefield --> +91 73385 49494 smayasdentocare@gmail.com OUR COMPANY --> About Us Home / About Us OUR COMPANY About Us --> Best Dentist in Whitefield Your wait for Best dentist in whitefield ends here with us, SMAYA's DENTO — All Dental Specialities under one roof. Any dental issue, beginning from a toothache to Invasalign to Implants to a Root Canal Treatment, is treated by specialists at our dental clinic
+
+### https://www.smayasdentocare.com/dentist-in-kundalahalli.html
+  bytes=29146 title=Dentists in Kundalahalli-Dental Clinic-Dental Align
+  h1=['', 'Dentists in Kundalahalli']
+  words~329 | rupee-prices:0 | FAQ:4 | hours:2 | schema:['Rating', 'Service', 'WebSite']
+  doctors:[]
+  h2s=['Dentist in Kundalahalli', 'Quick Links', 'Our Services', '&nbsp;', 'Contact Us']
+  text:  Dentists in Kundalahalli-Dental Clinic-Dental Align --> +91 73385 49494 smayasdentocare@gmail.com OUR COMPANY --> Dentist in Kundalahalli Home / Dentist in Kundalahalli Services Dentists in Kundalahalli Dentist in Kundalahalli Bangalore gives the most straightforward consideration in Bangalore for families providing an comfortable and relaxed environment with latest cutting-edge technology and modern dental equipments. Best dental clinic in kund
+
+### https://smayas.com/
+  bytes=3177 title=Smaya's Dento Care | Book Appointment - Best Dentist Bengaluru
+  h1=[]
+  words~10 | rupee-prices:0 | FAQ:0 | hours:0 | schema:[]
+  doctors:[]
+  h2s=[]
+  text:  Smaya's Dento Care | Book Appointment - Best Dentist Bengaluru 
+
+### https://smayas.com/invisalign-bangalore
+  bytes=3177 title=Smaya's Dento Care | Book Appointment - Best Dentist Bengaluru
+  h1=[]
+  words~10 | rupee-prices:0 | FAQ:0 | hours:0 | schema:[]
+  doctors:[]
+  h2s=[]
+  text:  Smaya's Dento Care | Book Appointment - Best Dentist Bengaluru 
+
+### https://smayas.com/invisalign-cost-bangalore
+  bytes=3177 title=Smaya's Dento Care | Book Appointment - Best Dentist Bengaluru
+  h1=[]
+  words~10 | rupee-prices:0 | FAQ:0 | hours:0 | schema:[]
+  doctors:[]
+  h2s=[]
+  text:  Smaya's Dento Care | Book Appointment - Best Dentist Bengaluru 
+
+### https://smayas.com/teeth-whitening-whitefield
+  bytes=3177 title=Smaya's Dento Care | Book Appointment - Best Dentist Bengaluru
+  h1=[]
+  words~10 | rupee-prices:0 | FAQ:0 | hours:0 | schema:[]
+  doctors:[]
+  h2s=[]
+  text:  Smaya's Dento Care | Book Appointment - Best Dentist Bengaluru 

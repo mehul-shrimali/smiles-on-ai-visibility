@@ -1,0 +1,12 @@
+{
+ "question_id": "kundalahalli-gate",
+ "question": "dentist near Kundalahalli Gate",
+ "block": "locality",
+ "system": "gemini",
+ "run": 2,
+ "model": "gemini-3.6-flash",
+ "cost_usd": 0.022791,
+ "elapsed_s": 6.7,
+ "fetched_at": "2026-12-22T06:29:11.814837+00:00",
+ "answer_text": "Several reputable dental clinics and experienced dentists are located near **Kundalahalli Gate**, Bengaluru:\n\n---\n\n### **1. Imex Care Dental Clinic**\n* **Location:** Varthur Main Road, Thubarahalli (right near Kundalahalli Gate junction, opposite Reliance Digital).\n* **Key Doctors/Services:** In-house orthodontists (MDS) and implantologists. Offers dental implants, braces, Invisalign/clear aligners, single-sitting root canal treatment, and teeth cleaning.\n* **Hours:** Open daily from 9:30 AM to 8:00 PM.\n\n---\n\n### **2. 32 Smiles Multispeciality Dental Clinic**\n* **Location:** #130, Green Garden Layout, near Kundalahalli Gate signal / Main Road.\n* **Key Doctor:** Dr. M. R. Pujari.\n* **Key Services:** Root canals, crown & bridge restorations, smile design, general dental care.\n\n---\n\n### **3. Gajanan Smile Care Dental Clinic**\n* **Location:** SLVR Building (Above Medplus Pharmacy), ITPL Main Road, Kundalahalli Colony / Brookefield.\n* **Key Doctors/Services:** Dr. Raghavendra, Dr. Tejes, Dr. Praful. Full-service dental care including crowns/bridges, dental implants, Invisalign, root canals, and teeth whitening.\n\n---\n\n### **4. AECS Dental Clinic**\n* **Location:** #1343, Ground Floor, 60Ft Main Road, D Block, AECS Layout (Kundalahalli / Brookefield).\n* **Key Services:** Multispecialty care covering root canals (RCT), orthodontics, tooth extraction, crown fixing, and pediatric dentistry.\n\n---\n\n### **5. Ivory Dental**\n* **Location:** #575, C Block, AECS Layout, ITPL Main Road (near Kundalahalli Gate).\n* **Key Services:** Dental implants, smile designing, wisdom tooth removal, pediatric dentistry, and clear aligners.\n\n---\n\n### 💡 **Tips for Choosing a Clinic:**\n* **Emergency or After-Hours:** Confirm clinic operating hours; clinics like *Imex Care* operate until 8:00 PM on weekends as well.\n* **Appointments:** It is recommended to call or check online ahead of time to book a slot and ensure specialist availability (such as for orthodontics or oral surgery)."
+}

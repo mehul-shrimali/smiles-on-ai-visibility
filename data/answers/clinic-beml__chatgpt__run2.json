@@ -1,0 +1,12 @@
+{
+ "question_id": "clinic-beml",
+ "question": "dental clinic in BEML Layout Bangalore",
+ "block": "locality",
+ "system": "chatgpt",
+ "run": 2,
+ "model": "gpt-5.6-luna",
+ "cost_usd": 0.012355,
+ "elapsed_s": 8.0,
+ "fetched_at": "2026-12-22T06:29:17.582150+00:00",
+ "answer_text": "Here are some dental clinics in and around **BEML Layout, Bengaluru**:\n\n1. **Sri Dental Clinic**  \n   No. 456, 8th Main, BEML Layout, Basaveshwaranagar, Bengaluru 560079  \n   Phone: **+91 98861 28606** ([sridentalclinics.com](https://www.sridentalclinics.com/?utm_source=openai))\n\n2. **Credence Dental**  \n   No. 1132, 1st Floor, Jawaharlal Nehru Road, BEML Layout 3rd Stage, RR Nagar, Bengaluru 560098  \n   Hours listed: Monday–Saturday, 10:00 AM–8:00 PM ([credencedental.com](https://credencedental.com/?utm_source=openai))\n\n3. **Clove Dental – BEML Layout/RR Nagar**  \n   Offers general dentistry, root canals, braces, implants, pediatric dentistry, and specialist consultations. ([clovedental.in](https://clovedental.in/dentist-near-me/bengaluru/beml-layout-rr-nagar?lid=5238&utm_source=openai))\n\n4. **Kamakshi Dental – BEML Layout/RR Nagar**  \n   Located near Srinivasaiah Road, Remco BHEL Layout; listed hours are Monday–Saturday, 9:00 AM–8:00 PM. ([kamakshidental.in](https://kamakshidental.in/index.html?utm_source=openai))\n\n5. **Poorna Dental Clinic & Implant Clinic**  \n   481, 3rd Stage, BEML Layout, near BEML Complex, Bengaluru 560098. ([drraghavendran.drxpro.in](https://drraghavendran.drxpro.in/?utm_source=openai))\n\n**For a nearby option in BEML Layout/RR Nagar, Credence, Clove Dental, or Poorna Dental Clinic are worth checking.** Please call before visiting to confirm current timings, fees, and availability."
+}

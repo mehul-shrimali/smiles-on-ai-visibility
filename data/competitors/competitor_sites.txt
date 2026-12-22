@@ -1,0 +1,35 @@
+
+### https://dentalavenuebangalore.com/services/clear-aligners-in-brookefield-bangalore
+  status/bytes=74087 title=Clear Aligners in Brookefield, Bangalore | Dental Avenue
+  h1=['Clear Aligners in Brookefield, Bangalore']
+  words~1088 | ₹-prices:0 | FAQ-hits:1 | hours-hits:0 | schema:['LocalBusiness', 'OpeningHoursSpecification', 'PostalAddress']
+
+### https://dentalavenuebangalore.com/
+  status/bytes=110758 title=Dental Avenue – Best Dental Clinic in Brookefield, Bangalore
+  h1=['Trusted Dental Care in Brookfield']
+  words~1108 | ₹-prices:0 | FAQ-hits:0 | hours-hits:0 | schema:['Dentist', 'OpeningHoursSpecification', 'PostalAddress']
+
+### https://parthadental.com/dental-skin-hair-clinic-brookefield/
+  status/bytes=361391 title=Top Dental Clinic Brookefield | Dentist In Brookefield
+  h1=['Partha Dental Brookefield']
+  words~1106 | ₹-prices:0 | FAQ-hits:1 | hours-hits:3 | schema:['AggregateRating', 'Brand', 'Dentist', 'ImageObject', 'ItemPage', 'OpeningHoursSpecification', 'Place', 'PostalAddress']
+
+### https://ivorysmilesdentalclinic.com/
+  status/bytes=146238 title=Best Dental Clinic in Bangalore with Top Rated Dentists - Ivory Smiles Dental Clinic
+  h1=[]
+  words~1116 | ₹-prices:0 | FAQ-hits:0 | hours-hits:1 | schema:['Article', 'ImageObject', 'Person', 'SearchAction', 'WebPage', 'WebSite']
+
+### https://www.imexcare.com/
+  status/bytes=1196680 title=Dentist in Bengaluru | Imex Care Clinic
+  h1=['IMEX CARE CLINIC']
+  words~373 | ₹-prices:0 | FAQ-hits:31 | hours-hits:40 | schema:['Dentist', 'LocalBusiness', 'MedicalProcedure', 'OpeningHoursSpecification', 'Person', 'PostalAddress', 'WebSite']
+
+### https://smayas.com/
+  status/bytes=3177 title=Smaya's Dento Care | Book Appointment - Best Dentist Bengaluru
+  h1=[]
+  words~10 | ₹-prices:0 | FAQ-hits:0 | hours-hits:0 | schema:[]
+
+### https://invisiblebracesdentalclinic.com/invisalign/
+  status/bytes=243064 title=Get Affordable Invisalign in Bangalore | Invisalign Cost
+  h1=['Invisalign']
+  words~216 | ₹-prices:0 | FAQ-hits:0 | hours-hits:0 | schema:['Article', 'ImageObject', 'Person', 'WebPage', 'WebSite']

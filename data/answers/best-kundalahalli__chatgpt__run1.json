@@ -1,0 +1,12 @@
+{
+ "question_id": "best-kundalahalli",
+ "question": "best dentist in Kundalahalli",
+ "block": "locality",
+ "system": "chatgpt",
+ "run": 1,
+ "model": "gpt-5.6-luna",
+ "cost_usd": 0.013313,
+ "elapsed_s": 13.0,
+ "fetched_at": "2026-12-22T06:29:02.501843+00:00",
+ "answer_text": "If you mean **Kundalahalli, Bengaluru**, my top pick would be:\n\n### **Edna Dental Care — best overall**\n- **Rating:** 5.0/5 from about 450 patient reviews on Practo  \n- **Doctors:** Dr. Akanksha S.D. — BDS, MDS, 17 years’ experience; Dr. Ayushi Verma — orthodontist  \n- **Good for:** General dentistry, fillings, cosmetic dentistry, orthodontics  \n- **Consultation:** approximately ₹300–₹500 ([practo.com](https://www.practo.com/bangalore/hospital/edna-dental-care-kundalahalli-1-1/doctors?speciality_filter=dentist&utm_source=openai))\n\nOther strong options:\n\n1. **Ivory Dental — best for implants, crowns and complex restorative work**  \n   Dr. Chiranjeevi Reddy is a prosthodontist and implantologist with 26 years’ experience and a 99% recommendation rate on Practo. ([practo.com](https://www.practo.com/bangalore/doctor/dr-chiranjeevi-reddy-dentist-1?category_id=null&category_name=service&page_uid=null&practice_id=744758&specialization=Straightening+Teeth+%28Invisalign%29&utm_source=openai))\n\n2. **Floss & Gloss Dental Care — experienced general dentist**  \n   Dr. Deepadnya Narkar has 24 years’ experience and a 99% recommendation rate; suitable for extractions, smile design and general treatment. ([practo.com](https://www.practo.com/bangalore/doctor/dr-deepadnya-helekar-dentist-1?practice_id=1126140&specialization=Dental+Surgeon&utm_source=openai))\n\n3. **Dr. Deepak / Nestling Dental Trend Zone — good for dentures and conservative dentistry**  \n   Dr. Deepak has 18 years’ experience and 709 patient stories with a 99% recommendation rate. ([practo.com](https://www.practo.com/bangalore/doctor/dr-deepak-47-dentist?practice_id=1150318&utm_source=openai))\n\n**My practical recommendation:**  \n- For a routine check-up, cleaning, cavity or filling: **Edna Dental Care**  \n- For an implant, crown or full-mouth rehabilitation: **Ivory Dental**  \n- For a difficult extraction or second opinion: **Floss & Gloss** or **Dr. Deepak**\n\nBefore starting an expensive procedure, ask for a written treatment plan, X-rays, total cost, number of visits, and whether a specialist will perform the treatment. Ratings and fees can change, so confirm availability and pricing before visiting."
+}

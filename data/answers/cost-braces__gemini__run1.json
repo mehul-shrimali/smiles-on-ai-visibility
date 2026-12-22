@@ -1,0 +1,12 @@
+{
+ "question_id": "cost-braces",
+ "question": "braces cost in Bangalore",
+ "block": "cost",
+ "system": "gemini",
+ "run": 1,
+ "model": "gemini-3.6-flash",
+ "cost_usd": 0.025804,
+ "elapsed_s": 14.0,
+ "fetched_at": "2026-12-22T06:31:26.571245+00:00",
+ "answer_text": "In Bangalore, the cost of dental braces ranges from **₹25,000 to ₹1,20,000+** for fixed braces, while clear aligners can cost up to **₹3,50,000**. \n\nThe total price varies depending on the type of braces, the complexity of the alignment, treatment duration, and the location or reputation of the clinic.\n\n---\n\n### **Cost Breakdown by Type of Braces**\n\n| Type of Braces | Estimated Cost Range (INR) | Key Features |\n| :--- | :--- | :--- |\n| **Traditional Metal Braces** | **₹20,000 – ₹60,000** | Standard stainless-steel brackets; most durable and budget-friendly. |\n| **Ceramic Braces** | **₹35,000 – ₹90,000** | Tooth-colored or clear brackets that blend with your teeth; less noticeable than metal. |\n| **Self-Ligating Braces** | **₹45,000 – ₹1,00,000** | Advanced clips/slide mechanisms instead of elastic bands; require fewer adjustment visits. |\n| **Lingual Braces** | **₹60,000 – ₹1,50,000+** | Custom-fitted behind the teeth; invisible from the front. |\n| **Clear Aligners (e.g., Whistle, Invisalign)** | **₹60,000 – ₹3,50,000+** | Removable, near-invisible plastic trays; local aligner brands start around ₹60,000–₹80,000, while premium international brands cost ₹1,30,000–₹3,50,000+. |\n\n---\n\n### **Government Hospitals vs. Private Dental Clinics**\n* **Government Dental Colleges/Hospitals:** *(e.g., Government Dental College & Research Institute - Victoria Hospital Campus)* charge lower rates, typically ranging between **₹10,000 – ₹30,000**.\n* **Private Dental Clinics / Chains:** *(e.g., Clove Dental, Little Pearls, local clinics)* generally charge between **₹25,000 – ₹1,20,000+** for fixed options, offering flexible EMI payment plans.\n\n---\n\n### **Additional Costs to Keep in Mind**\nWhen budgeting for orthodontic treatment, ask whether your quote includes:\n* **Consultation & Diagnostic X-rays:** ₹500 – ₹1,500\n* **Teeth Cleaning / Pre-treatment Fillings (if required):** ₹1,500 – ₹4,000\n* **Tooth Extractions (if crowding is severe):** ₹1,000 – ₹3,000 per tooth\n* **Retainers (Post-treatment):** ₹3,000 – ₹8,000 (Some clinics include post-treatment retainers in their initial overall quote, while others charge separately)."
+}

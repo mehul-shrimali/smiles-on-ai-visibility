@@ -1,0 +1,12 @@
+{
+ "question_id": "cost-braces",
+ "question": "braces cost in Bangalore",
+ "block": "cost",
+ "system": "chatgpt",
+ "run": 1,
+ "model": "gpt-5.6-luna",
+ "cost_usd": 0.013144,
+ "elapsed_s": 8.6,
+ "fetched_at": "2026-12-22T06:31:17.550722+00:00",
+ "answer_text": "In **Bangalore**, a full course of braces typically costs:\n\n| Type | Approx. cost |\n|---|---:|\n| **Traditional metal braces** | **₹25,000–₹50,000** |\n| **Ceramic/tooth-coloured braces** | **₹35,000–₹90,000** |\n| **Self-ligating/Damon braces** | **₹45,000–₹1,00,000+** |\n| **Lingual braces** — behind the teeth | **₹80,000–₹1,35,000+** |\n| **Clear aligners** | **₹60,000–₹2,50,000+** |\n| **Invisalign** | **₹1,00,000–₹3,50,000+** |\n\nThese are usually quoted for the **complete treatment**, not per month. The final price depends on how complicated your bite/crowding is, treatment duration, the orthodontist’s experience, and the brand of brackets or aligners. ([dentickdentalcare.in](https://dentickdentalcare.in/teeth-straightening/?utm_source=openai))\n\nAlso check whether the quote includes:\n\n- X-rays, scans and consultation\n- All adjustment/follow-up visits\n- Extractions or fillings, if needed\n- Retainers after treatment—often around **₹3,000–₹8,000 extra**\n- Repairs for broken brackets or lost aligners\n\nFor a normal case, a reasonable budget is roughly **₹30,000–₹50,000 for metal braces** or **₹50,000–₹80,000 for ceramic braces**. Get written quotes from at least two orthodontists before deciding."
+}

@@ -1,0 +1,12 @@
+{
+ "question_id": "emergency-whitefield",
+ "question": "emergency dentist in Whitefield open now",
+ "block": "urgency",
+ "system": "chatgpt",
+ "run": 2,
+ "model": "gpt-5.6-luna",
+ "cost_usd": 0.022342,
+ "elapsed_s": 9.1,
+ "fetched_at": "2026-12-22T06:31:42.101963+00:00",
+ "answer_text": "Assuming you mean **Whitefield, Bengaluru**—it’s currently about **12:02 PM IST**, and these are listed as open/available for emergencies:\n\n- **Apollo Dental Clinic, Whitefield** — emergency care listed as **24/7**; regular hours Mon–Sat 9:30 AM–8 PM.  \n  **Call:** 1800 102 0288  \n  Near Forum Value Mall, Whitefield Main Road. ([apollodental.in](https://www.apollodental.in/bengaluru/whitefield/our-clinics/apollo-dental-clinic-in-whitefield?utm_source=openai))\n\n- **SmileMax Dental & Aesthetics Studio** — open today **9 AM–8 PM**; says prior-call emergency care is available 24/7.  \n  **Call:** +91 9036365358 / +91 9035365358  \n  Hagadur/Immadihalli Main Road, Whitefield. ([smilemaxdentalclinic.com](https://smilemaxdentalclinic.com/?utm_source=openai))\n\n- **Smaya’s Dento Care, Siddapura/Whitefield** — listed as **open 24 hours**, though another listing shows standard appointment hours, so call before traveling. ([practo.com](https://www.practo.com/bangalore/hospital/smaya-s-dento-care-whitefield/overview?utm_source=openai))\n\n**Call first to confirm a dentist is physically available**, especially for overnight or holiday treatment. If you have facial swelling affecting breathing/swallowing, uncontrolled bleeding, or major trauma, go to the nearest hospital emergency department immediately."
+}

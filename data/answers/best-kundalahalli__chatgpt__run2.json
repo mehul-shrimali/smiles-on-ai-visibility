@@ -1,0 +1,12 @@
+{
+ "question_id": "best-kundalahalli",
+ "question": "best dentist in Kundalahalli",
+ "block": "locality",
+ "system": "chatgpt",
+ "run": 2,
+ "model": "gpt-5.6-luna",
+ "cost_usd": 0.013261,
+ "elapsed_s": 9.7,
+ "fetched_at": "2026-12-22T06:28:59.212922+00:00",
+ "answer_text": "Assuming you mean **Kundalahalli, Bengaluru**, these are strong options based on published patient ratings, experience, and services:\n\n1. **Ivory Dental – Kundalahalli** — Best overall for a multispecialty clinic  \n   - 5/5 from about 1,240 Practo patient reviews  \n   - Offers general dentistry, root canals, implants, orthodontics, cosmetic dentistry, pediatric care, and oral surgery. ([practo.com](https://www.practo.com/bangalore/hospital/ivory-dental-kundalahalli-1?utm_source=openai))\n\n2. **Gajanana Smile Care Dental Clinic** — Best highly rated local option  \n   - 5/5 from roughly 476–538 patient reviews  \n   - Treats extractions, root canals, crowns, bridges, and fillings; reportedly open daily with extended hours. ([practo.com](https://www.practo.com/bangalore/clinic/gajanana-smile-care-kundalahalli/about?utm_source=openai))\n\n3. **Floss & Gloss Dental Care — Dr. Deepadnya Narkar** — Good for a personal, experienced dentist  \n   - Dr. Narkar has 24 years of experience and a 99% patient recommendation rate on Practo  \n   - Particularly listed for cosmetic dentistry, smile design, and impacted-tooth extraction. ([practo.com](https://www.practo.com/bangalore/doctor/dr-deepadnya-helekar-dentist-1?practice_id=1126140&specialization=Dental+Surgeon&utm_source=openai))\n\n4. **Nestling Dental Trend Zone — Dr. Deepak** — Good for conservative dentistry and dentures  \n   - Dr. Deepak has 18 years of experience and a 99% recommendation rate from over 700 patients. ([practo.com](https://www.practo.com/bangalore/doctor/dr-deepak-47-dentist?practice_id=1150318&utm_source=openai))\n\n**My pick:** Start with **Ivory Dental** for complex or multispecialty treatment; choose **Gajanana Smile Care** for routine treatment or a convenient local clinic. Before booking, ask for a written treatment plan and total estimate—especially for root canals, implants, crowns, or braces."
+}

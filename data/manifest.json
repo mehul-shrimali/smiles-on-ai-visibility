@@ -1,0 +1,121 @@
+{
+ "practice": "Smiles On Dental Clinic",
+ "tenant_id": "tenant_008c0aee20be4f6199164079d9ee2ed5",
+ "created": "2026-12-22",
+ "purpose": "Custom locality-grain scan for Smiles On (Brookefield / Kundalahalli / BEML Layout / Whitefield / Marathahalli), orthodontics-weighted because the clinic is orthodontist-led (Dr. Shwetha B) and brands itself around invisible braces. Every question is a literal Google India autocomplete suggestion or a literal pattern + locality (evidence/autocomplete_in_2026-12-22.json). Same shape as the Nestling custom scan (Dec 7).",
+ "systems": [
+  "chatgpt",
+  "gemini"
+ ],
+ "runs_per_system": 2,
+ "questions": [
+  {
+   "id": "best-brookefield",
+   "block": "locality",
+   "text": "best dentist in Brookefield Bangalore",
+   "evidence": "literal: 'best dentist in brookefield bangalore'"
+  },
+  {
+   "id": "best-kundalahalli",
+   "block": "locality",
+   "text": "best dentist in Kundalahalli",
+   "evidence": "literal: 'best dentist in kundalahalli'"
+  },
+  {
+   "id": "kundalahalli-gate",
+   "block": "locality",
+   "text": "dentist near Kundalahalli Gate",
+   "evidence": "literal: 'dentist near kundalahalli gate'"
+  },
+  {
+   "id": "clinic-beml",
+   "block": "locality",
+   "text": "dental clinic in BEML Layout Bangalore",
+   "evidence": "literal: 'dental clinic beml layout'"
+  },
+  {
+   "id": "best-whitefield",
+   "block": "locality",
+   "text": "best dental clinic in Whitefield Bangalore",
+   "evidence": "literal: 'best dental clinic whitefield'"
+  },
+  {
+   "id": "ortho-whitefield",
+   "block": "ortho",
+   "text": "best orthodontist in Whitefield Bangalore",
+   "evidence": "literal: 'best orthodontist in whitefield bangalore'"
+  },
+  {
+   "id": "invisalign-provider-whitefield",
+   "block": "ortho",
+   "text": "Invisalign provider in Whitefield Bangalore",
+   "evidence": "literal: 'invisalign provider in whitefield'"
+  },
+  {
+   "id": "aligners-brookefield",
+   "block": "ortho",
+   "text": "clear aligners in Brookefield Bangalore",
+   "evidence": "literal: 'clear aligners in brookefield bangalore'"
+  },
+  {
+   "id": "braces-near-kundalahalli",
+   "block": "ortho",
+   "text": "dentist near me for braces in Kundalahalli",
+   "evidence": "pattern: 'dentist near me for braces' + locality"
+  },
+  {
+   "id": "invisible-braces-city",
+   "block": "ortho",
+   "text": "invisible braces in Bangalore",
+   "evidence": "literal: 'invisible braces bangalore'"
+  },
+  {
+   "id": "ortho-marathahalli",
+   "block": "ortho",
+   "text": "orthodontist in Marathahalli",
+   "evidence": "literal: 'orthodontist marathahalli'"
+  },
+  {
+   "id": "implants-whitefield",
+   "block": "service",
+   "text": "dental implants treatment in Whitefield",
+   "evidence": "literal: 'dental implants treatment in whitefield'"
+  },
+  {
+   "id": "smile-design-brookefield",
+   "block": "service",
+   "text": "smile designing in Brookefield Bangalore",
+   "evidence": "literal: 'smile designing in brookefield bangalore'"
+  },
+  {
+   "id": "whitening-whitefield",
+   "block": "service",
+   "text": "teeth whitening near Whitefield Bangalore",
+   "evidence": "literal: 'teeth whitening bangalore whitefield'"
+  },
+  {
+   "id": "cost-invisalign",
+   "block": "cost",
+   "text": "Invisalign cost in Bangalore",
+   "evidence": "literal: 'invisalign cost bangalore'"
+  },
+  {
+   "id": "cost-braces",
+   "block": "cost",
+   "text": "braces cost in Bangalore",
+   "evidence": "literal: 'braces cost bangalore'"
+  },
+  {
+   "id": "cost-implant",
+   "block": "cost",
+   "text": "single tooth implant cost in Bangalore",
+   "evidence": "literal: 'single tooth implant cost bangalore'"
+  },
+  {
+   "id": "emergency-whitefield",
+   "block": "urgency",
+   "text": "emergency dentist in Whitefield open now",
+   "evidence": "literal: 'emergency dentist whitefield' + 'near me open now'"
+  }
+ ]
+}

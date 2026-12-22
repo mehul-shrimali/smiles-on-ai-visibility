@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smiles On AI Visibility Report</title>
+<meta name="description" content="We asked ChatGPT and Gemini 72 of the questions people around Brookefield, Kundalahalli and Whitefield type when they look for a dentist, and compared Smiles On with Smaya's Dento Care and Dr. Mahantesh. Prepared by Glace, December 22, 2026.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Instrument+Sans:wght@400;500;600;700&display=swap">
+<style>
+:root {
+  --paper:#fcfcfb; --ink:#1d242b; --muted:#5b6672; --line:#e2e6e9;
+  --accent:#3E7396; --accent-soft:#EBF2F8; --soft:#f3f6f8;
+  --ok:#1c7a4d; --ok-bg:#e9f4ee; --bad:#a94339; --bad-bg:#f9ecea; --warn:#8a6d1f; --warn-bg:#fbf3dc;
+  --brand:#e8670c; --brand-soft:#fff1e6;
+  --gauge-track:#e9edf4; --gauge-fill:#c44;
+  --gem-bg:#fff; --gem-user:#f0f4f9; --gem-text:#1f1f1f; --gem-blue:#1a73e8;
+  --display:"Newsreader",Georgia,"Times New Roman",serif;
+  --body:"Instrument Sans",-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper:#14181c; --ink:#e7eaed; --muted:#9aa5b0; --line:#2a3137;
+    --accent:#7db5dd; --accent-soft:#20303d; --soft:#1b2127;
+    --ok:#68c598; --ok-bg:#16281f; --bad:#e09289; --bad-bg:#2d1c1a; --warn:#e0c478; --warn-bg:#2e2816;
+    --brand:#ff9a4d; --brand-soft:#33231a;
+    --gauge-track:#2a3137; --gauge-fill:#d96a60;
+    --gem-bg:#1e1f20; --gem-user:#333537; --gem-text:#e3e3e3; --gem-blue:#8ab4f8;
+  }
+  html:not([data-theme="light"]) { color-scheme: dark; }
+}
+:root[data-theme="dark"] {
+  --paper:#14181c; --ink:#e7eaed; --muted:#9aa5b0; --line:#2a3137;
+  --accent:#7db5dd; --accent-soft:#20303d; --soft:#1b2127;
+  --ok:#68c598; --ok-bg:#16281f; --bad:#e09289; --bad-bg:#2d1c1a; --warn:#e0c478; --warn-bg:#2e2816;
+  --brand:#ff9a4d; --brand-soft:#33231a;
+  --gauge-track:#2a3137; --gauge-fill:#d96a60;
+  --gem-bg:#1e1f20; --gem-user:#333537; --gem-text:#e3e3e3; --gem-blue:#8ab4f8;
+}
+* { box-sizing:border-box; }
+body { background:var(--paper); color:var(--ink); font-family:var(--body); font-size:16px; line-height:1.6; margin:0; padding-block:44px 64px; padding-left:max(16px,env(safe-area-inset-left,0px)); padding-right:max(16px,env(safe-area-inset-right,0px)); }
+.sheet { max-width:1120px; margin:0 auto; display:flex; flex-direction:column; gap:64px; }
+a { color:var(--accent); text-decoration-thickness:1px; text-underline-offset:2px; }
+.eyebrow { display:flex; align-items:center; gap:10px; font-size:12px; font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); }
+.eyebrow .dot { width:7px; height:7px; border-radius:50%; background:var(--accent); box-shadow:0 0 0 4px var(--accent-soft); flex:none; }
+.eyebrow .knum { color:var(--accent); }
+h1 { font-family:var(--display); font-weight:500; font-size:2.1rem; line-height:1.15; margin:0; text-wrap:balance; letter-spacing:-0.012em; }
+h2 { font-family:var(--display); font-weight:500; font-size:28px; line-height:1.2; margin:0; text-wrap:balance; }
+h3 { font-family:var(--display); font-weight:500; font-size:21px; margin:0; }
+.meta { color:var(--muted); font-size:.8rem; margin:4px 0 0; }
+.headrow { display:flex; justify-content:space-between; align-items:flex-start; gap:24px; flex-wrap:wrap; border-bottom:1px solid var(--line); padding-bottom:24px; }
+.brandrow { display:flex; align-items:center; gap:10px; }
+.brandmark { height:30px; width:auto; display:block; }
+.brandword { font-size:1.02rem; letter-spacing:.34em; transform:translateY(1px); }
+section { display:flex; flex-direction:column; gap:18px; }
+p { margin:0; max-width:66ch; }
+p.key { font-size:17.5px; max-width:62ch; }
+p.aside { color:var(--muted); font-size:14px; }
+.wcard { border:1px solid var(--line); border-radius:16px; padding:28px 30px; background:var(--paper); }
+.herogrid { display:grid; grid-template-columns:minmax(280px,400px) 1fr; gap:40px; align-items:center; }
+@media (max-width:760px){ .herogrid{ grid-template-columns:1fr; } }
+.cardhead { font-family:var(--display); font-weight:500; font-size:1.8rem; line-height:1.25; margin:0; text-wrap:balance; }
+.gsplit { display:flex; gap:32px; border-top:1px solid var(--line); margin-top:16px; padding-top:16px; flex-wrap:wrap; align-items:center; }
+.gk { font-size:13px; font-weight:700; }
+.gbig { font-family:var(--display); font-size:34px; line-height:1.1; color:var(--accent); }
+.gsub { font-size:12.5px; color:var(--muted); }
+.gauge-wrap svg { width:100%; height:auto; display:block; max-width:400px; }
+.gauge-score { font-family:var(--display); font-size:34px; fill:var(--ink); }
+.gauge-word { font-size:13px; font-weight:700; letter-spacing:.12em; fill:var(--gauge-fill); }
+#gfill { transition: stroke-dasharray 1.6s cubic-bezier(.2,.7,.2,1); }
+.sysrows { display:flex; flex-direction:column; gap:10px; }
+.sysrow { display:flex; align-items:center; gap:10px; font-size:15px; font-weight:600; }
+.sysrow .cnt { margin-left:auto; font-variant-numeric:tabular-nums; }
+.sysrow .cnt small { color:var(--muted); font-weight:400; }
+.ico { width:22px; height:22px; display:inline-flex; flex:none; }
+.ico svg { width:100%; height:100%; }
+.badges { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+.badge { border:1px solid var(--line); border-radius:12px; padding:16px 18px; background:var(--paper); }
+.badge .stmt { font-size:16.5px; font-weight:600; line-height:1.4; margin:0; }
+.badge .stmt em { font-style:normal; color:var(--accent); }
+.badge .ctx { color:var(--muted); font-size:13px; margin:6px 0 0; }
+.steps { display:flex; flex-direction:column; gap:12px; max-width:66ch; }
+.step { display:grid; grid-template-columns:34px 1fr; gap:12px; align-items:start; }
+.step .n { width:28px; height:28px; border-radius:50%; background:var(--accent); color:var(--paper); font-weight:700; font-size:14px; display:flex; align-items:center; justify-content:center; margin-top:2px; }
+.step p { font-size:15px; }
+.queries { display:flex; flex-wrap:wrap; gap:8px; }
+.queries span, .pill { font-size:13.5px; background:var(--soft); border:1px solid var(--line); border-radius:99px; padding:4px 12px; white-space:nowrap; }
+.pills { display:flex; flex-wrap:wrap; gap:8px; }
+.pill-ok { background:var(--ok-bg); border-color:transparent; color:var(--ok); font-weight:600; }
+.pill-out { background:var(--bad-bg); border-color:transparent; color:var(--bad); font-weight:600; }
+.pill-warn { background:var(--warn-bg); border-color:transparent; color:var(--warn); font-weight:600; }
+.chatmocks { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:20px; }
+.chatwrap { display:flex; flex-direction:column; gap:8px; min-width:0; }
+.chatmock { border:1px solid var(--line); border-radius:22px; padding:18px 20px 16px; display:flex; flex-direction:column; gap:16px; min-width:0; background:var(--gem-bg); box-shadow:0 1px 4px rgba(16,23,42,.05); }
+.gem-top { display:flex; align-items:center; gap:8px; font-weight:600; font-size:15px; color:var(--gem-text); }
+.gem-user { display:flex; justify-content:flex-end; }
+.gem-user p { background:var(--gem-user); color:var(--gem-text); border-radius:18px 6px 18px 18px; padding:10px 16px; max-width:85%; margin:0; font-size:14.5px; line-height:1.5; }
+.gem-reply { display:grid; grid-template-columns:24px 1fr; gap:10px; align-items:start; }
+.gem-reply .gem-text { font-size:14.5px; line-height:1.65; color:var(--gem-text); }
+.gem-text b { color:var(--gem-blue); }
+.gem-text .dim { color:var(--muted); }
+.gem-input { border:1px solid var(--line); border-radius:99px; padding:9px 18px; color:var(--muted); font-size:13.5px; }
+.proof-cap { color:var(--muted); font-size:12.5px; margin:0 0 0 8px; }
+.cites { display:flex; flex-direction:column; gap:10px; border-block:1px solid var(--line); padding-block:16px; }
+.cite-row { display:grid; grid-template-columns:minmax(150px,260px) 1fr 54px; gap:12px; align-items:center; font-size:14px; }
+.cite-row .bar-track { background:var(--soft); border-radius:3px; height:14px; min-width:0; }
+.cite-row .bar { background:var(--accent); border-radius:3px; height:14px; width:0; transition:width 1.2s cubic-bezier(.2,.7,.2,1); }
+.cite-row .bar.you { background:var(--brand); }
+.cite-row .n { text-align:right; font-variant-numeric:tabular-nums; color:var(--muted); }
+.cite-row .you-label { color:var(--brand); font-weight:700; }
+@media (max-width:560px){ .cite-row{ grid-template-columns:120px 1fr 48px; font-size:13px; } }
+.qgrid { display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:10px; }
+.q { border:1px solid var(--line); border-radius:10px; padding:12px 14px; font-size:14px; display:flex; flex-direction:column; gap:6px; }
+.q .qt { line-height:1.35; }
+.q .dots { display:flex; gap:5px; align-items:center; }
+.q .d { width:12px; height:12px; border-radius:50%; background:var(--bad-bg); border:1px solid var(--bad); opacity:.55; }
+.q .d.hit { background:var(--ok); border-color:var(--ok); opacity:1; }
+.q .lbl { font-size:11.5px; color:var(--muted); margin-left:4px; }
+.q.hit { border-color:var(--ok); background:var(--ok-bg); }
+.vs { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+@media (max-width:760px){ .vs{ grid-template-columns:1fr; } }
+.vcard { border:1px solid var(--line); border-radius:14px; padding:22px 24px; display:flex; flex-direction:column; gap:12px; }
+.vcard.them { border-color:var(--accent); }
+.vcard.you { border-color:var(--brand); background:var(--brand-soft); }
+.vcard h3 span { display:block; font-family:var(--body); font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); margin-bottom:4px; }
+.vcard ul { margin:0; padding-left:18px; display:flex; flex-direction:column; gap:7px; font-size:14.5px; }
+.vcard li b { font-weight:600; }
+.scorestrip { display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:10px; }
+.sc { border:1px solid var(--line); border-radius:10px; padding:12px 14px; }
+.sc b { display:block; font-size:11.5px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+.sc .v { font-family:var(--display); font-size:24px; font-variant-numeric:tabular-nums; }
+.tablewrap { border-block:1px solid var(--line); overflow-x:auto; }
+table { border-collapse:collapse; width:100%; font-size:14.5px; min-width:640px; }
+th { text-align:left; font-size:11.5px; font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); padding:12px 14px 8px 0; border-bottom:1px solid var(--line); }
+td { vertical-align:top; padding:11px 14px 11px 0; border-bottom:1px solid var(--line); }
+tr:last-child td { border-bottom:none; }
+td.src { font-weight:600; white-space:nowrap; }
+td.y { background:var(--brand-soft); }
+.ok { color:var(--ok); font-weight:600; } .bad { color:var(--bad); font-weight:600; } .warn { color:var(--warn); font-weight:600; }
+ol.plan { margin:0; padding-left:22px; display:flex; flex-direction:column; gap:14px; max-width:66ch; }
+ol.plan b { display:block; }
+ol.plan li::marker { font-weight:700; color:var(--accent); }
+.beforeafter { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; max-width:540px; }
+.ba { border:1px solid var(--line); border-radius:10px; padding:16px 18px; }
+.ba b { display:block; font-size:12px; letter-spacing:.07em; text-transform:uppercase; color:var(--muted); }
+.ba .v { font-family:var(--display); font-size:30px; }
+.ba.after .v { color:var(--muted); }
+.panel { background:var(--soft); border:1px solid var(--line); border-radius:8px; padding:22px 24px; display:flex; flex-direction:column; gap:12px; }
+footer.page { border-top:1px solid var(--line); padding-top:16px; font-size:13px; color:var(--muted); display:flex; flex-direction:column; gap:6px; }
+footer.page p { max-width:none; }
+/* reveal */
+.rv { opacity:0; transform:translateY(14px); transition:opacity .7s ease, transform .7s ease; }
+.rv.in { opacity:1; transform:none; }
+@media (prefers-reduced-motion: reduce) { .rv{ opacity:1; transform:none; transition:none; } #gfill, .cite-row .bar{ transition:none; } }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <header class="headrow">
+    <div>
+      <h1>When patients ask AI for a dentist near Brookefield, where is Smiles On?</h1>
+      <p class="meta">Smiles On Dental Clinic · BEML Layout, Brookefield · December 22, 2026 · Prepared for Dr. Shwetha B · Confidential</p>
+    </div>
+    <div class="brandrow">
+      <img class="brandmark" src="https://glace.sh/assets/glace-logo.png" alt="Glace">
+      <span class="brandword">GLACE</span>
+    </div>
+  </header>
+
+  <section class="rv">
+    <p class="eyebrow"><span class="dot"></span><span class="knum">01</span>Your AI visibility today</p>
+    <div class="wcard">
+      <div class="herogrid">
+        <div>
+          <div class="gauge-wrap">
+            <svg viewBox="0 0 200 118" role="img" aria-label="Smiles On is named in 7 percent of AI answers, 5 of 72, low">
+              <path d="M20,100 A80,80 0 0 1 180,100" fill="none" stroke="var(--gauge-track)" stroke-width="20" stroke-linecap="round"/>
+              <path id="gfill" d="M20,100 A80,80 0 0 1 180,100" fill="none" stroke="var(--gauge-fill)" stroke-width="20" stroke-linecap="round" stroke-dasharray="0 251.3"/>
+              <text x="100" y="78" text-anchor="middle" class="gauge-score"><tspan data-count="7">0</tspan>%</text>
+              <text x="100" y="112" text-anchor="middle" class="gauge-word">LOW</text>
+            </svg>
+          </div>
+          <div class="gsplit">
+            <div>
+              <div class="gk">Named at least once</div>
+              <div class="gbig">7%</div>
+              <div class="gsub">of all answers (5 of 72)</div>
+            </div>
+            <div class="sysrows">
+              <div class="sysrow"><span class="ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22.28 9.82a5.98 5.98 0 0 0-.52-4.91 6.05 6.05 0 0 0-6.51-2.9A6.07 6.07 0 0 0 4.98 4.18a5.98 5.98 0 0 0-4 2.9 6.05 6.05 0 0 0 .74 7.1 5.98 5.98 0 0 0 .51 4.91 6.05 6.05 0 0 0 6.52 2.9A5.98 5.98 0 0 0 13.26 24a6.06 6.06 0 0 0 5.77-4.21 5.99 5.99 0 0 0 4-2.9 6.06 6.06 0 0 0-.75-7.07zM13.26 22.43a4.48 4.48 0 0 1-2.88-1.04l.14-.08 4.78-2.76a.79.79 0 0 0 .39-.68v-6.74l2.02 1.17a.07.07 0 0 1 .04.05v5.58a4.5 4.5 0 0 1-4.49 4.5zM3.6 18.3a4.47 4.47 0 0 1-.53-3.01l.14.09 4.78 2.76a.77.77 0 0 0 .78 0l5.84-3.37v2.33a.08.08 0 0 1-.03.06l-4.83 2.79a4.5 4.5 0 0 1-6.15-1.65zM2.34 7.9a4.49 4.49 0 0 1 2.37-1.97V11.6a.77.77 0 0 0 .39.68l5.81 3.35-2.02 1.17a.08.08 0 0 1-.07 0L4 14.01a4.5 4.5 0 0 1-1.65-6.14zm16.6 3.86-5.82-3.36 2.02-1.17a.08.08 0 0 1 .07 0l4.83 2.79a4.49 4.49 0 0 1-.68 8.1v-5.68a.79.79 0 0 0-.43-.69zm2.01-3.03-.14-.08-4.78-2.78a.78.78 0 0 0-.78 0L9.41 9.23V6.9a.07.07 0 0 1 .03-.06l4.83-2.79a4.5 4.5 0 0 1 6.68 4.66zM8.3 12.86l-2.02-1.16a.08.08 0 0 1-.04-.06V6.07a4.5 4.5 0 0 1 7.38-3.45l-.14.08L8.7 5.46a.79.79 0 0 0-.39.68zm1.1-2.37 2.6-1.5 2.6 1.5v3l-2.6 1.5-2.6-1.5z"/></svg></span>ChatGPT<span class="cnt">8%<small> (3 of 36)</small></span></div>
+              <div class="sysrow"><span class="ico"><svg viewBox="0 0 24 24"><defs><linearGradient id="gg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1C7DFF"/><stop offset=".55" stop-color="#4F6BF6"/><stop offset="1" stop-color="#A96BF6"/></linearGradient></defs><path fill="url(#gg1)" d="M12 2c.6 5.4 4.6 9.4 10 10-5.4.6-9.4 4.6-10 10-.6-5.4-4.6-9.4-10-10 5.4-.6 9.4-4.6 10-10z"/></svg></span>Gemini<span class="cnt">6%<small> (2 of 36)</small></span></div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <p class="cardhead">7 of every 100 AI answers name Smiles On</p>
+          <p style="margin-top:10px;max-width:54ch;">On December 22 we asked ChatGPT and Gemini the 18 questions people around Brookefield, Kundalahalli, BEML Layout, Whitefield and Marathahalli actually type when they look for a dentist, each question twice on each. Smiles On was named in 5 of the 72 answers. A second, standard scan across the whole 560066 pincode found you in 2 of 60.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="rv">
+    <p class="eyebrow"><span class="dot"></span><span class="knum">02</span>First, what is working</p>
+    <h2>The clinic is the strong part</h2>
+    <div class="badges">
+      <div class="badge"><p class="stmt">Google trusts you more than <em>either competitor</em></p><p class="ctx">4.9 stars from 711 reviews. Smaya's has 503. Dr. Mahantesh's five listings together have about 460.</p></div>
+      <div class="badge"><p class="stmt">You are the <em>orthodontist-led</em> clinic in the neighbourhood</p><p class="ctx">17 years, MDS Orthodontics, Dubai-licensed. That is exactly what people asking about aligners want.</p></div>
+      <div class="badge"><p class="stmt">When AI finds you, it gets you <em>right</em></p><p class="ctx">correct address, correct phone, "digital scanning", "orthodontic or alignment-related treatment"</p></div>
+      <div class="badge"><p class="stmt">Your website is <em>open to the machines</em></p><p class="ctx">no crawler blocks, text readable without scripts, secure, one address</p></div>
+    </div>
+  </section>
+
+  <section class="rv">
+    <p class="eyebrow"><span class="dot"></span><span class="knum">03</span>How people look for a dentist now</p>
+    <h2>They ask a question, and AI answers with three names</h2>
+    <div class="steps">
+      <div class="step"><span class="n">1</span><p>Someone in Brookefield types what they want: "clear aligners near me", "best orthodontist in Whitefield", "Invisalign cost in Bangalore".</p></div>
+      <div class="step"><span class="n">2</span><p>Where Google gave ten blue links, ChatGPT and Gemini now give a short list: two to five clinics, with a reason for each.</p></div>
+      <div class="step"><span class="n">3</span><p>The patient calls one of those names. Nobody scrolls to page two of an AI answer.</p></div>
+    </div>
+    <p class="aside">What people around you actually type, from Google's own India search suggestions:</p>
+    <div class="queries">
+      <span>best orthodontist in whitefield bangalore</span><span>clear aligners in brookefield bangalore</span><span>invisalign cost bangalore</span><span>dentist near kundalahalli gate</span><span>braces cost bangalore reddit</span><span>invisalign provider in whitefield</span><span>dental clinic beml layout</span><span>smile designing in brookefield bangalore</span>
+    </div>
+    <p class="key">Those are the 18 questions we asked. They are not ours. They are what your next patient is already typing.</p>
+  </section>
+
+  <section class="rv">
+    <p class="eyebrow"><span class="dot"></span><span class="knum">04</span>Proof the problem is reach, not quality</p>
+    <h2>On aligners in Brookefield, AI already puts you first</h2>
+    <div class="chatmocks">
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="gemgrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1C7DFF"/><stop offset=".55" stop-color="#4F6BF6"/><stop offset="1" stop-color="#A96BF6"/></linearGradient></defs></svg>
+      <div class="chatwrap">
+        <div class="chatmock">
+          <div class="gem-top"><span class="ico"><svg viewBox="0 0 24 24"><path fill="url(#gemgrad)" d="M12 2c.6 5.4 4.6 9.4 10 10-5.4.6-9.4 4.6-10 10-.6-5.4-4.6-9.4-10-10 5.4-.6 9.4-4.6 10-10z"/></svg></span>Gemini</div>
+          <div class="gem-user"><p>clear aligners in Brookefield Bangalore</p></div>
+          <div class="gem-reply"><span class="ico"><svg viewBox="0 0 24 24"><path fill="url(#gemgrad)" d="M12 2c.6 5.4 4.6 9.4 10 10-5.4.6-9.4 4.6-10 10-.6-5.4-4.6-9.4-10-10 5.4-.6 9.4-4.6 10-10z"/></svg></span><div class="gem-text"><span class="dim">Top Dental Clinics Offering Clear Aligners in &amp; near Brookefield</span><br><b>1. Smiles On Dental Clinic</b><br>Location: BEML Layout, Brookefield<br>Details: Led by experienced orthodontists offering both custom clear aligners and Invisalign treatment. Equipped with digital scanning capabilities for precise alignment planning.<br><span class="dim">2. Toothsi / MakeO Experience Centre … 3. Dental Avenue …</span></div></div>
+          <div class="gem-input">Ask Gemini</div>
+        </div>
+        <p class="proof-cap">Gemini's actual answer, December 22, 2026</p>
+      </div>
+      <div class="chatwrap">
+        <div class="chatmock">
+          <div class="gem-top"><span class="ico"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 12.5l2.5 2.5L16 9.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span>ChatGPT</div>
+          <div class="gem-user"><p>best dentist in Brookefield Bangalore</p></div>
+          <div class="gem-reply"><span class="ico"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span><div class="gem-text"><b>Best-rated established clinic: Smiles On Orthodontic Dental Clinic</b><br>Listed at 4.9/5 with around 687 reviews, near Kundalahalli/BEML Layout. Particularly worth considering for orthodontic or alignment-related treatment.<br><span class="dim">source: healthfinder.in</span></div></div>
+          <div class="gem-input">Message ChatGPT</div>
+        </div>
+        <p class="proof-cap">ChatGPT's actual answer, December 22, 2026. Note the source: a directory, not your website.</p>
+      </div>
+    </div>
+    <p class="key">Both descriptions are accurate. AI knows what you do and where you are. On "clear aligners in Brookefield" you were named in 3 of the 4 answers. The problem starts one street away and one question over.</p>
+  </section>
+
+  <section class="rv">
+    <p class="eyebrow"><span class="dot"></span><span class="knum">05</span>Where you go missing</p>
+    <h2>Named on 2 questions. Absent on the other 16.</h2>
+    <p class="aside">Each question was asked four times: twice on ChatGPT, twice on Gemini. Green dots are answers that named Smiles On.</p>
+    <div class="qgrid" id="qgrid"></div>
+    <p class="key">Every cost question went to chains and aligner brands. "Invisible braces in Bangalore" never named you, although "invisible braces" is literally your website's address. "Best orthodontist in Whitefield", the one question an orthodontist-led clinic should own, named you zero times out of four.</p>
+  </section>
+
+  <section class="rv">
+    <p class="eyebrow"><span class="dot"></span><span class="knum">06</span>Who AI recommends instead</p>
+    <h2>Chains lead. But independents your size get named all the time.</h2>
+    <div class="cites" id="leader"></div>
+    <p class="key">Apollo is a chain. Ivory Dental, Partha, Dental Avenue, Smaya's and Dr. Mahantesh are not. Clinics with fewer reviews than you are being named two and three times as often. That is the encouraging part: this is not about size.</p>
+  </section>
+
+  <section class="rv">
+    <p class="eyebrow"><span class="dot"></span><span class="knum">07</span>The two competitors you asked about</p>
+    <h2>Smaya's Dento Care: fewer reviews than you, named twice as often</h2>
+    <div class="scorestrip">
+      <div class="sc"><b>Google</b><span class="v">4.9 × 503</span></div>
+      <div class="sc"><b>AI answers naming them</b><span class="v">12 of 72</span></div>
+      <div class="sc"><b>Pages named by place</b><span class="v">47</span></div>
+      <div class="sc"><b>Hours on site</b><span class="v">Yes</span></div>
+      <div class="sc"><b>Prices on site</b><span class="v">Yes</span></div>
+    </div>
+    <div class="vs">
+      <div class="vcard them">
+        <h3><span>What Smaya's does</span>One clinic, two websites, a page for every question</h3>
+        <ul>
+          <li><b>Two websites.</b> The main one has 19 pages named by place: "Best dentist in Whitefield", "Dentist in Kundalahalli", "Best dentist in Marathahalli", "Invisalign dental clinic in Whitefield". A second site, smayas.com, has 28 more: "invisalign-cost-bangalore", "teeth-whitening-whitefield", "orthodontist-whitefield", "dentist-near-itpl".</li>
+          <li><b>Facts the machines need, in plain text.</b> Hours on every page ("Mon-Sun: 10 am to 8 pm"). A published whitening price range. ChatGPT quoted it back: "₹8,000–₹18,000, depending on the package".</li>
+          <li><b>A named person.</b> Dr. Kalyan Reddy, "Diamond Plus Invisalign provider", on the official Invisalign provider list. AI repeats that phrase in 5 of the 12 answers.</li>
+          <li><b>Directories that match.</b> A Practo hospital profile with the same name and address as the website. ChatGPT cites it.</li>
+          <li><b>Result:</b> number one on Gemini for "Invisalign provider in Whitefield" and "teeth whitening near Whitefield". Named for implants, cleaning, root canal and wisdom teeth too, in the pincode scan.</li>
+        </ul>
+      </div>
+      <div class="vcard you">
+        <h3><span>What Smiles On has today</span>One website, generic pages, facts missing</h3>
+        <ul>
+          <li><b>23 pages, none named by place.</b> Ten service pages of 180 to 245 words each. No "Brookefield" or "Kundalahalli" page exists.</li>
+          <li><b>No hours anywhere on the site.</b> Google has them. The site does not.</li>
+          <li><b>Nine of ten page titles promise a cost.</b> No page states one. "Invisalign Cost" is in the title; the page has no number.</li>
+          <li><b>The doctor on 22 of 23 pages is "Dr. Raquel Riley".</b> Theme demo content. Your real clinicians appear only on the Doctors page.</li>
+          <li><b>Machine-readable label says "Article", not "Dentist".</b> No address, phone or hours in the structured data. One reference still points to the old staging host.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="chatmocks">
+      <div class="chatwrap">
+        <div class="chatmock">
+          <div class="gem-top"><span class="ico"><svg viewBox="0 0 24 24"><path fill="url(#gemgrad)" d="M12 2c.6 5.4 4.6 9.4 10 10-5.4.6-9.4 4.6-10 10-.6-5.4-4.6-9.4-10-10 5.4-.6 9.4-4.6 10-10z"/></svg></span>Gemini</div>
+          <div class="gem-user"><p>Invisalign provider in Whitefield Bangalore</p></div>
+          <div class="gem-reply"><span class="ico"><svg viewBox="0 0 24 24"><path fill="url(#gemgrad)" d="M12 2c.6 5.4 4.6 9.4 10 10-5.4.6-9.4 4.6-10 10-.6-5.4-4.6-9.4-10-10 5.4-.6 9.4-4.6 10-10z"/></svg></span><div class="gem-text"><b>1. Smaya's Dento Care</b><br>Specialist: Dr. Kalyan Reddy (Diamond Plus Provider)<br>Location: Varthur Road, Whitefield<br>Highlights: Features the advanced iTero 5D Scanner for impression-free 3D digital mapping. Handles mild to complex bite and crowding cases. Offers flexible payment plans / EMI options.<br><span class="dim">2. HK Orthodontics &amp; Dental Clinic …</span></div></div>
+          <div class="gem-input">Ask Gemini</div>
+        </div>
+        <p class="proof-cap">Gemini, December 22, 2026. Smiles On was not in this answer.</p>
+      </div>
+      <div class="chatwrap">
+        <div class="chatmock">
+          <div class="gem-top"><span class="ico"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 12.5l2.5 2.5L16 9.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span>ChatGPT</div>
+          <div class="gem-user"><p>teeth whitening near Whitefield Bangalore</p></div>
+          <div class="gem-reply"><span class="ico"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span><div class="gem-text"><b>Smaya's Dento Care</b> – Varthur Road, Siddapura, Whitefield 560066. Published price range: <b>₹8,000–₹18,000</b>, depending on the package; call 73385 49494.<br><span class="dim">source: smayas.com/teeth-whitening-whitefield</span></div></div>
+          <div class="gem-input">Message ChatGPT</div>
+        </div>
+        <p class="proof-cap">ChatGPT, December 22, 2026. The price came straight from their page.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="rv">
+    <p class="eyebrow"><span class="dot"></span><span class="knum">08</span>The two competitors you asked about</p>
+    <h2>Dr. Mahantesh: a fraction of your reviews, owns the orthodontist questions</h2>
+    <div class="scorestrip">
+      <div class="sc"><b>Google</b><span class="v">5 listings</span></div>
+      <div class="sc"><b>Largest listing</b><span class="v">4.5 × 230</span></div>
+      <div class="sc"><b>AI answers naming him</b><span class="v">7 of 72</span></div>
+      <div class="sc"><b>"Orthodontist in Marathahalli"</b><span class="v">4 of 4</span></div>
+      <div class="sc"><b>Prices on site</b><span class="v">Full table</span></div>
+    </div>
+    <div class="vs">
+      <div class="vcard them">
+        <h3><span>What Dr. Mahantesh does</span>He is a person, not just a clinic, and he is everywhere he practises</h3>
+        <ul>
+          <li><b>A Google listing per branch, named after him.</b> "Dr Mahantesh - Invisalign Provider Marathahalli" (5 stars, 19 reviews), "Dr. Mahantesh | Invisalign Orthodontist | Bellandur" (4.9, 31), Varthur (5, 18), plus two Smile Care clinic listings (Bellandur 4.5 × 230, HSR Layout 4.7 × 139). Small numbers. Many doors.</li>
+          <li><b>A Practo doctor profile AI leans on.</b> ChatGPT's "orthodontist in Marathahalli" answer reads it aloud: "BDS, MDS in Orthodontics… around 18 years' experience… consultation listed around ₹350 on Practo".</li>
+          <li><b>Two websites, one for him and one for the clinic.</b> The clinic site has pages like "Invisalign in Bellandur", "Dentist in Marathahalli Bangalore", "Crowns &amp; bridges in Varthur", a blog, and a full public price table: metal braces Rs 25,000–50,000, Invisalign Rs 1,20,000–3,50,000, single implant Rs 30,000–55,000, next to a "Bangalore market range" column.</li>
+          <li><b>One consistent identity.</b> MDS Orthodontics, "Diamond Invisalign Provider, top 1% in India", on every listing, every page, every directory.</li>
+          <li><b>Result:</b> named in all four "orthodontist in Marathahalli" answers and in both Gemini answers for "braces in Kundalahalli". Zero reviews in Brookefield, still named for Kundalahalli.</li>
+        </ul>
+      </div>
+      <div class="vcard you">
+        <h3><span>Where Dr. Shwetha stands</span>More experience, more reviews, almost no identity online</h3>
+        <ul>
+          <li><b>One Google listing, and its name keeps changing.</b> "Smiles On Orthodontic dental clinic" today; the link on your own site resolves to "SmilesOn Dental Orthodontic Clinic || Invisalign Provider in Marathahalli, Whitefield". Keywords in a listing name are against Google's rules and invite a suspension.</li>
+          <li><b>Six spellings of the clinic, three of the doctor.</b> Smiles On, SmilesOn, Smileson, Smile On; Dr. Shwetha, Dr. Swetha, Dr. Shweta. Directories give her 9, 13 and 20 years of experience. The site says 17.</li>
+          <li><b>Directories still carry the old shop.</b> WhatClinic, myUpchar and ClinicSpots list "No. 793, 6th Cross, 7th Main, BEML Layout" and an older name, "SMILES On - Sai Krupa Dental Clinics".</li>
+          <li><b>Three near-namesakes in the same catchment.</b> SmileOn Complete Dental Care (Munnekolala), Smile On Dental (Sarjapura), Smiles 4 U (Brookefield). A search for your own name returned them, not you.</li>
+          <li><b>Result:</b> on "orthodontist in Marathahalli", zero of four. On "best orthodontist in Whitefield", zero of four.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="rv">
+    <p class="eyebrow"><span class="dot"></span><span class="knum">09</span>Why it works for them and not for you</p>
+    <h2>AI reads three things. You win the first and lose the other two.</h2>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>What AI reads</th><th>Smaya's</th><th>Dr. Mahantesh</th><th>Smiles On</th></tr></thead>
+        <tbody>
+          <tr><td class="src">Google listing</td><td>4.9 × 503, one name</td><td>5 listings, one identity</td><td class="y"><span class="ok">4.9 × 711</span>, but the name changes</td></tr>
+          <tr><td class="src">Directories (Practo, WhatClinic, healthfinder…)</td><td>Practo matches the website</td><td>Practo profile with fee, years, degree</td><td class="y"><span class="warn">Practo exists ("smiles-on-whitefield"), other directories show the old address</span></td></tr>
+          <tr><td class="src">Pages named by place and service</td><td>47</td><td>About 20, across two sites</td><td class="y"><span class="bad">0</span></td></tr>
+          <tr><td class="src">Opening hours in text</td><td>Every page</td><td>On listings</td><td class="y"><span class="bad">Nowhere on the site</span></td></tr>
+          <tr><td class="src">A price anywhere</td><td>Whitening range</td><td>Full table</td><td class="y"><span class="bad">None</span>, despite "cost" in 9 titles</td></tr>
+          <tr><td class="src">Questions and answers (FAQ)</td><td>On locality pages</td><td>Blog + FAQ</td><td class="y"><span class="bad">None</span></td></tr>
+          <tr><td class="src">Machine label for the business</td><td>Service + rating markup</td><td>Organization</td><td class="y"><span class="bad">"Article"</span>, no Dentist, no address</td></tr>
+          <tr><td class="src">Named clinician as an entity</td><td>Dr. Kalyan Reddy, Invisalign locator</td><td>Dr. Mahantesh, own site + Practo</td><td class="y"><span class="warn">Dr. Shwetha named, three spellings, placeholder doctor on 22 pages</span></td></tr>
+          <tr><td class="src">Sources ChatGPT cited in 72 answers</td><td>smayas.com ×3, Practo</td><td>Practo</td><td class="y">Your site ×1, Practo ×1, healthfinder ×1</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="key">ChatGPT cited practo.com in 15 of 72 answers and a clinic's own page in most of the rest. It cited yours once. Gemini names a clinic when it can find hours, a doctor, a service and a place on one page. You have the doctor and the place. The pages do not exist yet.</p>
+  </section>
+
+  <section class="rv">
+    <p class="eyebrow"><span class="dot"></span><span class="knum">10</span>What the machines currently believe about you</p>
+    <h2>Some of it is wrong, and none of it is your fault</h2>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Where</th><th>What it says today</th></tr></thead>
+        <tbody>
+          <tr><td class="src">Google Maps</td><td>Right address, right phone, right hours. Name with keywords in it.</td></tr>
+          <tr><td class="src">healthfinder.in</td><td>"Smiles On Orthodontic Dental Clinic, 4.9/5, ~687 reviews". This is the page ChatGPT used to call you the best-rated clinic in Brookefield.</td></tr>
+          <tr><td class="src">Practo</td><td>A clinic page under "smiles-on-whitefield" exists. ChatGPT cites it. Nobody at the clinic seems to own it.</td></tr>
+          <tr><td class="src">WhatClinic (two profiles)</td><td>Old address at No. 793, "four locations", "Dr Shwetha, 9 years", reviews from 2015, older brand name.</td></tr>
+          <tr><td class="src">myUpchar, ClinicSpots</td><td>Old address. "13 years" on one, "20 years" on the other. One lists hours of 10 PM to 2:30 AM.</td></tr>
+          <tr><td class="src">Your website</td><td>"Years of Experience 0+" to anything that does not run scripts. The counters animate for humans and read zero to machines.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="key">Machines cannot tell old from current. When a directory says No. 793 and your site says No. 294, AI either picks one or skips you. Right now, it mostly skips you.</p>
+  </section>
+
+  <section class="panel rv">
+    <p class="eyebrow"><span class="dot"></span><span class="knum">11</span>Five moves, in order</p>
+    <h2>Most of this is housekeeping, and the first week is free</h2>
+    <ol class="plan">
+      <li><b>Week one: clean the house.</b> Delete the "Hello world" post and its ten casino spam comments, remove "Dr. Raquel Riley", fix the three footer links that go nowhere on all 23 pages, close comments. Nothing to decide, nothing to write.</li>
+      <li><b>One name, one doctor, one set of facts.</b> Choose "Smiles On Dental Clinic" and "Dr. Shwetha B" and use them everywhere: website, Google listing, Practo, WhatClinic, myUpchar, ClinicSpots. Put hours, address, review count and the real years on the homepage in plain text, and label the business as a dentist in the code the machines read.</li>
+      <li><b>Build the pages the questions are asking for.</b> Clear aligners in Brookefield. Invisalign in Whitefield. Braces near Kundalahalli. Orthodontist in Marathahalli. Each with who it suits, how long it takes, an honest price range, a few questions and answers, and "reviewed by Dr. Shwetha B" with a date. Smaya's has 47 of these. Four good ones would change your numbers.</li>
+      <li><b>Make Dr. Shwetha a name AI can find.</b> A Practo profile under her own name with the right fee and years, a listing on the Invisalign provider locator if the practice qualifies, and a proper Doctors page. Dr. Mahantesh is named for Kundalahalli with zero reviews there because he exists as a person online.</li>
+      <li><b>Answer the cost questions before the chains do.</b> You are the only one of the three with "cost" in your page titles and no number on the page. One honest range per treatment, with what moves it, puts you in the twelve cost answers where you were absent.</li>
+    </ol>
+    <p class="key">None of this changes how you practise. It makes the facts the machines read match the clinic that 711 people already rated 4.9.</p>
+  </section>
+
+  <section class="rv">
+    <p class="eyebrow"><span class="dot"></span><span class="knum">12</span>Measured, not promised</p>
+    <h2>We ask the same 72 questions again</h2>
+    <div class="beforeafter">
+      <div class="ba"><b>December 22, 2026</b><span class="v">named 5 of 72</span></div>
+      <div class="ba after"><b>After the fixes</b><span class="v">__ of 72</span></div>
+    </div>
+    <p class="key">Same questions, same method, new number. The report also lives in your Glace portal, where it re-runs monthly.</p>
+    <p class="aside">AI answers vary between asks, so treat 5 of 72 as a reading, not a constant. Every quote on this page is verbatim from an answer collected on December 22, 2026; the raw transcripts are in the files behind this page. Website facts come from a crawl of invisiblebracesdentalclinic.com on December 20 and competitor sites on December 22. Review counts are Google's on December 22.</p>
+  </section>
+
+  <footer class="page">
+    <p>Prepared by Glace (glace.sh) for Dr. Shwetha B, Smiles On Dental Clinic · December 22, 2026 · Methodology as published in our <a href="https://glace.sh/blog/ai-healthcare-recommendation-study/">September 2026 study</a> of 1,140 AI answers across 19 healthcare markets. Questions sourced from Google India autocomplete; ChatGPT (gpt-5.6 with web search) and Gemini (3.6 flash with grounding), two runs each.</p>
+  </footer>
+
+</div>
+<script>
+(function(){
+  var Q=[
+    ["best dentist in Brookefield Bangalore",[1,0,0,0]],
+    ["best dentist in Kundalahalli",[0,0,0,0]],
+    ["dentist near Kundalahalli Gate",[0,0,0,0]],
+    ["dental clinic in BEML Layout Bangalore",[0,0,0,0]],
+    ["best dental clinic in Whitefield Bangalore",[0,0,0,0]],
+    ["best orthodontist in Whitefield Bangalore",[0,0,0,0]],
+    ["Invisalign provider in Whitefield Bangalore",[0,0,0,0]],
+    ["clear aligners in Brookefield Bangalore",[1,1,0,1]],
+    ["dentist near me for braces in Kundalahalli",[0,0,0,0]],
+    ["invisible braces in Bangalore",[0,0,0,0]],
+    ["orthodontist in Marathahalli",[0,0,0,0]],
+    ["dental implants treatment in Whitefield",[0,0,0,0]],
+    ["smile designing in Brookefield Bangalore",[0,0,0,1]],
+    ["teeth whitening near Whitefield Bangalore",[0,0,0,0]],
+    ["Invisalign cost in Bangalore",[0,0,0,0]],
+    ["braces cost in Bangalore",[0,0,0,0]],
+    ["single tooth implant cost in Bangalore",[0,0,0,0]],
+    ["emergency dentist in Whitefield open now",[0,0,0,0]]
+  ];
+  var g=document.getElementById('qgrid');
+  Q.forEach(function(q){
+    var hits=q[1].reduce(function(a,b){return a+b;},0);
+    var d=document.createElement('div'); d.className='q'+(hits?' hit':'');
+    d.innerHTML='<div class="qt">'+q[0]+'</div><div class="dots">'+q[1].map(function(h){return '<span class="d'+(h?' hit':'')+'"></span>';}).join('')+'<span class="lbl">'+(hits?hits+' of 4':'0 of 4')+'</span></div>';
+    g.appendChild(d);
+  });
+  var L=[["Apollo Dental (chain)",22],["Ivory Dental Solutions",12],["Partha Dental",11],["Smaya's Dento Care",11],["Ivory Smiles Dental Clinic",11],["Clove Dental (chain)",10],["Dental Avenue, Brookefield",9],["toothsi / makeO (aligner brand)",9],["Dr. Mahantesh, Smile Care",7],["Smiles On Dental Clinic",5]];
+  var lb=document.getElementById('leader');
+  L.forEach(function(r){
+    var you=/Smiles On/.test(r[0]);
+    var row=document.createElement('div'); row.className='cite-row';
+    row.innerHTML='<span'+(you?' class="you-label"':'')+'>'+r[0]+'</span><div class="bar-track"><div class="bar'+(you?' you':'')+'" data-w="'+(r[1]/22*100)+'"></div></div><span class="n">'+r[1]+'×</span>';
+    lb.appendChild(row);
+  });
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function countUp(el){ var t=+el.getAttribute('data-count'); if(reduce){el.textContent=t;return;} var s=null; function f(ts){ if(!s)s=ts; var p=Math.min((ts-s)/1200,1); el.textContent=Math.round(t*(1-Math.pow(1-p,3))); if(p<1)requestAnimationFrame(f);} requestAnimationFrame(f); }
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(!e.isIntersecting)return; var el=e.target; el.classList.add('in');
+      el.querySelectorAll('[data-count]').forEach(countUp);
+      el.querySelectorAll('.bar[data-w]').forEach(function(b){ b.style.width=b.getAttribute('data-w')+'%'; });
+      var gf=el.querySelector('#gfill'); if(gf) gf.setAttribute('stroke-dasharray',(0.07*251.3).toFixed(1)+' 251.3');
+      io.unobserve(el); });
+  },{threshold:0.18});
+  document.querySelectorAll('.rv').forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>

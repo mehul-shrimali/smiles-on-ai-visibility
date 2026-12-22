@@ -1,0 +1,16 @@
+
+### https://drmahanteshorthodontist.com/
+  bytes=173792 title=Best Invisalign Orthodontist in Bangalore | Dr. Mahantesh Chinagundi
+  h1=[]
+  words~741 | rupee-prices:0 | FAQ:0 | hours:0 | schema:['BreadcrumbList', 'EntryPoint', 'ImageObject', 'ListItem', 'PropertyValueSpecification', 'ReadAction', 'SearchAction', 'WebPage', 'WebSite']
+  doctors:['Dr Mahantesh Chinagundi', 'Dr. Mahantesh', 'Dr. Mahantesh Chinagundi']
+  h2s=['Diamond Invisalign Provider', 'Copyright © 2026 Smile Care Orthodontic Cente']
+  text:  Best Invisalign Orthodontist in Bangalore | Dr. Mahantesh Chinagundi Skip to content Call Us +91 9535281780 Top 1% Diamond Provider Pan India Founded and directed by Dr. Mahantesh Chinagundi (BDS, MDS – Orthodontics & Dentofacial Orthopaedics), Smile Care is a trusted name in modern dentistry with personalized, high-quality, and ethical treatment plans. With over 12 years of experience in orthodontics, implantology, and cosmetic dentistry, our t
+
+### https://smilecareorthodental4u.com/
+  bytes=350400 title=Best Orthodontist in Bangalore | MDS Specialist | Smile Care
+  h1=['Best Orthodontist in Bangalore - Smile Care']
+  words~1589 | rupee-prices:45 | FAQ:1 | hours:0 | schema:['BreadcrumbList', 'EntryPoint', 'ImageObject', 'ListItem', 'Organization', 'PropertyValueSpecification', 'ReadAction', 'SearchAction', 'WebSite']
+  doctors:['Dr. Mahantesh', 'Dr. Mahantesh Chinagundi', 'Dr. Namrata', 'Dr. Namrata Mahantesh', 'Dr. Sirse Namrata']
+  h2s=['For confident smiles across every age group', 'About Smile Care — Who We Are', 'Services We Provide', 'Services We Provide', 'Doctor Overview', 'Meet Our Dental Experts', 'Dr. Mahantesh Chinagundi', 'Dr. Sirse Namrata', 'Why Choose Us', 'Treatment Cost Comparison — Smile Care vs Ban', 'Why Families Choose Smile Care as Their Denta', 'Patient Voices']
+  text:  Best Orthodontist in Bangalore | MDS Specialist | Smile Care Skip to content Best Orthodontist in Bangalore - Smile Care For confident smiles across every age group Smile Care Orthodontic Center is a multispecialty dental clinic in Bangalore led by Dr. Mahantesh Chinagundi, BDS MDS in Orthodontics and Dentofacial Orthopaedics. With 20 years of clinical experience and Diamond Invisalign Provider status — ranking in the top 1% across India — our t

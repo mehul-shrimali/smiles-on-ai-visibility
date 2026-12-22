@@ -1,0 +1,12 @@
+{
+ "question_id": "emergency-whitefield",
+ "question": "emergency dentist in Whitefield open now",
+ "block": "urgency",
+ "system": "chatgpt",
+ "run": 1,
+ "model": "gpt-5.6-luna",
+ "cost_usd": 0.032594,
+ "elapsed_s": 12.4,
+ "fetched_at": "2026-12-22T06:31:39.497624+00:00",
+ "answer_text": "Assuming you mean **Whitefield, Bengaluru**: it’s about **12:01 PM local time**, and these clinics list hours that indicate they should be open now:\n\n- **Smilemax Dental Clinic** — **9:00 AM–8:00 PM**  \n  Hagadur Main Road, near Basaveshwara Temple. Emergency care; call before going. ([smilemaxdentalclinic.com](https://smilemaxdentalclinic.com/?utm_source=openai))\n- **Apollo Dental Clinic, Whitefield** — **9:30 AM–8:00 PM, Mon–Sat**; advertises **24/7 emergency availability**  \n  Near Forum Value Mall — **1800 102 0288**. ([apollodental.in](https://www.apollodental.in/bengaluru/whitefield/our-clinics/apollo-dental-clinic-in-whitefield?utm_source=openai))\n- **National Dental Care, Whitefield** — **9:00 AM–9:00 PM daily**, with an emergency contact option  \n  ITPL Main Road, near Manipal Hospital 1. ([nationaldentalcare.in](https://www.nationaldentalcare.in/dental-clinic-in-whitefield/?utm_source=openai))\n- **Growing Smiles Dentists** — open **7 days** and accepts same-day emergency cases  \n  Call **+91 93193 73963**. ([growingsmilesdentists.com](https://www.growingsmilesdentists.com/treatments/emergency-dentist-whitefield-bangalore?utm_source=openai))\n- **Terra Dental** — emergency care, Whitefield–Hoskote Road, Ardendale  \n  Call **+91 90356 67781**. ([terradental.in](https://terradental.in/emergency?utm_source=openai))\n\n**Call first**, since “open” hours don’t always guarantee a dentist is immediately available. If you have facial swelling affecting breathing/swallowing, uncontrolled bleeding, or major trauma, go to the nearest hospital emergency department."
+}
