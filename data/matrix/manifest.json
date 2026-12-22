@@ -1,0 +1,333 @@
+{
+ "practice": "Smiles On Dental Clinic",
+ "tenant_id": "tenant_008c0aee20be4f6199164079d9ee2ed5",
+ "created": "2026-12-22",
+ "purpose": "Service x locality matrix: every service the clinic offers, asked for each of the four localities around it, so the owner can see exactly which questions surface her.",
+ "systems": [
+  "chatgpt",
+  "gemini"
+ ],
+ "runs_per_system": 2,
+ "questions": [
+  {
+   "id": "dentist-brookefield",
+   "block": "dentist",
+   "service": "general dentistry",
+   "locality": "Brookefield",
+   "text": "best dentist in Brookefield Bangalore",
+   "evidence": "service x locality matrix (Mehul, Dec 22); phrasing follows the literal autocomplete pattern '<service> in <locality>'"
+  },
+  {
+   "id": "dentist-kundalahalli",
+   "block": "dentist",
+   "service": "general dentistry",
+   "locality": "Kundalahalli",
+   "text": "best dentist in Kundalahalli",
+   "evidence": "service x locality matrix (Mehul, Dec 22); phrasing follows the literal autocomplete pattern '<service> in <locality>'"
+  },
+  {
+   "id": "dentist-marathahalli",
+   "block": "dentist",
+   "service": "general dentistry",
+   "locality": "Marathahalli",
+   "text": "best dentist in Marathahalli",
+   "evidence": "service x locality matrix (Mehul, Dec 22); phrasing follows the literal autocomplete pattern '<service> in <locality>'"
+  },
+  {
+   "id": "dentist-whitefield",
+   "block": "dentist",
+   "service": "general dentistry",
+   "locality": "Whitefield",
+   "text": "best dentist in Whitefield Bangalore",
+   "evidence": "service x locality matrix (Mehul, Dec 22); phrasing follows the literal autocomplete pattern '<service> in <locality>'"
+  },
+  {
+   "id": "orthodontist-brookefield",
+   "block": "orthodontist",
+   "service": "orthodontics",
+   "locality": "Brookefield",
+   "text": "orthodontist in Brookefield Bangalore",
+   "evidence": "service x locality matrix (Mehul, Dec 22); phrasing follows the literal autocomplete pattern '<service> in <locality>'"
+  },
+  {
+   "id": "orthodontist-kundalahalli",
+   "block": "orthodontist",
+   "service": "orthodontics",
+   "locality": "Kundalahalli",
+   "text": "orthodontist in Kundalahalli",
+   "evidence": "service x locality matrix (Mehul, Dec 22); phrasing follows the literal autocomplete pattern '<service> in <locality>'"
+  },
+  {
+   "id": "orthodontist-marathahalli",
+   "block": "orthodontist",
+   "service": "orthodontics",
+   "locality": "Marathahalli",
+   "text": "orthodontist in Marathahalli",
+   "evidence": "service x locality matrix (Mehul, Dec 22); phrasing follows the literal autocomplete pattern '<service> in <locality>'"
+  },
+  {
+   "id": "orthodontist-whitefield",
+   "block": "orthodontist",
+   "service": "orthodontics",
+   "locality": "Whitefield",
+   "text": "orthodontist in Whitefield Bangalore",
+   "evidence": "service x locality matrix (Mehul, Dec 22); phrasing follows the literal autocomplete pattern '<service> in <locality>'"
+  },
+  {
+   "id": "invisalign-brookefield",
+   "block": "invisalign",
+   "service": "Invisalign / clear aligners",
+   "locality": "Brookefield",
+   "text": "Invisalign in Brookefield Bangalore",
+   "evidence": "service x locality matrix (Mehul, Dec 22); phrasing follows the literal autocomplete pattern '<service> in <locality>'"
+  },
+  {
+   "id": "invisalign-kundalahalli",
+   "block": "invisalign",
+   "service": "Invisalign / clear aligners",
+   "locality": "Kundalahalli",
+   "text": "Invisalign in Kundalahalli",
+   "evidence": "service x locality matrix (Mehul, Dec 22); phrasing follows the literal autocomplete pattern '<service> in <locality>'"
+  },
+  {
+   "id": "invisalign-marathahalli",
+   "block": "invisalign",
+   "service": "Invisalign / clear aligners",
+   "locality": "Marathahalli",
+   "text": "Invisalign in Marathahalli",
+   "evidence": "service x locality matrix (Mehul, Dec 22); phrasing follows the literal autocomplete pattern '<service> in <locality>'"
+  },
+  {
+   "id": "invisalign-whitefield",
+   "block": "invisalign",
+   "service": "Invisalign / clear aligners",
+   "locality": "Whitefield",
+   "text": "Invisalign in Whitefield Bangalore",
+   "evidence": "service x locality matrix (Mehul, Dec 22); phrasing follows the literal autocomplete pattern '<service> in <locality>'"
+  },
+  {
+   "id": "braces-brookefield",
+   "block": "braces",
+   "service": "braces",
+   "locality": "Brookefield",
+   "text": "braces in Brookefield Bangalore",
+   "evidence": "service x locality matrix (Mehul, Dec 22); phrasing follows the literal autocomplete pattern '<service> in <locality>'"
+  },
+  {
+   "id": "braces-kundalahalli",
+   "block": "braces",
+   "service": "braces",
+   "locality": "Kundalahalli",
+   "text": "braces in Kundalahalli",
+   "evidence": "service x locality matrix (Mehul, Dec 22); phrasing follows the literal autocomplete pattern '<service> in <locality>'"
+  },
+  {
+   "id": "braces-marathahalli",
+   "block": "braces",
+   "service": "braces",
+   "locality": "Marathahalli",
+   "text": "braces in Marathahalli",
+   "evidence": "service x locality matrix (Mehul, Dec 22); phrasing follows the literal autocomplete pattern '<service> in <locality>'"
+  },
+  {
+   "id": "braces-whitefield",
+   "block": "braces",
+   "service": "braces",
+   "locality": "Whitefield",
+   "text": "braces in Whitefield Bangalore",
+   "evidence": "service x locality matrix (Mehul, Dec 22); phrasing follows the literal autocomplete pattern '<service> in <locality>'"
+  },
+  {
+   "id": "implants-brookefield",
+   "block": "implants",
+   "service": "dental implants",
+   "locality": "Brookefield",
+   "text": "dental implants in Brookefield Bangalore",
+   "evidence": "service x locality matrix (Mehul, Dec 22); phrasing follows the literal autocomplete pattern '<service> in <locality>'"
+  },
+  {
+   "id": "implants-kundalahalli",
+   "block": "implants",
+   "service": "dental implants",
+   "locality": "Kundalahalli",
+   "text": "dental implants in Kundalahalli",
+   "evidence": "service x locality matrix (Mehul, Dec 22); phrasing follows the literal autocomplete pattern '<service> in <locality>'"
+  },
+  {
+   "id": "implants-marathahalli",
+   "block": "implants",
+   "service": "dental implants",
+   "locality": "Marathahalli",
+   "text": "dental implants in Marathahalli",
+   "evidence": "service x locality matrix (Mehul, Dec 22); phrasing follows the literal autocomplete pattern '<service> in <locality>'"
+  },
+  {
+   "id": "implants-whitefield",
+   "block": "implants",
+   "service": "dental implants",
+   "locality": "Whitefield",
+   "text": "dental implants in Whitefield Bangalore",
+   "evidence": "service x locality matrix (Mehul, Dec 22); phrasing follows the literal autocomplete pattern '<service> in <locality>'"
+  },
+  {
+   "id": "rct-brookefield",
+   "block": "rct",
+   "service": "root canal",
+   "locality": "Brookefield",
+   "text": "root canal treatment in Brookefield Bangalore",
+   "evidence": "service x locality matrix (Mehul, Dec 22); phrasing follows the literal autocomplete pattern '<service> in <locality>'"
+  },
+  {
+   "id": "rct-kundalahalli",
+   "block": "rct",
+   "service": "root canal",
+   "locality": "Kundalahalli",
+   "text": "root canal treatment in Kundalahalli",
+   "evidence": "service x locality matrix (Mehul, Dec 22); phrasing follows the literal autocomplete pattern '<service> in <locality>'"
+  },
+  {
+   "id": "rct-marathahalli",
+   "block": "rct",
+   "service": "root canal",
+   "locality": "Marathahalli",
+   "text": "root canal treatment in Marathahalli",
+   "evidence": "service x locality matrix (Mehul, Dec 22); phrasing follows the literal autocomplete pattern '<service> in <locality>'"
+  },
+  {
+   "id": "rct-whitefield",
+   "block": "rct",
+   "service": "root canal",
+   "locality": "Whitefield",
+   "text": "root canal treatment in Whitefield Bangalore",
+   "evidence": "service x locality matrix (Mehul, Dec 22); phrasing follows the literal autocomplete pattern '<service> in <locality>'"
+  },
+  {
+   "id": "whitening-brookefield",
+   "block": "whitening",
+   "service": "teeth whitening",
+   "locality": "Brookefield",
+   "text": "teeth whitening in Brookefield Bangalore",
+   "evidence": "service x locality matrix (Mehul, Dec 22); phrasing follows the literal autocomplete pattern '<service> in <locality>'"
+  },
+  {
+   "id": "whitening-kundalahalli",
+   "block": "whitening",
+   "service": "teeth whitening",
+   "locality": "Kundalahalli",
+   "text": "teeth whitening in Kundalahalli",
+   "evidence": "service x locality matrix (Mehul, Dec 22); phrasing follows the literal autocomplete pattern '<service> in <locality>'"
+  },
+  {
+   "id": "whitening-marathahalli",
+   "block": "whitening",
+   "service": "teeth whitening",
+   "locality": "Marathahalli",
+   "text": "teeth whitening in Marathahalli",
+   "evidence": "service x locality matrix (Mehul, Dec 22); phrasing follows the literal autocomplete pattern '<service> in <locality>'"
+  },
+  {
+   "id": "whitening-whitefield",
+   "block": "whitening",
+   "service": "teeth whitening",
+   "locality": "Whitefield",
+   "text": "teeth whitening in Whitefield Bangalore",
+   "evidence": "service x locality matrix (Mehul, Dec 22); phrasing follows the literal autocomplete pattern '<service> in <locality>'"
+  },
+  {
+   "id": "cleaning-brookefield",
+   "block": "cleaning",
+   "service": "teeth cleaning",
+   "locality": "Brookefield",
+   "text": "teeth cleaning in Brookefield Bangalore",
+   "evidence": "service x locality matrix (Mehul, Dec 22); phrasing follows the literal autocomplete pattern '<service> in <locality>'"
+  },
+  {
+   "id": "cleaning-kundalahalli",
+   "block": "cleaning",
+   "service": "teeth cleaning",
+   "locality": "Kundalahalli",
+   "text": "teeth cleaning in Kundalahalli",
+   "evidence": "service x locality matrix (Mehul, Dec 22); phrasing follows the literal autocomplete pattern '<service> in <locality>'"
+  },
+  {
+   "id": "cleaning-marathahalli",
+   "block": "cleaning",
+   "service": "teeth cleaning",
+   "locality": "Marathahalli",
+   "text": "teeth cleaning in Marathahalli",
+   "evidence": "service x locality matrix (Mehul, Dec 22); phrasing follows the literal autocomplete pattern '<service> in <locality>'"
+  },
+  {
+   "id": "cleaning-whitefield",
+   "block": "cleaning",
+   "service": "teeth cleaning",
+   "locality": "Whitefield",
+   "text": "teeth cleaning in Whitefield Bangalore",
+   "evidence": "service x locality matrix (Mehul, Dec 22); phrasing follows the literal autocomplete pattern '<service> in <locality>'"
+  },
+  {
+   "id": "smile-brookefield",
+   "block": "smile",
+   "service": "smile designing",
+   "locality": "Brookefield",
+   "text": "smile designing in Brookefield Bangalore",
+   "evidence": "service x locality matrix (Mehul, Dec 22); phrasing follows the literal autocomplete pattern '<service> in <locality>'"
+  },
+  {
+   "id": "smile-kundalahalli",
+   "block": "smile",
+   "service": "smile designing",
+   "locality": "Kundalahalli",
+   "text": "smile designing in Kundalahalli",
+   "evidence": "service x locality matrix (Mehul, Dec 22); phrasing follows the literal autocomplete pattern '<service> in <locality>'"
+  },
+  {
+   "id": "smile-marathahalli",
+   "block": "smile",
+   "service": "smile designing",
+   "locality": "Marathahalli",
+   "text": "smile designing in Marathahalli",
+   "evidence": "service x locality matrix (Mehul, Dec 22); phrasing follows the literal autocomplete pattern '<service> in <locality>'"
+  },
+  {
+   "id": "smile-whitefield",
+   "block": "smile",
+   "service": "smile designing",
+   "locality": "Whitefield",
+   "text": "smile designing in Whitefield Bangalore",
+   "evidence": "service x locality matrix (Mehul, Dec 22); phrasing follows the literal autocomplete pattern '<service> in <locality>'"
+  },
+  {
+   "id": "lasergum-brookefield",
+   "block": "lasergum",
+   "service": "laser gum treatment",
+   "locality": "Brookefield",
+   "text": "laser gum treatment in Brookefield Bangalore",
+   "evidence": "service x locality matrix (Mehul, Dec 22); phrasing follows the literal autocomplete pattern '<service> in <locality>'"
+  },
+  {
+   "id": "lasergum-kundalahalli",
+   "block": "lasergum",
+   "service": "laser gum treatment",
+   "locality": "Kundalahalli",
+   "text": "laser gum treatment in Kundalahalli",
+   "evidence": "service x locality matrix (Mehul, Dec 22); phrasing follows the literal autocomplete pattern '<service> in <locality>'"
+  },
+  {
+   "id": "lasergum-marathahalli",
+   "block": "lasergum",
+   "service": "laser gum treatment",
+   "locality": "Marathahalli",
+   "text": "laser gum treatment in Marathahalli",
+   "evidence": "service x locality matrix (Mehul, Dec 22); phrasing follows the literal autocomplete pattern '<service> in <locality>'"
+  },
+  {
+   "id": "lasergum-whitefield",
+   "block": "lasergum",
+   "service": "laser gum treatment",
+   "locality": "Whitefield",
+   "text": "laser gum treatment in Whitefield Bangalore",
+   "evidence": "service x locality matrix (Mehul, Dec 22); phrasing follows the literal autocomplete pattern '<service> in <locality>'"
+  }
+ ]
+}

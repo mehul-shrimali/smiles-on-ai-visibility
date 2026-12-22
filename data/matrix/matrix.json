@@ -1,0 +1,1286 @@
+{
+ "answers": 160,
+ "hits": 20,
+ "services": [
+  "general dentistry",
+  "orthodontics",
+  "Invisalign / clear aligners",
+  "braces",
+  "dental implants",
+  "root canal",
+  "teeth whitening",
+  "teeth cleaning",
+  "smile designing",
+  "laser gum treatment"
+ ],
+ "localities": [
+  "Brookefield",
+  "Kundalahalli",
+  "Marathahalli",
+  "Whitefield"
+ ],
+ "cells": {
+  "general dentistry|Brookefield": {
+   "hits": 3,
+   "total": 4,
+   "chatgpt": [
+    1,
+    2
+   ],
+   "gemini": [
+    2,
+    2
+   ],
+   "winners": [
+    [
+     "Smiles On",
+     3
+    ],
+    [
+     "AECS Dental",
+     3
+    ],
+    [
+     "Apollo Dental",
+     3
+    ],
+    [
+     "Dental Avenue",
+     2
+    ]
+   ]
+  },
+  "general dentistry|Kundalahalli": {
+   "hits": 0,
+   "total": 4,
+   "chatgpt": [
+    0,
+    2
+   ],
+   "gemini": [
+    0,
+    2
+   ],
+   "winners": [
+    [
+     "Gajanana Smile Care Dental Clinic",
+     4
+    ],
+    [
+     "Ivory Dental Solutions",
+     3
+    ],
+    [
+     "Edna Dental Care",
+     2
+    ],
+    [
+     "Dr. Krishnanand at Nestling Dental Trend Zone",
+     2
+    ]
+   ]
+  },
+  "general dentistry|Marathahalli": {
+   "hits": 0,
+   "total": 4,
+   "chatgpt": [
+    0,
+    2
+   ],
+   "gemini": [
+    0,
+    2
+   ],
+   "winners": [
+    [
+     "MaxAlign Dental Clinic",
+     3
+    ],
+    [
+     "My practical recommendation",
+     2
+    ],
+    [
+     "Dr. Mallayya R. Pujari",
+     2
+    ],
+    [
+     "Dr. Mahantesh",
+     2
+    ]
+   ]
+  },
+  "general dentistry|Whitefield": {
+   "hits": 0,
+   "total": 4,
+   "chatgpt": [
+    0,
+    2
+   ],
+   "gemini": [
+    0,
+    2
+   ],
+   "winners": [
+    [
+     "Apollo Dental",
+     4
+    ],
+    [
+     "Smaya's Dento Care",
+     3
+    ],
+    [
+     "Dentalign",
+     2
+    ],
+    [
+     "Imex Care",
+     2
+    ]
+   ]
+  },
+  "orthodontics|Brookefield": {
+   "hits": 4,
+   "total": 4,
+   "chatgpt": [
+    2,
+    2
+   ],
+   "gemini": [
+    2,
+    2
+   ],
+   "winners": [
+    [
+     "Smiles On",
+     4
+    ],
+    [
+     "Apollo Dental",
+     4
+    ],
+    [
+     "Dental Avenue",
+     3
+    ],
+    [
+     "Dr. Abraham Thomas",
+     2
+    ]
+   ]
+  },
+  "orthodontics|Kundalahalli": {
+   "hits": 0,
+   "total": 4,
+   "chatgpt": [
+    0,
+    2
+   ],
+   "gemini": [
+    0,
+    2
+   ],
+   "winners": [
+    [
+     "Dr. Ayushi Verma",
+     3
+    ],
+    [
+     "Dr. Manju Prasad",
+     2
+    ],
+    [
+     "Dr. Laxmikanth S.M",
+     2
+    ],
+    [
+     "Dr. Pranav P.P",
+     2
+    ]
+   ]
+  },
+  "orthodontics|Marathahalli": {
+   "hits": 0,
+   "total": 4,
+   "chatgpt": [
+    0,
+    2
+   ],
+   "gemini": [
+    0,
+    2
+   ],
+   "winners": [
+    [
+     "Dr. Mahantesh",
+     3
+    ],
+    [
+     "MaxAlign Dental Clinic",
+     2
+    ],
+    [
+     "Clove Dental",
+     2
+    ],
+    [
+     "Traditional Metal Braces",
+     2
+    ]
+   ]
+  },
+  "orthodontics|Whitefield": {
+   "hits": 0,
+   "total": 4,
+   "chatgpt": [
+    0,
+    2
+   ],
+   "gemini": [
+    0,
+    2
+   ],
+   "winners": [
+    [
+     "Ivory Smiles",
+     2
+    ],
+    [
+     "You Smile Dental Clinic",
+     2
+    ],
+    [
+     "My quick shortlist",
+     2
+    ],
+    [
+     "True Smile",
+     2
+    ]
+   ]
+  },
+  "Invisalign / clear aligners|Brookefield": {
+   "hits": 3,
+   "total": 4,
+   "chatgpt": [
+    2,
+    2
+   ],
+   "gemini": [
+    1,
+    2
+   ],
+   "winners": [
+    [
+     "Partha Dental",
+     4
+    ],
+    [
+     "Smiles On",
+     3
+    ],
+    [
+     "Dental Avenue",
+     3
+    ],
+    [
+     "Dr. Vinay P / Axiss Dental, Whitefield",
+     2
+    ]
+   ]
+  },
+  "Invisalign / clear aligners|Kundalahalli": {
+   "hits": 1,
+   "total": 4,
+   "chatgpt": [
+    1,
+    2
+   ],
+   "gemini": [
+    0,
+    2
+   ],
+   "winners": [
+    [
+     "Apollo Dental",
+     2
+    ],
+    [
+     "Ivory Dental Solutions",
+     2
+    ],
+    [
+     "Imex Care",
+     2
+    ],
+    [
+     "MDS Orthodontist",
+     2
+    ]
+   ]
+  },
+  "Invisalign / clear aligners|Marathahalli": {
+   "hits": 0,
+   "total": 4,
+   "chatgpt": [
+    0,
+    2
+   ],
+   "gemini": [
+    0,
+    2
+   ],
+   "winners": [
+    [
+     "Dr. Mahantesh",
+     4
+    ],
+    [
+     "Midline Dental Care",
+     4
+    ],
+    [
+     "MaxAlign Dental Clinic",
+     3
+    ],
+    [
+     "Lifetime Dental",
+     3
+    ]
+   ]
+  },
+  "Invisalign / clear aligners|Whitefield": {
+   "hits": 0,
+   "total": 4,
+   "chatgpt": [
+    0,
+    2
+   ],
+   "gemini": [
+    0,
+    2
+   ],
+   "winners": [
+    [
+     "HK Orthodontics",
+     3
+    ],
+    [
+     "Ivory Smiles",
+     3
+    ],
+    [
+     "Smaya's Dento Care",
+     3
+    ],
+    [
+     "Diamond Invisalign Provider",
+     2
+    ]
+   ]
+  },
+  "braces|Brookefield": {
+   "hits": 3,
+   "total": 4,
+   "chatgpt": [
+    2,
+    2
+   ],
+   "gemini": [
+    1,
+    2
+   ],
+   "winners": [
+    [
+     "Dental Avenue",
+     4
+    ],
+    [
+     "Apollo Dental",
+     4
+    ],
+    [
+     "Partha Dental",
+     4
+    ],
+    [
+     "Smiles On",
+     3
+    ]
+   ]
+  },
+  "braces|Kundalahalli": {
+   "hits": 0,
+   "total": 4,
+   "chatgpt": [
+    0,
+    2
+   ],
+   "gemini": [
+    0,
+    2
+   ],
+   "winners": [
+    [
+     "Dr. Vamsi Kiran Kumar",
+     2
+    ],
+    [
+     "Dr. Pranav P.P",
+     2
+    ],
+    [
+     "Dr. Manju Prasad",
+     2
+    ],
+    [
+     "Dr. Ayushi Verma",
+     2
+    ]
+   ]
+  },
+  "braces|Marathahalli": {
+   "hits": 0,
+   "total": 4,
+   "chatgpt": [
+    0,
+    2
+   ],
+   "gemini": [
+    0,
+    2
+   ],
+   "winners": [
+    [
+     "Dr. Mahantesh",
+     4
+    ],
+    [
+     "Midline Dental Care",
+     3
+    ],
+    [
+     "MaxAlign Dental Clinic",
+     3
+    ],
+    [
+     "Types of Braces & Estimated Costs",
+     2
+    ]
+   ]
+  },
+  "braces|Whitefield": {
+   "hits": 0,
+   "total": 4,
+   "chatgpt": [
+    0,
+    2
+   ],
+   "gemini": [
+    0,
+    2
+   ],
+   "winners": [
+    [
+     "Apollo Dental",
+     3
+    ],
+    [
+     "MDS Orthodontist",
+     3
+    ],
+    [
+     "Dantoon Dental Clinic & Orthodontic Center",
+     2
+    ],
+    [
+     "Growing Smiles",
+     2
+    ]
+   ]
+  },
+  "dental implants|Brookefield": {
+   "hits": 1,
+   "total": 4,
+   "chatgpt": [
+    1,
+    2
+   ],
+   "gemini": [
+    0,
+    2
+   ],
+   "winners": [
+    [
+     "Dental Avenue",
+     4
+    ],
+    [
+     "Apollo Dental",
+     4
+    ],
+    [
+     "Ivory Dental Solutions",
+     2
+    ],
+    [
+     "Dr. Regish’s Dental Care & Implant Center",
+     2
+    ]
+   ]
+  },
+  "dental implants|Kundalahalli": {
+   "hits": 0,
+   "total": 4,
+   "chatgpt": [
+    0,
+    2
+   ],
+   "gemini": [
+    0,
+    2
+   ],
+   "winners": [
+    [
+     "Ivory Dental Solutions",
+     4
+    ],
+    [
+     "AECS Dental",
+     3
+    ],
+    [
+     "Clove Dental",
+     2
+    ],
+    [
+     "Bone Grafting / Sinus Lift",
+     2
+    ]
+   ]
+  },
+  "dental implants|Marathahalli": {
+   "hits": 0,
+   "total": 4,
+   "chatgpt": [
+    0,
+    2
+   ],
+   "gemini": [
+    0,
+    2
+   ],
+   "winners": [
+    [
+     "Apollo Dental",
+     4
+    ],
+    [
+     "SR Dental Zone",
+     3
+    ],
+    [
+     "The Urban Dental Clinic",
+     2
+    ],
+    [
+     "MaxAlign Dental Clinic",
+     2
+    ]
+   ]
+  },
+  "dental implants|Whitefield": {
+   "hits": 0,
+   "total": 4,
+   "chatgpt": [
+    0,
+    2
+   ],
+   "gemini": [
+    0,
+    2
+   ],
+   "winners": [
+    [
+     "Ivory Smiles",
+     4
+    ],
+    [
+     "The Smile Clinic",
+     2
+    ],
+    [
+     "CBCT/3D scan",
+     2
+    ],
+    [
+     "Apollo Dental",
+     2
+    ]
+   ]
+  },
+  "root canal|Brookefield": {
+   "hits": 0,
+   "total": 4,
+   "chatgpt": [
+    0,
+    2
+   ],
+   "gemini": [
+    0,
+    2
+   ],
+   "winners": [
+    [
+     "Apollo Dental",
+     4
+    ],
+    [
+     "Dental Avenue",
+     4
+    ],
+    [
+     "Partha Dental",
+     4
+    ],
+    [
+     "Ivory Dental Solutions",
+     2
+    ]
+   ]
+  },
+  "root canal|Kundalahalli": {
+   "hits": 0,
+   "total": 4,
+   "chatgpt": [
+    0,
+    2
+   ],
+   "gemini": [
+    0,
+    2
+   ],
+   "winners": [
+    [
+     "Gajanana Smile Care Dental Clinic",
+     3
+    ],
+    [
+     "Ivory Dental Solutions",
+     3
+    ],
+    [
+     "Dr. Roopak",
+     2
+    ],
+    [
+     "Pure Dental Clinic",
+     2
+    ]
+   ]
+  },
+  "root canal|Marathahalli": {
+   "hits": 0,
+   "total": 4,
+   "chatgpt": [
+    0,
+    2
+   ],
+   "gemini": [
+    0,
+    2
+   ],
+   "winners": [
+    [
+     "Partha Dental",
+     4
+    ],
+    [
+     "Midline Dental Care, Marathahalli",
+     2
+    ],
+    [
+     "Crown/cap",
+     2
+    ],
+    [
+     "Re",
+     2
+    ]
+   ]
+  },
+  "root canal|Whitefield": {
+   "hits": 0,
+   "total": 4,
+   "chatgpt": [
+    0,
+    2
+   ],
+   "gemini": [
+    0,
+    2
+   ],
+   "winners": [
+    [
+     "Ivory Smiles",
+     4
+    ],
+    [
+     "Apollo Dental",
+     3
+    ],
+    [
+     "MDS endodontist",
+     2
+    ],
+    [
+     "Front Teeth",
+     2
+    ]
+   ]
+  },
+  "teeth whitening|Brookefield": {
+   "hits": 2,
+   "total": 4,
+   "chatgpt": [
+    2,
+    2
+   ],
+   "gemini": [
+    0,
+    2
+   ],
+   "winners": [
+    [
+     "Dental Avenue",
+     4
+    ],
+    [
+     "Apollo Dental",
+     4
+    ],
+    [
+     "Partha Dental",
+     3
+    ],
+    [
+     "Ivory Dental Solutions",
+     3
+    ]
+   ]
+  },
+  "teeth whitening|Kundalahalli": {
+   "hits": 0,
+   "total": 4,
+   "chatgpt": [
+    0,
+    2
+   ],
+   "gemini": [
+    0,
+    2
+   ],
+   "winners": [
+    [
+     "Ivory Dental Solutions",
+     3
+    ],
+    [
+     "Pure Dental Clinic",
+     2
+    ],
+    [
+     "NSAC Dental & Implantology Centre",
+     2
+    ],
+    [
+     "Results",
+     2
+    ]
+   ]
+  },
+  "teeth whitening|Marathahalli": {
+   "hits": 0,
+   "total": 4,
+   "chatgpt": [
+    0,
+    2
+   ],
+   "gemini": [
+    0,
+    2
+   ],
+   "winners": [
+    [
+     "Midline Dental Care",
+     3
+    ],
+    [
+     "Partha Dental",
+     3
+    ],
+    [
+     "Apollo Dental",
+     3
+    ],
+    [
+     "The Urban Dental Clinic",
+     2
+    ]
+   ]
+  },
+  "teeth whitening|Whitefield": {
+   "hits": 0,
+   "total": 4,
+   "chatgpt": [
+    0,
+    2
+   ],
+   "gemini": [
+    0,
+    2
+   ],
+   "winners": [
+    [
+     "Smaya's Dento Care",
+     4
+    ],
+    [
+     "Ivory Smiles",
+     3
+    ],
+    [
+     "The Smile Clinic",
+     3
+    ],
+    [
+     "Impressions Dental Clinic",
+     2
+    ]
+   ]
+  },
+  "teeth cleaning|Brookefield": {
+   "hits": 0,
+   "total": 4,
+   "chatgpt": [
+    0,
+    2
+   ],
+   "gemini": [
+    0,
+    2
+   ],
+   "winners": [
+    [
+     "Dental Avenue",
+     4
+    ],
+    [
+     "Apollo Dental",
+     3
+    ],
+    [
+     "Ivory Dental Solutions",
+     3
+    ],
+    [
+     "AECS Dental",
+     2
+    ]
+   ]
+  },
+  "teeth cleaning|Kundalahalli": {
+   "hits": 0,
+   "total": 4,
+   "chatgpt": [
+    0,
+    2
+   ],
+   "gemini": [
+    0,
+    2
+   ],
+   "winners": [
+    [
+     "Ivory Dental Solutions",
+     4
+    ],
+    [
+     "AECS Dental",
+     3
+    ],
+    [
+     "Gajanana Smile Care Dental Clinic",
+     2
+    ],
+    [
+     "NSAC Dental & Implantology Centre",
+     2
+    ]
+   ]
+  },
+  "teeth cleaning|Marathahalli": {
+   "hits": 0,
+   "total": 4,
+   "chatgpt": [
+    0,
+    2
+   ],
+   "gemini": [
+    0,
+    2
+   ],
+   "winners": [
+    [
+     "Midline Dental Care",
+     4
+    ],
+    [
+     "MaxAlign Dental",
+     2
+    ],
+    [
+     "Apollo Dental",
+     2
+    ],
+    [
+     "Routine Scaling",
+     2
+    ]
+   ]
+  },
+  "teeth cleaning|Whitefield": {
+   "hits": 0,
+   "total": 4,
+   "chatgpt": [
+    0,
+    2
+   ],
+   "gemini": [
+    0,
+    2
+   ],
+   "winners": [
+    [
+     "The Smile Clinic",
+     2
+    ],
+    [
+     "Smaya's Dento Care",
+     2
+    ],
+    [
+     "Imex Care",
+     2
+    ],
+    [
+     "Standard Scaling & Polishing",
+     2
+    ]
+   ]
+  },
+  "smile designing|Brookefield": {
+   "hits": 0,
+   "total": 4,
+   "chatgpt": [
+    0,
+    2
+   ],
+   "gemini": [
+    0,
+    2
+   ],
+   "winners": [
+    [
+     "Ivory Dental Solutions",
+     4
+    ],
+    [
+     "Dental Avenue",
+     4
+    ],
+    [
+     "Partha Dental",
+     3
+    ],
+    [
+     "Apollo Dental",
+     2
+    ]
+   ]
+  },
+  "smile designing|Kundalahalli": {
+   "hits": 2,
+   "total": 4,
+   "chatgpt": [
+    2,
+    2
+   ],
+   "gemini": [
+    0,
+    2
+   ],
+   "winners": [
+    [
+     "Ivory Dental Solutions",
+     3
+    ],
+    [
+     "Gajanana Smile Care Dental Clinic",
+     2
+    ],
+    [
+     "Smiles On",
+     2
+    ],
+    [
+     "Smile Needs Dental Group",
+     2
+    ]
+   ]
+  },
+  "smile designing|Marathahalli": {
+   "hits": 0,
+   "total": 4,
+   "chatgpt": [
+    0,
+    2
+   ],
+   "gemini": [
+    0,
+    2
+   ],
+   "winners": [
+    [
+     "The Urban Dental Clinic",
+     2
+    ],
+    [
+     "Apollo Dental",
+     2
+    ],
+    [
+     "Smile Designing",
+     2
+    ],
+    [
+     "toothsi/makeO",
+     2
+    ]
+   ]
+  },
+  "smile designing|Whitefield": {
+   "hits": 0,
+   "total": 4,
+   "chatgpt": [
+    0,
+    2
+   ],
+   "gemini": [
+    0,
+    2
+   ],
+   "winners": [
+    [
+     "Impressions Dental Clinic",
+     3
+    ],
+    [
+     "toothsi/makeO",
+     3
+    ],
+    [
+     "Smile Experts Dental & Facial Aesthetic Clinic",
+     2
+    ],
+    [
+     "You Smile Dental Clinic",
+     2
+    ]
+   ]
+  },
+  "laser gum treatment|Brookefield": {
+   "hits": 1,
+   "total": 4,
+   "chatgpt": [
+    0,
+    2
+   ],
+   "gemini": [
+    1,
+    2
+   ],
+   "winners": [
+    [
+     "Dental Avenue",
+     4
+    ],
+    [
+     "Ivory Dental Solutions",
+     3
+    ],
+    [
+     "Aster Whitefield",
+     2
+    ],
+    [
+     "MDS Periodontist",
+     2
+    ]
+   ]
+  },
+  "laser gum treatment|Kundalahalli": {
+   "hits": 0,
+   "total": 4,
+   "chatgpt": [
+    0,
+    2
+   ],
+   "gemini": [
+    0,
+    2
+   ],
+   "winners": [
+    [
+     "Ivory Dental Solutions",
+     3
+    ],
+    [
+     "Dental Avenue",
+     3
+    ],
+    [
+     "Laser Gum Depigmentation",
+     2
+    ],
+    [
+     "Imex Care",
+     2
+    ]
+   ]
+  },
+  "laser gum treatment|Marathahalli": {
+   "hits": 0,
+   "total": 4,
+   "chatgpt": [
+    0,
+    2
+   ],
+   "gemini": [
+    0,
+    2
+   ],
+   "winners": [
+    [
+     "MaxAlign Dental Clinic",
+     4
+    ],
+    [
+     "Apollo Dental",
+     3
+    ],
+    [
+     "The Urban Dental Clinic",
+     2
+    ],
+    [
+     "Partha Dental",
+     2
+    ]
+   ]
+  },
+  "laser gum treatment|Whitefield": {
+   "hits": 0,
+   "total": 4,
+   "chatgpt": [
+    0,
+    2
+   ],
+   "gemini": [
+    0,
+    2
+   ],
+   "winners": [
+    [
+     "Ivory Smiles",
+     4
+    ],
+    [
+     "RxDx Whitefield",
+     2
+    ],
+    [
+     "Laser Frenectomy",
+     2
+    ],
+    [
+     "Gum Contouring",
+     2
+    ]
+   ]
+  }
+ },
+ "leaderboard": [
+  [
+   "Apollo Dental",
+   77
+  ],
+  [
+   "Ivory Dental Solutions",
+   55
+  ],
+  [
+   "Partha Dental",
+   45
+  ],
+  [
+   "Dental Avenue",
+   42
+  ],
+  [
+   "Clove Dental",
+   28
+  ],
+  [
+   "Ivory Smiles",
+   23
+  ],
+  [
+   "Smaya's Dento Care",
+   22
+  ],
+  [
+   "Smiles On",
+   20
+  ],
+  [
+   "Dr. Mahantesh",
+   19
+  ],
+  [
+   "Midline Dental Care",
+   19
+  ],
+  [
+   "MaxAlign Dental Clinic",
+   19
+  ],
+  [
+   "AECS Dental",
+   17
+  ],
+  [
+   "toothsi/makeO",
+   16
+  ],
+  [
+   "Imex Care",
+   16
+  ],
+  [
+   "Gajanana Smile Care Dental Clinic",
+   13
+  ]
+ ]
+}

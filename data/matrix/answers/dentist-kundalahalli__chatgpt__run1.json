@@ -1,0 +1,12 @@
+{
+ "question_id": "dentist-kundalahalli",
+ "question": "best dentist in Kundalahalli",
+ "block": "dentist",
+ "system": "chatgpt",
+ "run": 1,
+ "model": "gpt-5.6-luna",
+ "cost_usd": 0.01332,
+ "elapsed_s": 9.3,
+ "fetched_at": "2026-12-22T10:14:19.050160+00:00",
+ "answer_text": "If you want **one strong all-round recommendation in Kundalahalli, Bengaluru**, I’d shortlist:\n\n### **Edna Dental Care — Dr. Akanksha S.D.**\n- **Location:** AECS Layout, Kundalahalli, opposite Tulsi Hotel  \n- **Specialty:** General dentistry, fillings, extractions, crowns/bridges, implants, cosmetic dentistry and clear aligners  \n- **Credentials:** BDS, MDS in Oral Medicine & Radiology; 17 years’ experience  \n- **Reviews:** Listed at **5.0/5 on Practo with 438 clinic reviews**; Dr. Akanksha has a 97% recommendation score. ([practo.com](https://www.practo.com/bangalore/doctor/akanksha-sd-oral-medicine-and-radiology?practice_id=1112736&utm_source=openai))\n\n### Other good options by treatment\n- **For implants or gum problems:** **Dr. Krishnanand at Nestling Dental Trend Zone** — periodontist and implantologist, with 15 years’ experience and 1,674 patient stories on Practo. ([practo.com](https://www.practo.com/bangalore/doctor/dr-krishnanand-1-dentist?practice_id=1150318&utm_source=openai))\n- **For braces/orthodontics:** **Dr. Vamsi Kiran Kumar at Tender Dental & Health Care** — consultant orthodontist with 22 years’ experience and a 99% recommendation score. ([practo.com](https://www.practo.com/bangalore/doctor/dr-vamsi-kiran-kumar-dentist?practice_id=695286&utm_source=openai))\n- **For affordable general treatment/RCT:** **Gajanana Smile Care Dental Clinic** — reports a 5.0/5 rating from 476 Practo reviews and offers root canals, crowns, fillings and extractions. ([practo.com](https://www.practo.com/bangalore/clinic/gajanana-smile-care-kundalahalli/about?utm_source=openai))\n\n**My pick:** Start with **Edna Dental Care** for a routine check-up, tooth pain, filling, crown or general consultation. Before booking, confirm the consultation fee, whether an X-ray is included, and get a written treatment estimate—especially for root canals or implants."
+}
