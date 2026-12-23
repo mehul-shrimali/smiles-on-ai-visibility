@@ -11,3 +11,8 @@ Owner-language story page: `index.html` (GitHub Pages). Everything on the page i
 - `data/autocomplete_in_2026-12-22.json` — the autocomplete harvest the question bank was built from
 
 Prepared by Glace for Dr. Shwetha B. Not indexed.
+
+## Pilot plan (23 Dec 2026)
+
+`pilot/index.html` — the 60-day pilot presentation for Dr. Shwetha, one idea per screen, arrow keys to move.
+Live: https://mehul-shrimali.github.io/smiles-on-ai-visibility/pilot/
