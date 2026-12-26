@@ -111,7 +111,15 @@ h3 { font-family:var(--display); font-weight:500; font-size:clamp(1.2rem,2.2vw,1
 .move p { font-size:14.5px; color:var(--muted); }
 #s7 .move h3 { font-family:'HubSpot Serif','Source Serif 4',Georgia,serif; font-weight:500; font-size:clamp(1.35rem,2vw,1.7rem); line-height:1.2; color:#1F1F1F; letter-spacing:-.005em; }
 #s7 .move p { font-size:15px; color:var(--muted); }
-#s7 .move { padding:24px 24px 22px; gap:12px; }
+#s7 .move { padding:26px 26px 22px; gap:12px; }
+#s7 .moves { align-items:stretch; gap:18px; }
+#s7 .inner { max-width:1120px; }
+#s7 .move .fix { font-size:14px; color:var(--ink); border-left:3px solid #a94339; padding-left:12px; }
+#s7 .move .fix span, #s7 .move .see span { display:block; font-family:var(--body); font-size:11px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; margin-bottom:3px; }
+#s7 .move .fix span { color:#a94339; }
+#s7 .move .see { margin-top:auto; font-size:14px; color:var(--ink); background:var(--ok-bg); border-radius:10px; padding:10px 14px; }
+#s7 .move .see span { color:var(--ok); }
+#s7 .move:hover p, #s7 .move:focus-visible p { color:var(--ink); }
 #s7 .move { position:relative; cursor:default; transition:transform .25s ease, border-color .25s ease, box-shadow .25s ease, background .25s ease; gap:10px; }
 #s7 .move h3, #s7 .move p, #s7 .move .n { transition:color .25s ease, background .25s ease, transform .25s ease; }
 #s7 .move:hover, #s7 .move:focus-visible { transform:translateY(-5px); border-color:#246085; box-shadow:0 14px 34px rgba(16,23,42,.12); background:var(--accent-soft); outline:none; }
@@ -547,10 +555,30 @@ h3 { font-family:var(--display); font-weight:500; font-size:clamp(1.2rem,2.2vw,1
   <div class="inner">
     <p class="mapline pos rv">The action plan.</p>
     <div class="moves">
-      <div class="move rv" tabindex="0"><h3>Google Ads with the right keywords</h3><p>Whitefield and Marathahalli only, on the exact keywords people there type: "dentist in Whitefield", "braces cost", "Invisalign Marathahalli". Landing on your new area pages, not the homepage. Every call and booking visible in your portal.</p></div>
-      <div class="move rv" tabindex="0"><h3>Fix the website</h3><p>Spam and the placeholder doctor gone. Hours, address, your name and "Dental clinic" written in so machines can read them.</p></div>
-      <div class="move rv" tabindex="0"><h3>Area pages with honest prices</h3><p>Dentist, orthodontist, Invisalign, braces, root canal for each area, each answering the questions patients actually ask.</p></div>
-      <div class="move rv" tabindex="0"><h3>Fix your Google listing, add one for Dr. Shwetha</h3><p>Primary category to "Dental clinic", the four areas named in the description, every service listed with a price range, real hours. Then a separate doctor listing, "Dr. Shwetha B, Orthodontist", at the same address, the way Dr. Mahantesh has. A WhatsApp review request after each visit.</p></div>
+      <div class="move rv" tabindex="0">
+        <h3>Google Ads with the right keywords</h3>
+        <p class="fix"><span>Fixes</span>Patients in Whitefield and Marathahalli who search today and never see you.</p>
+        <p>Ads only in those two areas, on the exact keywords people there type: "dentist in Whitefield", "braces cost", "Invisalign Marathahalli". Each ad lands on the matching area page, not the homepage.</p>
+        <p class="see"><span>You will see</span>Calls and bookings from the two areas in your portal, from the first week.</p>
+      </div>
+      <div class="move rv" tabindex="0">
+        <h3>Fix the website</h3>
+        <p class="fix"><span>Fixes</span>The hidden dummy doctor, the spam post, the "0+" counters, the "Bangalore" page titles.</p>
+        <p>Your real team with photos and credentials. Hours, address and phone written in text. "Dental clinic" and the areas you serve written where machines read them. Spam and test posts gone.</p>
+        <p class="see"><span>You will see</span>A site that tells Google and AI the same story it tells patients.</p>
+      </div>
+      <div class="move rv" tabindex="0">
+        <h3>Area pages with honest prices</h3>
+        <p class="fix"><span>Fixes</span>No page on your site says Whitefield or Marathahalli. No page states a price.</p>
+        <p>Dentist, orthodontist, Invisalign, braces and root canal, one page per area, Whitefield first. Each with a price range, directions, your name as the reviewer, and answers to the questions patients actually ask.</p>
+        <p class="see"><span>You will see</span>Your website appearing for area searches, where today it appears on 6 of 128.</p>
+      </div>
+      <div class="move rv" tabindex="0">
+        <h3>Fix your Google listing, add one for Dr. Shwetha</h3>
+        <p class="fix"><span>Fixes</span>Primary category "Dentist", no areas in the description, no services with prices, no listing for you as a doctor.</p>
+        <p>Primary category to "Dental clinic", the four areas named, every service with a price range, real hours. Then a separate doctor listing, "Dr. Shwetha B, Orthodontist", at the same address, the way Dr. Mahantesh has. A WhatsApp review request after each visit.</p>
+        <p class="see"><span>You will see</span>Your name in the map box for braces and aligner searches in Marathahalli and Whitefield.</p>
+      </div>
     </div>
   </div>
 </section>
