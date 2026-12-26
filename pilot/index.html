@@ -256,6 +256,7 @@ h3 { font-family:var(--display); font-weight:500; font-size:clamp(1.2rem,2.2vw,1
 #map { width:100%; height:min(64vh,640px); }
 .mapline { font-family:'HubSpot Serif','Source Serif 4',Georgia,serif; font-weight:400; font-size:clamp(1.25rem,2.1vw,1.75rem); line-height:1.3; color:#1F1F1F; text-align:center; max-width:none; }
 .mapline em { font-style:normal; color:#a94339; }
+.mapline { max-width:none; }
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .mapline { color:#eceff2; } :root:not([data-theme="light"]) .mapline em { color:#e09289; } }
 #s2 .inner { gap:18px; max-width:1240px; }
 #s2 .mapkey { justify-content:center; }
@@ -330,7 +331,7 @@ h3 { font-family:var(--display); font-weight:500; font-size:clamp(1.2rem,2.2vw,1
 <!-- 2 map -->
 <section class="slide" id="s2">
   <div class="inner">
-    <p class="mapline rv">Green: people here find you. <em>Red</em>: they don't.</p>
+    <p class="mapline rv">You don't show up in searches from <em>Whitefield and Marathahalli</em>, the two biggest markets around you.</p>
     <div class="mapwrap rv"><div id="map" role="img" aria-label="Map of Brookefield, Kundalahalli, Marathahalli and Whitefield with the clinic and four area circles"></div></div>
     <div class="mapkey rv">
       <span><i class="k-ok"></i>Green: you appear when people here search for a dentist</span>
