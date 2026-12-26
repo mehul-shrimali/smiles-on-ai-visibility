@@ -283,6 +283,9 @@ h3 { font-family:var(--display); font-weight:500; font-size:clamp(1.2rem,2.2vw,1
 .machine .ln.hl { background:rgba(169,67,57,.35); color:#fff; border-left:3px solid #e09289; margin-left:-14px; padding-left:11px; }
 .machine .ln.gap { color:#5c6873; text-align:center; display:block; }
 #s6 .inner { max-width:1180px; }
+.explain { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px; font-size:13.5px; line-height:1.5; color:var(--muted); }
+.explain div { border-top:2px solid var(--line); padding-top:10px; }
+.explain b { color:var(--ink); font-weight:600; display:block; margin-bottom:4px; }
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .mapline { color:#eceff2; } :root:not([data-theme="light"]) .mapline em { color:#e09289; } }
 #s2 .inner { gap:18px; max-width:1240px; }
 #s3 .inner { gap:24px; }
@@ -512,7 +515,13 @@ h3 { font-family:var(--display); font-weight:500; font-size:clamp(1.2rem,2.2vw,1
         </div>
       </figure>
     </div>
-    <p class="note rv" style="text-align:center;margin:0 auto;max-width:76ch">Visitors never meet "Dr. Raquel Riley", so nobody noticed. Machines meet her three times on every page, and they meet "Whitefield" and "Marathahalli" only as broken footer links. That is the whole of what your site tells them about where you are and who you are.</p>
+    <div class="explain rv">
+      <div><b>What this is.</b> Your website was built from a ready-made dental theme. The theme came with a demo "Our Team" block, three stock photos named "Dr. Raquel Riley". Nobody replaced it with your real doctors.</div>
+      <div><b>How it is happening.</b> Instead of deleting the block, the builder switched it to "hidden". Hidden only tells the browser not to draw it. The text stays in the page. Google and AI read the page, not the screen, so they see three dentists called Dr. Raquel Riley on all 23 of your pages.</div>
+      <div><b>The same trick, again.</b> The footer links "Invisalign provider in Whitefield" and "Orthodontics in Marathahalli" are hidden the same way, and they lead to pages that do not exist. So the only places your site says Whitefield or Marathahalli are invisible to people and dead to machines.</div>
+      <div><b>See it yourself.</b> Open your homepage, right-click, choose "View page source", search for "Raquel". Three results, on a page where you can see none.</div>
+      <div><b>The fix is small.</b> Delete the demo block and put your real team there: Dr. Shwetha B, Dr. Chakradhar A, Dr. Akshay Shetty. Remove the dead links. Week one.</div>
+    </div>
     <div class="src rv">
       <div class="card"><span class="who">Directories like Practo and Justdial</span><span class="big">104 of 128</span><p class="what">Google searches where a directory was the <b>first result</b>. They rent the top of the page by listing everyone. We will not put you there. We make your own listing and your own pages the source instead.</p></div>
       <div class="card"><span class="who">Your Google listing</span><span class="big">The only place</span><p class="what">you exist on Google Search today: name, category, services, hours, reviews. It says "Orthodontic dental clinic" and no area, and its category is "Dentist".</p></div>
