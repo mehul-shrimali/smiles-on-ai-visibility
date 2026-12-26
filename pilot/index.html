@@ -263,8 +263,8 @@ h3 { font-family:var(--display); font-weight:500; font-size:clamp(1.2rem,2.2vw,1
 .leaflet-tile-pane { filter:grayscale(.9) brightness(1.04) contrast(.92); opacity:.85; }
 .arealbl { background:transparent; border:0; box-shadow:none; }
 .arealbl .lb { display:flex; flex-direction:column; align-items:center; gap:2px; transform:translate(-50%,-6px); text-align:center; white-space:nowrap; }
-.arealbl .lb b { font-family:var(--display); font-size:20px; font-weight:500; color:#1d242b; text-shadow:0 0 6px #fff,0 0 2px #fff; }
-.arealbl .lb span { font-size:12.5px; font-weight:700; letter-spacing:.04em; padding:2px 8px; border-radius:99px; color:#fff; }
+.arealbl .lb b { font-family:var(--display); font-size:17px; font-weight:500; color:#1d242b; text-shadow:0 0 6px #fff,0 0 2px #fff; }
+.arealbl .lb span { font-size:11px; font-weight:700; letter-spacing:.04em; padding:2px 8px; border-radius:99px; color:#fff; }
 .arealbl .lb span.ok { background:#1c7a4d; } .arealbl .lb span.bad { background:#a94339; }
 .leaflet-tooltip.wardlbl { background:transparent; border:0; box-shadow:none; padding:0; font-size:10px; font-weight:600; text-transform:uppercase; letter-spacing:.06em; color:#3a4450; text-shadow:0 0 5px #fff,0 0 2px #fff,0 0 2px #fff; letter-spacing:.02em; opacity:.95; }
 .leaflet-tooltip.wardlbl::before { display:none; }
@@ -486,10 +486,10 @@ h3 { font-family:var(--display); font-weight:500; font-size:clamp(1.2rem,2.2vw,1
   if(!window.L) return;
   var clinic=[12.9589632,77.7179459];
   var areas=[
-    {n:"Whitefield",c:[12.9843,77.7443],d:160,ok:false,t:"0 of 32 Maps searches in the top 3"},
-    {n:"Marathahalli",c:[12.9575,77.6925],d:63,ok:false,t:"0 of 32 Maps searches in the top 3"},
-    {n:"Brookefield",c:[12.9726,77.7102],d:24,ok:true,t:"First on 15 of 16 braces and aligner searches"},
-    {n:"Kundalahalli",c:[12.9490,77.7215],d:23,ok:true,t:"First on 15 of 16 braces and aligner searches"}
+    {n:"Whitefield",c:[12.9820,77.7470],d:160,ok:false,t:"0 of 32 Maps searches in the top 3"},
+    {n:"Marathahalli",c:[12.9560,77.6880],d:63,ok:false,t:"0 of 32 Maps searches in the top 3"},
+    {n:"Brookefield",c:[12.9760,77.7085],d:24,ok:true,t:"First on 15 of 16 braces and aligner searches"},
+    {n:"Kundalahalli",c:[12.9465,77.7230],d:23,ok:true,t:"First on 15 of 16 braces and aligner searches"}
   ];
   var map=L.map('map',{scrollWheelZoom:false,zoomControl:true,attributionControl:true,zoomSnap:0.25,zoomDelta:0.5});
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:17,attribution:'&copy; OpenStreetMap contributors'}).addTo(map);
@@ -508,7 +508,7 @@ h3 { font-family:var(--display); font-weight:500; font-size:clamp(1.2rem,2.2vw,1
     });
   }).catch(function(){ areas.forEach(function(a){ var c=a.ok?col.ok:col.bad; L.circle(a.c,{radius:380+Math.sqrt(a.d)*95,color:c,weight:2,fillColor:c,fillOpacity:.27}).addTo(map); }); });
   L.marker(clinic,{icon:L.divIcon({className:'clinicpin',html:'<div class="pin"></div><div class="pt">Smiles On</div>',iconSize:[18,18],iconAnchor:[9,18]}),zIndexOffset:1000}).addTo(map).bindPopup('<b>Smiles On Dental Clinic</b><br>4.9 stars, 713 reviews');
-  map.fitBounds(L.latLngBounds([[12.940,77.682],[13.014,77.786]]),{padding:[6,6]});
+  map.fitBounds(L.latLngBounds([[12.940,77.676],[13.014,77.786]]),{padding:[6,6]});
   var s2=document.getElementById('s2'); new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting) setTimeout(function(){ map.invalidateSize(); },50); }); }).observe(s2);
 })();
 </script>
