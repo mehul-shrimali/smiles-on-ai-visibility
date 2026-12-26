@@ -222,7 +222,11 @@ h3 { font-family:var(--display); font-weight:500; font-size:clamp(1.2rem,2.2vw,1
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .cover { --g-ink:#eceff2; --g-acc:#8fb5cf; --g-lead:#a7b0bb; --g-strong:#f3f5f7; } }
 :root[data-theme="dark"] .cover { --g-ink:#eceff2; --g-acc:#8fb5cf; --g-lead:#a7b0bb; --g-strong:#f3f5f7; }
 .cover { position:relative; }
-.cover .inner { gap:0; align-items:center; text-align:center; }
+.cover .inner { gap:0; align-items:center; text-align:center; position:relative; }
+@media (min-width:720px){
+  .cover .brandrow { position:absolute; left:0; right:0; bottom:calc(100% + clamp(36px,5vw,64px)); margin:0; justify-content:center; }
+  .cover .sub { position:absolute; left:0; right:0; top:calc(100% + clamp(18px,2.4vw,30px)); margin:0 auto; }
+}
 .cover .brandrow { justify-content:center; }
 .cover h1 { text-align:center; }
 @media (min-width:720px){ .cover .meta { position:absolute; left:0; right:0; bottom:72px; margin-top:0; padding-top:0; border-top:none; text-align:center; } }
