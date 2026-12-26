@@ -493,7 +493,7 @@ h3 { font-family:var(--display); font-weight:500; font-size:clamp(1.2rem,2.2vw,1
     {n:"Brookefield",c:[12.9700,77.7120],d:24,ok:true,t:"First on 15 of 16 braces and aligner searches"},
     {n:"Kundalahalli",c:[12.9500,77.7220],d:23,ok:true,t:"First on 15 of 16 braces and aligner searches"}
   ];
-  var map=L.map('map',{scrollWheelZoom:false,zoomControl:true,attributionControl:true});
+  var map=L.map('map',{scrollWheelZoom:false,zoomControl:true,attributionControl:true,zoomSnap:0.25,zoomDelta:0.5});
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:17,attribution:'&copy; OpenStreetMap contributors'}).addTo(map);
   var col={ok:'#1c7a4d',bad:'#a94339'};
   var status={Whitefield:false,Marathahalli:false,Brookefield:true,Kundalahalli:true};
@@ -510,7 +510,7 @@ h3 { font-family:var(--display); font-weight:500; font-size:clamp(1.2rem,2.2vw,1
     });
   }).catch(function(){ areas.forEach(function(a){ var c=a.ok?col.ok:col.bad; L.circle(a.c,{radius:380+Math.sqrt(a.d)*95,color:c,weight:2,fillColor:c,fillOpacity:.27}).addTo(map); }); });
   L.marker(clinic,{icon:L.divIcon({className:'clinicpin',html:'<div class="pin"></div><div class="pt">Smiles On</div>',iconSize:[18,18],iconAnchor:[9,18]}),zIndexOffset:1000}).addTo(map).bindPopup('<b>Smiles On Dental Clinic</b><br>4.9 stars, 713 reviews');
-  map.fitBounds(L.latLngBounds([[12.938,77.680],[13.016,77.786]]),{padding:[4,4]});
+  map.fitBounds(L.latLngBounds([[12.940,77.682],[13.014,77.786]]),{padding:[6,6]});
   var s2=document.getElementById('s2'); new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting) setTimeout(function(){ map.invalidateSize(); },50); }); }).observe(s2);
 })();
 </script>
