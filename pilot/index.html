@@ -264,6 +264,8 @@ h3 { font-family:var(--display); font-weight:500; font-size:clamp(1.2rem,2.2vw,1
 .arealbl .lb b { font-family:var(--display); font-size:17px; font-weight:500; color:#1d242b; text-shadow:0 0 6px #fff,0 0 2px #fff; }
 .arealbl .lb span { font-size:11.5px; font-weight:700; letter-spacing:.04em; padding:2px 8px; border-radius:99px; color:#fff; }
 .arealbl .lb span.ok { background:#1c7a4d; } .arealbl .lb span.bad { background:#a94339; }
+.wardlbl { background:transparent; border:0; box-shadow:none; font-size:11px; font-weight:600; color:#1d242b; text-shadow:0 0 5px #fff,0 0 2px #fff; letter-spacing:.02em; }
+.wardlbl::before { display:none; }
 .clinicpin { background:transparent; border:0; }
 .clinicpin .pin { width:18px; height:18px; border-radius:50% 50% 50% 0; background:#e8670c; border:3px solid #fff; transform:rotate(-45deg); box-shadow:0 2px 8px rgba(0,0,0,.35); }
 .clinicpin .pt { position:absolute; left:24px; top:-4px; font-size:12.5px; font-weight:700; color:#1d242b; text-shadow:0 0 6px #fff,0 0 2px #fff; white-space:nowrap; }
@@ -327,13 +329,13 @@ h3 { font-family:var(--display); font-weight:500; font-size:clamp(1.2rem,2.2vw,1
 <!-- 2 map -->
 <section class="slide" id="s2">
   <div class="inner">
-    <p class="mapline rv">The bigger the circle, the more people search there. <em>Red</em> means they don't find you.</p>
+    <p class="mapline rv">Green wards find you when they search. <em>Red</em> wards don't.</p>
     <div class="mapwrap rv"><div id="map" role="img" aria-label="Map of Brookefield, Kundalahalli, Marathahalli and Whitefield with the clinic and four area circles"></div></div>
     <div class="mapkey rv">
-      <span><i class="k-size"></i>Circle size: how many different searches people type with that area's name</span>
-      <span><i class="k-ok"></i>Green: you appear when people search there</span>
-      <span><i class="k-bad"></i>Red: you don't</span>
-      <span><i class="k-ring"></i>Two kilometres from the clinic</span>
+      <span><i class="k-ok"></i>Green: people here see you when they search for a dentist</span>
+      <span><i class="k-bad"></i>Red: they don't</span>
+      <span><i class="k-size" style="background:rgba(120,130,140,.18)"></i>Grey: neighbouring wards, not measured</span>
+      <span>The number is how many different searches people type with that area's name</span>
     </div>
   </div>
 </section>
@@ -374,7 +376,7 @@ h3 { font-family:var(--display); font-weight:500; font-size:clamp(1.2rem,2.2vw,1
 <section class="slide" id="s4">
   <div class="inner">
     <div class="eyebrow rv"><span class="dot"></span><span class="knum">03</span> Where the patients are</div>
-    <h2 class="rv">You are found in the two areas where the <em>fewest</em> people are searching.</h2>
+    <h2 class="rv">Most people search in <em>Whitefield and Marathahalli</em>. You show up in Brookefield and Kundalahalli.</h2>
     <p class="lead rv">How many different searches people type into Google India with each area's name. Whitefield alone has more than the other three together.</p>
     <div class="dem rv">
       <div class="dm"><span class="nm">Whitefield</span><div class="bar"><i class="bad"></i><b>160</b></div><span class="st bad">YOU: NOT ON THE LIST</span></div>
@@ -485,22 +487,26 @@ h3 { font-family:var(--display); font-weight:500; font-size:clamp(1.2rem,2.2vw,1
   if(!window.L) return;
   var clinic=[12.9589632,77.7179459];
   var areas=[
-    {n:"Whitefield",c:[12.9698,77.7500],d:160,ok:false,t:"0 of 32 Maps searches in the top 3"},
-    {n:"Marathahalli",c:[12.9565,77.7010],d:63,ok:false,t:"0 of 32 Maps searches in the top 3"},
-    {n:"Brookefield",c:[12.9664,77.7177],d:24,ok:true,t:"First on 15 of 16 braces and aligner searches"},
-    {n:"Kundalahalli",c:[12.9555,77.7150],d:23,ok:true,t:"First on 15 of 16 braces and aligner searches"}
+    {n:"Whitefield",c:[12.9640,77.7480],d:160,ok:false,t:"0 of 32 Maps searches in the top 3"},
+    {n:"Marathahalli",c:[12.9505,77.6990],d:63,ok:false,t:"0 of 32 Maps searches in the top 3"},
+    {n:"Brookefield",c:[12.9700,77.7120],d:24,ok:true,t:"First on 15 of 16 braces and aligner searches"},
+    {n:"Kundalahalli",c:[12.9500,77.7220],d:23,ok:true,t:"First on 15 of 16 braces and aligner searches"}
   ];
   var map=L.map('map',{scrollWheelZoom:false,zoomControl:true,attributionControl:true});
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:17,attribution:'&copy; OpenStreetMap contributors'}).addTo(map);
-  L.circle(clinic,{radius:2000,color:'#e8670c',weight:2,dashArray:'6 6',fill:false,opacity:.9}).addTo(map);
-  areas.forEach(function(a){
-    var col=a.ok?'#1c7a4d':'#a94339';
-    var r=380+Math.sqrt(a.d)*95;
-    L.circle(a.c,{radius:r,color:col,weight:2,fillColor:col,fillOpacity:.27}).addTo(map).bindPopup('<b>'+a.n+'</b><br>'+a.d+' different searches typed with this name<br>'+a.t);
-    L.marker(a.c,{icon:L.divIcon({className:'arealbl',html:'<div class="lb"><b>'+a.n+'</b><span class="'+(a.ok?'ok':'bad')+'">'+(a.ok?'YOU LEAD':'YOU ARE ABSENT')+' · '+a.d+' searches</span></div>',iconSize:[0,0]}),interactive:false}).addTo(map);
-  });
-  L.marker(clinic,{icon:L.divIcon({className:'clinicpin',html:'<div class="pin"></div><div class="pt">Smiles On</div>',iconSize:[18,18],iconAnchor:[9,18]})}).addTo(map).bindPopup('<b>Smiles On Dental Clinic</b><br>4.9 stars, 713 reviews');
-  map.fitBounds(L.latLngBounds([[12.942,77.690],[12.983,77.768]]),{padding:[10,10]});
+  var col={ok:'#1c7a4d',bad:'#a94339'};
+  var status={Whitefield:false,Marathahalli:false,Brookefield:true,Kundalahalli:true};
+  fetch('data/wards.geojson').then(function(r){return r.json();}).then(function(gj){
+    L.geoJSON(gj,{
+      style:function(f){ var a=f.properties.area; if(!a) return {color:'#7a8590',weight:1,fillColor:'#7a8590',fillOpacity:.08,dashArray:'3 4'}; var c=status[a]?col.ok:col.bad; return {color:c,weight:2,fillColor:c,fillOpacity:.26}; },
+      onEachFeature:function(f,l){ if(f.properties.area){ l.bindTooltip(f.properties.name,{permanent:true,direction:'center',className:'wardlbl'}); } }
+    }).addTo(map);
+    areas.forEach(function(a){
+      L.marker(a.c,{icon:L.divIcon({className:'arealbl',html:'<div class="lb"><b>'+a.n+'</b><span class="'+(a.ok?'ok':'bad')+'">'+(a.ok?'YOU LEAD':'YOU ARE ABSENT')+' · '+a.d+' searches</span></div>',iconSize:[0,0]}),interactive:false,zIndexOffset:500}).addTo(map);
+    });
+  }).catch(function(){ areas.forEach(function(a){ var c=a.ok?col.ok:col.bad; L.circle(a.c,{radius:380+Math.sqrt(a.d)*95,color:c,weight:2,fillColor:c,fillOpacity:.27}).addTo(map); }); });
+  L.marker(clinic,{icon:L.divIcon({className:'clinicpin',html:'<div class="pin"></div><div class="pt">Smiles On</div>',iconSize:[18,18],iconAnchor:[9,18]}),zIndexOffset:1000}).addTo(map).bindPopup('<b>Smiles On Dental Clinic</b><br>4.9 stars, 713 reviews');
+  map.fitBounds(L.latLngBounds([[12.940,77.685],[12.985,77.770]]),{padding:[10,10]});
   var s2=document.getElementById('s2'); new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting) setTimeout(function(){ map.invalidateSize(); },50); }); }).observe(s2);
 })();
 </script>
