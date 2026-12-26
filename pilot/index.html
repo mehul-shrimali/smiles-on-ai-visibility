@@ -329,12 +329,13 @@ h3 { font-family:var(--display); font-weight:500; font-size:clamp(1.2rem,2.2vw,1
 <!-- 2 map -->
 <section class="slide" id="s2">
   <div class="inner">
-    <p class="mapline rv">Green wards find you when they search. <em>Red</em> wards don't.</p>
+    <p class="mapline rv">The dashed line is Whitefield as people mean it. Inside it, green wards find you and <em>red</em> wards don't.</p>
     <div class="mapwrap rv"><div id="map" role="img" aria-label="Map of Brookefield, Kundalahalli, Marathahalli and Whitefield with the clinic and four area circles"></div></div>
     <div class="mapkey rv">
       <span><i class="k-ok"></i>Green: people here see you when they search for a dentist</span>
       <span><i class="k-bad"></i>Red: they don't</span>
       <span><i class="k-size" style="background:rgba(120,130,140,.18)"></i>Grey: neighbouring wards, not measured</span>
+      <span><i class="k-ring" style="border-color:#a94339"></i>Dashed: the larger area people mean by "Whitefield" and "Marathahalli"</span>
       <span>The number is how many different searches people type with that area's name</span>
     </div>
   </div>
@@ -501,12 +502,15 @@ h3 { font-family:var(--display); font-weight:500; font-size:clamp(1.2rem,2.2vw,1
       style:function(f){ var a=f.properties.area; if(!a) return {color:'#7a8590',weight:1,fillColor:'#7a8590',fillOpacity:.08,dashArray:'3 4'}; var c=status[a]?col.ok:col.bad; return {color:c,weight:2,fillColor:c,fillOpacity:.26}; },
       onEachFeature:function(f,l){ if(f.properties.area){ l.bindTooltip(f.properties.name,{permanent:true,direction:'center',className:'wardlbl'}); } }
     }).addTo(map);
+    fetch('data/greater.geojson').then(function(r){return r.json();}).then(function(g2){
+      L.geoJSON(g2,{style:function(f){ var c=status[f.properties.name]?col.ok:col.bad; return {color:c,weight:3,dashArray:'10 7',fill:false,opacity:.95}; },interactive:false}).addTo(map);
+    });
     areas.forEach(function(a){
       L.marker(a.c,{icon:L.divIcon({className:'arealbl',html:'<div class="lb"><b>'+a.n+'</b><span class="'+(a.ok?'ok':'bad')+'">'+(a.ok?'YOU LEAD':'YOU ARE ABSENT')+' · '+a.d+' searches</span></div>',iconSize:[0,0]}),interactive:false,zIndexOffset:500}).addTo(map);
     });
   }).catch(function(){ areas.forEach(function(a){ var c=a.ok?col.ok:col.bad; L.circle(a.c,{radius:380+Math.sqrt(a.d)*95,color:c,weight:2,fillColor:c,fillOpacity:.27}).addTo(map); }); });
   L.marker(clinic,{icon:L.divIcon({className:'clinicpin',html:'<div class="pin"></div><div class="pt">Smiles On</div>',iconSize:[18,18],iconAnchor:[9,18]}),zIndexOffset:1000}).addTo(map).bindPopup('<b>Smiles On Dental Clinic</b><br>4.9 stars, 713 reviews');
-  map.fitBounds(L.latLngBounds([[12.940,77.685],[12.985,77.770]]),{padding:[10,10]});
+  map.fitBounds(L.latLngBounds([[12.935,77.670],[13.000,77.785]]),{padding:[6,6]});
   var s2=document.getElementById('s2'); new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting) setTimeout(function(){ map.invalidateSize(); },50); }); }).observe(s2);
 })();
 </script>
