@@ -230,6 +230,10 @@ h3 { font-family:var(--display); font-weight:500; font-size:clamp(1.2rem,2.2vw,1
 .cover .brandrow { justify-content:center; }
 .cover h1 { text-align:center; }
 @media (min-width:720px){ .cover .meta { position:absolute; left:0; right:0; bottom:72px; margin-top:0; padding-top:0; border-top:none; text-align:center; } }
+.slide h2 { font-family:'HubSpot Serif','Source Serif 4',Georgia,serif; font-weight:400; font-optical-sizing:auto; letter-spacing:normal; line-height:1.15; color:#1F1F1F; max-width:26ch; }
+.slide h2 em { font-style:normal; color:#246085; }
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .slide h2 { color:#eceff2; } :root:not([data-theme="light"]) .slide h2 em { color:#8fb5cf; } }
+:root[data-theme="dark"] .slide h2 { color:#eceff2; } :root[data-theme="dark"] .slide h2 em { color:#8fb5cf; }
 .cover h1 { font-family:var(--g-serif); font-weight:400; font-optical-sizing:auto; font-size:clamp(2rem,4.1vw,3.6rem); line-height:1.15; letter-spacing:normal; color:var(--g-ink); max-width:min(100%,1080px); text-wrap:balance; }
 .cover .kicker { font-family:var(--g-sans); font-size:12.5px; font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:var(--g-lead); margin-bottom:14px; }
 .cover h1 { font-size:clamp(2.4rem,4.9vw,4.4rem); line-height:1.08; }
@@ -319,7 +323,7 @@ h3 { font-family:var(--display); font-weight:500; font-size:clamp(1.2rem,2.2vw,1
 <section class="slide" id="s2">
   <div class="inner">
     <div class="eyebrow rv"><span class="dot"></span><span class="knum">01</span> The map</div>
-    <h2 class="rv">Near the clinic, you are the answer. Two kilometres out, your name is gone.</h2>
+    <h2 class="rv">People near the clinic find you. People in <em>Whitefield and Marathahalli</em> don't.</h2>
     <div class="mapwrap rv"><div id="map" role="img" aria-label="Map of Brookefield, Kundalahalli, Marathahalli and Whitefield with the clinic and four area circles"></div></div>
     <div class="mapkey rv">
       <span><i class="k-size"></i>Circle size: how many different searches people type with that area's name</span>
