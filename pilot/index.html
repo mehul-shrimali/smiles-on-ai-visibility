@@ -259,13 +259,14 @@ h3 { font-family:var(--display); font-weight:500; font-size:clamp(1.2rem,2.2vw,1
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .mapline { color:#eceff2; } :root:not([data-theme="light"]) .mapline em { color:#e09289; } }
 #s2 .inner { gap:18px; max-width:1240px; }
 #s2 .mapkey { justify-content:center; }
-.leaflet-container { font-family:var(--body); background:var(--soft); }
+.leaflet-container { font-family:var(--body); background:#eef0f2; }
+.leaflet-tile-pane { filter:grayscale(.9) brightness(1.04) contrast(.92); opacity:.85; }
 .arealbl { background:transparent; border:0; box-shadow:none; }
 .arealbl .lb { display:flex; flex-direction:column; align-items:center; gap:2px; transform:translate(-50%,-6px); text-align:center; white-space:nowrap; }
-.arealbl .lb b { font-family:var(--display); font-size:17px; font-weight:500; color:#1d242b; text-shadow:0 0 6px #fff,0 0 2px #fff; }
-.arealbl .lb span { font-size:11.5px; font-weight:700; letter-spacing:.04em; padding:2px 8px; border-radius:99px; color:#fff; }
+.arealbl .lb b { font-family:var(--display); font-size:20px; font-weight:500; color:#1d242b; text-shadow:0 0 6px #fff,0 0 2px #fff; }
+.arealbl .lb span { font-size:12.5px; font-weight:700; letter-spacing:.04em; padding:2px 8px; border-radius:99px; color:#fff; }
 .arealbl .lb span.ok { background:#1c7a4d; } .arealbl .lb span.bad { background:#a94339; }
-.leaflet-tooltip.wardlbl { background:transparent; border:0; box-shadow:none; padding:0; font-size:11px; font-weight:600; color:#1d242b; text-shadow:0 0 5px #fff,0 0 2px #fff,0 0 2px #fff; letter-spacing:.02em; opacity:.95; }
+.leaflet-tooltip.wardlbl { background:transparent; border:0; box-shadow:none; padding:0; font-size:10px; font-weight:600; text-transform:uppercase; letter-spacing:.06em; color:#3a4450; text-shadow:0 0 5px #fff,0 0 2px #fff,0 0 2px #fff; letter-spacing:.02em; opacity:.95; }
 .leaflet-tooltip.wardlbl::before { display:none; }
 .clinicpin { background:transparent; border:0; }
 .clinicpin .pin { width:18px; height:18px; border-radius:50% 50% 50% 0; background:#e8670c; border:3px solid #fff; transform:rotate(-45deg); box-shadow:0 2px 8px rgba(0,0,0,.35); }
@@ -334,8 +335,7 @@ h3 { font-family:var(--display); font-weight:500; font-size:clamp(1.2rem,2.2vw,1
     <div class="mapkey rv">
       <span><i class="k-ok"></i>Green: people here see you when they search for a dentist</span>
       <span><i class="k-bad"></i>Red: they don't</span>
-      <span><i class="k-size" style="background:rgba(120,130,140,.18)"></i>Grey: neighbouring wards, not measured</span>
-      <span><i class="k-ring" style="border-color:#a94339"></i>Dashed: the larger area people mean by "Whitefield" and "Marathahalli"</span>
+            <span><i class="k-ring" style="border-color:#a94339"></i>Dashed: the larger area people mean by "Whitefield" and "Marathahalli"</span>
       <span>The number is how many different searches people type with that area's name</span>
     </div>
   </div>
@@ -499,14 +499,15 @@ h3 { font-family:var(--display); font-weight:500; font-size:clamp(1.2rem,2.2vw,1
   var status={Whitefield:false,Marathahalli:false,Brookefield:true,Kundalahalli:true};
   fetch('data/wards.geojson').then(function(r){return r.json();}).then(function(gj){
     L.geoJSON(gj,{
-      style:function(f){ var a=f.properties.area; if(!a) return {color:'#7a8590',weight:1,fillColor:'#7a8590',fillOpacity:.08,dashArray:'3 4'}; var c=status[a]?col.ok:col.bad; return {color:c,weight:2,fillColor:c,fillOpacity:.26}; },
+      filter:function(f){ return !!f.properties.area; },
+      style:function(f){ var c=status[f.properties.area]?col.ok:col.bad; return {color:'#fff',weight:1.5,fillColor:c,fillOpacity:.42}; },
       onEachFeature:function(f,l){ if(f.properties.area){ l.bindTooltip(f.properties.name,{permanent:true,direction:'center',className:'wardlbl'}); } }
     }).addTo(map);
     fetch('data/greater.geojson').then(function(r){return r.json();}).then(function(g2){
-      L.geoJSON(g2,{style:function(f){ var c=status[f.properties.name]?col.ok:col.bad; return {color:c,weight:3,dashArray:'10 7',fill:false,opacity:.95}; },interactive:false}).addTo(map);
+      L.geoJSON(g2,{style:function(f){ var c=status[f.properties.name]?col.ok:col.bad; return {color:c,weight:3,dashArray:'10 7',fillColor:c,fillOpacity:.10,opacity:.95}; },interactive:false}).addTo(map).bringToBack();
     });
     areas.forEach(function(a){
-      L.marker(a.c,{icon:L.divIcon({className:'arealbl',html:'<div class="lb"><b>'+a.n+'</b><span class="'+(a.ok?'ok':'bad')+'">'+(a.ok?'YOU LEAD':'YOU ARE ABSENT')+' · '+a.d+' searches</span></div>',iconSize:[0,0]}),interactive:false,zIndexOffset:500}).addTo(map);
+      L.marker(a.c,{icon:L.divIcon({className:'arealbl',html:'<div class="lb"><b>'+a.n+'</b><span class="'+(a.ok?'ok':'bad')+'">'+a.d+' searches · '+(a.ok?'YOU LEAD':'YOU ARE ABSENT')+'</span></div>',iconSize:[0,0]}),interactive:false,zIndexOffset:500}).addTo(map);
     });
   }).catch(function(){ areas.forEach(function(a){ var c=a.ok?col.ok:col.bad; L.circle(a.c,{radius:380+Math.sqrt(a.d)*95,color:c,weight:2,fillColor:c,fillOpacity:.27}).addTo(map); }); });
   L.marker(clinic,{icon:L.divIcon({className:'clinicpin',html:'<div class="pin"></div><div class="pt">Smiles On</div>',iconSize:[18,18],iconAnchor:[9,18]}),zIndexOffset:1000}).addTo(map).bindPopup('<b>Smiles On Dental Clinic</b><br>4.9 stars, 713 reviews');
