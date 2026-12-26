@@ -274,6 +274,15 @@ h3 { font-family:var(--display); font-weight:500; font-size:clamp(1.2rem,2.2vw,1
 .shot ol li::marker { font-weight:700; }
 .shot.bad ol li::marker { color:#a94339; } .shot.good ol li::marker { color:#1c7a4d; }
 .shot ol b { font-weight:600; }
+.twoview { display:grid; grid-template-columns:1fr 1fr; gap:18px; align-items:stretch; }
+@media (max-width:820px){ .twoview{ grid-template-columns:1fr; } }
+.shot figcaption .dim { color:var(--muted); font-size:12px; }
+.machine { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:12.5px; line-height:1.55; padding:12px 14px; background:#0f1317; color:#cdd5dd; height:100%; min-height:300px; overflow:hidden; }
+.machine .ln { display:grid; grid-template-columns:34px 1fr; gap:10px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.machine .ln span { color:#5c6873; text-align:right; }
+.machine .ln.hl { background:rgba(169,67,57,.35); color:#fff; border-left:3px solid #e09289; margin-left:-14px; padding-left:11px; }
+.machine .ln.gap { color:#5c6873; text-align:center; display:block; }
+#s6 .inner { max-width:1180px; }
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .mapline { color:#eceff2; } :root:not([data-theme="light"]) .mapline em { color:#e09289; } }
 #s2 .inner { gap:18px; max-width:1240px; }
 #s3 .inner { gap:24px; }
@@ -463,6 +472,46 @@ h3 { font-family:var(--display); font-weight:500; font-size:clamp(1.2rem,2.2vw,1
 <section class="slide" id="s6">
   <div class="inner">
     <p class="mapline pos rv">This is what Google and AI Search actually read, and what is <em>missing</em> on your side.</p>
+    <div class="twoview rv">
+      <figure class="shot bad">
+        <figcaption><span class="tag">What a visitor sees on your homepage</span><span class="dim">invisiblebracesdentalclinic.com, scrolled to the same spot</span></figcaption>
+        <img src="img/visitor-view.jpg" alt="Her homepage where the hidden section sits: the form runs straight into the testimonial">
+      </figure>
+      <figure class="shot bad">
+        <figcaption><span class="tag">What Google and AI read on the same page</span><span class="dim">the page's text, in the order a crawler reads it</span></figcaption>
+        <div class="machine">
+<div class="ln"><span>149</span>Braces</div>
+<div class="ln"><span>150</span>Laser Gum Surgery</div>
+<div class="ln"><span>151</span>Teeth Whitening and Polishing</div>
+<div class="ln"><span>152</span>h2: Our team</div>
+<div class="ln hl"><span>153</span>h2: Our Dental Expert in Bangalore</div>
+<div class="ln hl"><span>154</span>h3: Dr. Raquel Riley</div>
+<div class="ln hl"><span>155</span>Restorative Dentist</div>
+<div class="ln"><span>156</span>Facebook-f</div>
+<div class="ln"><span>157</span>Linkedin-in</div>
+<div class="ln"><span>158</span>Instagram</div>
+<div class="ln hl"><span>159</span>h3: Dr. Raquel Riley</div>
+<div class="ln hl"><span>160</span>Restorative Dentist</div>
+<div class="ln"><span>161</span>Facebook-f</div>
+<div class="ln"><span>162</span>Linkedin-in</div>
+<div class="ln"><span>163</span>Instagram</div>
+<div class="ln hl"><span>164</span>h3: Dr. Raquel Riley</div>
+<div class="ln hl"><span>165</span>Restorative Dentist</div>
+<div class="ln"><span>166</span>Facebook-f</div>
+<div class="ln"><span>167</span>Linkedin-in</div>
+<div class="ln"><span>168</span>Instagram</div>
+<div class="ln gap">…</div>
+<div class="ln"><span>202</span>Facebook-f</div>
+<div class="ln"><span>203</span>Instagram</div>
+<div class="ln hl"><span>204</span>Invisalign provider in Whitefield</div>
+<div class="ln hl"><span>205</span>Orthodontics in Marathahalli</div>
+<div class="ln"><span>206</span>Dental Clinic Near Me</div>
+<div class="ln hl"><span>207</span>Dental Hopsital in Brookfield</div>
+<div class="ln"><span>208</span>© copyrights 2024,</div>
+        </div>
+      </figure>
+    </div>
+    <p class="note rv" style="text-align:center;margin:0 auto;max-width:76ch">Visitors never meet "Dr. Raquel Riley", so nobody noticed. Machines meet her three times on every page, and they meet "Whitefield" and "Marathahalli" only as broken footer links. That is the whole of what your site tells them about where you are and who you are.</p>
     <div class="src rv">
       <div class="card"><span class="who">Directories like Practo and Justdial</span><span class="big">104 of 128</span><p class="what">Google searches where a directory was the <b>first result</b>. They rent the top of the page by listing everyone. We will not put you there. We make your own listing and your own pages the source instead.</p></div>
       <div class="card"><span class="who">Your Google listing</span><span class="big">The only place</span><p class="what">you exist on Google Search today: name, category, services, hours, reviews. It says "Orthodontic dental clinic" and no area, and its category is "Dentist".</p></div>
