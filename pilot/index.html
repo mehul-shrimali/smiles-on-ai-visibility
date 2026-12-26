@@ -252,7 +252,12 @@ h3 { font-family:var(--display); font-weight:500; font-size:clamp(1.2rem,2.2vw,1
 .brandrow .so { height:44px; width:auto; display:block; }
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .brandrow .so { background:#fff; padding:5px 8px; border-radius:8px; } }
 .mapwrap { border:1px solid var(--line); border-radius:18px; overflow:hidden; background:var(--soft); }
-#map { width:100%; height:min(62vh,560px); }
+#map { width:100%; height:min(72vh,720px); }
+.mapline { font-family:'HubSpot Serif','Source Serif 4',Georgia,serif; font-weight:400; font-size:clamp(1.25rem,2.1vw,1.75rem); line-height:1.3; color:#1F1F1F; text-align:center; max-width:none; }
+.mapline em { font-style:normal; color:#a94339; }
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .mapline { color:#eceff2; } :root:not([data-theme="light"]) .mapline em { color:#e09289; } }
+#s2 .inner { gap:18px; max-width:1240px; }
+#s2 .mapkey { justify-content:center; }
 .leaflet-container { font-family:var(--body); background:var(--soft); }
 .arealbl { background:transparent; border:0; box-shadow:none; }
 .arealbl .lb { display:flex; flex-direction:column; align-items:center; gap:2px; transform:translate(-50%,-6px); text-align:center; white-space:nowrap; }
@@ -322,8 +327,7 @@ h3 { font-family:var(--display); font-weight:500; font-size:clamp(1.2rem,2.2vw,1
 <!-- 2 map -->
 <section class="slide" id="s2">
   <div class="inner">
-    <div class="eyebrow rv"><span class="dot"></span><span class="knum">01</span> The map</div>
-    <h2 class="rv">People near the clinic find you. People in <em>Whitefield and Marathahalli</em> don't.</h2>
+    <p class="mapline rv">The bigger the circle, the more people search there. <em>Red</em> means they don't find you.</p>
     <div class="mapwrap rv"><div id="map" role="img" aria-label="Map of Brookefield, Kundalahalli, Marathahalli and Whitefield with the clinic and four area circles"></div></div>
     <div class="mapkey rv">
       <span><i class="k-size"></i>Circle size: how many different searches people type with that area's name</span>
