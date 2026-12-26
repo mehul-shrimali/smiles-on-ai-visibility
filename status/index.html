@@ -80,18 +80,22 @@ p.aside { color:var(--muted); font-size:14px; }
 .stat .n { font-family:var(--display); font-size:30px; line-height:1.1; color:var(--accent); }
 .stat .n.you { color:var(--brand); }
 .stat .l { font-size:12.5px; color:var(--muted); margin-top:4px; line-height:1.35; }
-table { border-collapse:collapse; width:100%; font-size:14.5px; }
+table { border-collapse:collapse; width:100%; font-size:14.5px; table-layout:fixed; }
+col.c-n{width:36px} col.c-m{width:44%} col.c-w{width:120px} col.c-s{width:150px}
+.mv-sub { color:var(--muted); font-size:13.5px; display:block; margin-top:2px; }
 th { text-align:left; font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); font-weight:600; padding:0 12px 10px 0; border-bottom:1px solid var(--line); }
 td { padding:12px 12px 12px 0; border-bottom:1px solid var(--line); vertical-align:top; }
 tr:last-child td { border-bottom:none; }
 td.n { font-family:var(--display); font-size:20px; color:var(--accent); width:36px; }
-td.w { white-space:nowrap; color:var(--muted); font-size:13.5px; }
+td.w { color:var(--muted); font-size:13.5px; }
+td.u { color:var(--muted); font-size:13.5px; }
+td .pill + .pill { margin-top:6px; }
 .pill { font-size:12.5px; border-radius:99px; padding:3px 10px; white-space:nowrap; font-weight:600; display:inline-block; }
 .pill-ok { background:var(--ok-bg); color:var(--ok); }
 .pill-wait { background:var(--warn-bg); color:var(--warn); }
 .pill-open { background:var(--brand-soft); color:var(--brand); }
 .pill-soft { background:var(--soft); color:var(--muted); font-weight:500; }
-@media (max-width:700px){ td.w{ white-space:normal; } .hide-sm{ display:none; } }
+@media (max-width:700px){ .hide-sm{ display:none; } col.c-m{ width:auto } col.c-s{ width:118px } }
 .check { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:10px; }
 .ck { border:1px solid var(--line); border-radius:10px; padding:12px 14px; font-size:14px; display:grid; grid-template-columns:20px 1fr; gap:10px; align-items:start; }
 .ck .box { width:16px; height:16px; border:1.5px solid var(--muted); border-radius:4px; margin-top:3px; }
@@ -186,14 +190,15 @@ footer { border-top:1px solid var(--line); padding-top:20px; color:var(--muted);
     <p class="eyebrow"><span class="dot"></span><span class="knum">04</span>The six pilot moves</p>
     <div class="wcard">
       <table>
+        <colgroup><col class="c-n"><col class="c-m"><col class="c-w hide-sm"><col class="c-s"><col></colgroup>
         <thead><tr><th></th><th>Move</th><th class="hide-sm">When</th><th>Status</th><th class="hide-sm">Unlocked by</th></tr></thead>
         <tbody>
-          <tr><td class="n">1</td><td><b>Google Ads answered by Aria</b><br><span style="color:var(--muted);font-size:13.5px">Whitefield, Marathahalli, Kundalahalli only. Every call booked, every booking visible in her portal.</span></td><td class="w hide-sm">Week 1</td><td><span class="pill pill-open">Needs access</span></td><td class="w hide-sm">Ads account, budget</td></tr>
-          <tr><td class="n">2</td><td><b>Clean the website</b><br><span style="color:var(--muted);font-size:13.5px">Spam, placeholder doctor, 404s, one name, hours, Dentist schema, Bing and IndexNow.</span></td><td class="w hide-sm">Week 1</td><td><span class="pill pill-open">Needs access</span></td><td class="w hide-sm">WordPress login or agency</td></tr>
-          <tr><td class="n">3</td><td><b>27 area pages</b><br><span style="color:var(--muted);font-size:13.5px">Wave 1: dentist, orthodontist, Invisalign, braces × 3 areas. Wave 2: implants, root canal, whitening, cleaning × 3, plus 3 price pages.</span></td><td class="w hide-sm">Weeks 2 to 6</td><td><span class="pill pill-open">Needs access</span></td><td class="w hide-sm">Prices, photos, WordPress</td></tr>
-          <tr><td class="n">4</td><td><b>Google Business Profile rebuilt, plus a listing for Dr. Shwetha</b><br><span style="color:var(--muted);font-size:13.5px">Four areas named, services with price ranges, weekly post and Q&amp;A, WhatsApp review request after visits.</span></td><td class="w hide-sm">Weeks 1 to 8</td><td><span class="pill pill-open">Needs access</span> <span class="pill pill-wait">API in review</span></td><td class="w hide-sm">Manager access for mehul@glace.sh. Review link, WhatsApp review ask and the second listing need no API. Replies and posts from the portal wait on Google's answer, due 7 to 9 January.</td></tr>
-          <tr><td class="n">5</td><td><b>Directories and Practo doctor profile</b><br><span style="color:var(--muted);font-size:13.5px">One name, one address, one years figure everywhere. Invisalign locator if eligible.</span></td><td class="w hide-sm">Weeks 3 to 4</td><td><span class="pill pill-open">Needs access</span></td><td class="w hide-sm">Practo login, Invisalign status</td></tr>
-          <tr><td class="n">6</td><td><b>Measure and show</b><br><span style="color:var(--muted);font-size:13.5px">Same 54 questions on day 30 and day 60. Fortnightly WhatsApp with calls, bookings, profile views.</span></td><td class="w hide-sm">Day 30, day 60</td><td><span class="pill pill-ok">Ready</span></td><td class="w hide-sm">Nothing. Scan scripts exist.</td></tr>
+          <tr><td class="n">1</td><td><b>Google Ads answered by Aria</b><span class="mv-sub">Whitefield, Marathahalli, Kundalahalli only. Every call booked, every booking visible in her portal.</span></td><td class="w hide-sm">Week 1</td><td><span class="pill pill-open">Needs access</span></td><td class="u hide-sm">Ads account, budget</td></tr>
+          <tr><td class="n">2</td><td><b>Clean the website</b><span class="mv-sub">Spam, placeholder doctor, 404s, one name, hours, Dentist schema, Bing and IndexNow.</span></td><td class="w hide-sm">Week 1</td><td><span class="pill pill-open">Needs access</span></td><td class="u hide-sm">WordPress login or agency</td></tr>
+          <tr><td class="n">3</td><td><b>27 area pages</b><span class="mv-sub">Wave 1: dentist, orthodontist, Invisalign, braces × 3 areas. Wave 2: implants, root canal, whitening, cleaning × 3, plus 3 price pages.</span></td><td class="w hide-sm">Weeks 2 to 6</td><td><span class="pill pill-open">Needs access</span></td><td class="u hide-sm">Prices, photos, WordPress</td></tr>
+          <tr><td class="n">4</td><td><b>Google Business Profile rebuilt, plus a listing for Dr. Shwetha</b><span class="mv-sub">Four areas named, services with price ranges, weekly post and Q&amp;A, WhatsApp review request after visits.</span></td><td class="w hide-sm">Weeks 1 to 8</td><td><span class="pill pill-open">Needs access</span> <span class="pill pill-wait">API in review</span></td><td class="u hide-sm">Manager access for mehul@glace.sh. Review link, WhatsApp review ask and the second listing need no API. Replies and posts from the portal wait on Google's answer, due 7 to 9 January.</td></tr>
+          <tr><td class="n">5</td><td><b>Directories and Practo doctor profile</b><span class="mv-sub">One name, one address, one years figure everywhere. Invisalign locator if eligible.</span></td><td class="w hide-sm">Weeks 3 to 4</td><td><span class="pill pill-open">Needs access</span></td><td class="u hide-sm">Practo login, Invisalign status</td></tr>
+          <tr><td class="n">6</td><td><b>Measure and show</b><span class="mv-sub">Same 54 questions on day 30 and day 60. Fortnightly WhatsApp with calls, bookings, profile views.</span></td><td class="w hide-sm">Day 30, day 60</td><td><span class="pill pill-ok">Ready</span></td><td class="u hide-sm">Nothing. Scan scripts exist.</td></tr>
         </tbody>
       </table>
     </div>
