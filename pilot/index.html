@@ -330,13 +330,11 @@ h3 { font-family:var(--display); font-weight:500; font-size:clamp(1.2rem,2.2vw,1
 <!-- 2 map -->
 <section class="slide" id="s2">
   <div class="inner">
-    <p class="mapline rv">Dashed line: Whitefield as people mean it. Green wards find you, <em>red</em> wards don't.</p>
+    <p class="mapline rv">Green: people here find you. <em>Red</em>: they don't.</p>
     <div class="mapwrap rv"><div id="map" role="img" aria-label="Map of Brookefield, Kundalahalli, Marathahalli and Whitefield with the clinic and four area circles"></div></div>
     <div class="mapkey rv">
-      <span><i class="k-ok"></i>Green: people here see you when they search for a dentist</span>
-      <span><i class="k-bad"></i>Red: they don't</span>
-            <span><i class="k-ring" style="border-color:#a94339"></i>Dashed: the larger area people mean by "Whitefield" and "Marathahalli"</span>
-      <span>The number is how many different searches people type with that area's name</span>
+      <span><i class="k-ok"></i>Green: you appear when people here search for a dentist</span>
+      <span><i class="k-bad"></i>Red: you don't</span>
     </div>
   </div>
 </section>
@@ -499,15 +497,14 @@ h3 { font-family:var(--display); font-weight:500; font-size:clamp(1.2rem,2.2vw,1
   var status={Whitefield:false,Marathahalli:false,Brookefield:true,Kundalahalli:true};
   fetch('data/wards.geojson').then(function(r){return r.json();}).then(function(gj){
     L.geoJSON(gj,{
-      filter:function(f){ return !!f.properties.area; },
-      style:function(f){ var c=status[f.properties.area]?col.ok:col.bad; return {color:'#fff',weight:1.5,fillColor:c,fillOpacity:.42}; },
-      onEachFeature:function(f,l){ if(f.properties.area){ l.bindTooltip(f.properties.name,{permanent:true,direction:'center',className:'wardlbl'}); } }
+      filter:function(f){ return !!f.properties.area && status[f.properties.area]; },
+      style:function(f){ return {color:'#fff',weight:1.5,fillColor:col.ok,fillOpacity:.5}; }
     }).addTo(map);
     fetch('data/greater.geojson').then(function(r){return r.json();}).then(function(g2){
-      L.geoJSON(g2,{style:function(f){ var c=status[f.properties.name]?col.ok:col.bad; return {color:c,weight:3,dashArray:'10 7',fillColor:c,fillOpacity:.10,opacity:.95}; },interactive:false}).addTo(map).bringToBack();
+      L.geoJSON(g2,{style:function(f){ var c=status[f.properties.name]?col.ok:col.bad; return {color:'#fff',weight:1.5,fillColor:col.bad,fillOpacity:.32,opacity:1}; },interactive:false}).addTo(map).bringToBack();
     });
     areas.forEach(function(a){
-      L.marker(a.c,{icon:L.divIcon({className:'arealbl',html:'<div class="lb"><b>'+a.n+'</b><span class="'+(a.ok?'ok':'bad')+'">'+a.d+' searches · '+(a.ok?'YOU LEAD':'YOU ARE ABSENT')+'</span></div>',iconSize:[0,0]}),interactive:false,zIndexOffset:500}).addTo(map);
+      L.marker(a.c,{icon:L.divIcon({className:'arealbl',html:'<div class="lb"><b>'+a.n+'</b><span class="'+(a.ok?'ok':'bad')+'">'+(a.ok?'YOU LEAD':'YOU ARE ABSENT')+'</span></div>',iconSize:[0,0]}),interactive:false,zIndexOffset:500}).addTo(map);
     });
   }).catch(function(){ areas.forEach(function(a){ var c=a.ok?col.ok:col.bad; L.circle(a.c,{radius:380+Math.sqrt(a.d)*95,color:c,weight:2,fillColor:c,fillOpacity:.27}).addTo(map); }); });
   L.marker(clinic,{icon:L.divIcon({className:'clinicpin',html:'<div class="pin"></div><div class="pt">Smiles On</div>',iconSize:[18,18],iconAnchor:[9,18]}),zIndexOffset:1000}).addTo(map).bindPopup('<b>Smiles On Dental Clinic</b><br>4.9 stars, 713 reviews');
