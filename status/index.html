@@ -67,14 +67,6 @@ p.aside { color:var(--muted); font-size:14px; }
 .wait .mk { background:var(--warn-bg); color:var(--warn); }
 .open .mk { background:var(--brand-soft); color:var(--brand); }
 .item small { display:block; color:var(--muted); font-size:12.5px; margin-top:2px; }
-.tl { display:flex; flex-direction:column; border-left:2px solid var(--line); margin-left:8px; }
-.ev { position:relative; padding:0 0 18px 24px; display:grid; grid-template-columns:110px 1fr; gap:14px; font-size:14.5px; }
-.ev:last-child { padding-bottom:0; }
-.ev::before { content:""; position:absolute; left:-7px; top:7px; width:12px; height:12px; border-radius:50%; background:var(--paper); border:2px solid var(--accent); }
-.ev.next::before { border-color:var(--brand); border-style:dashed; }
-.ev .d { color:var(--muted); font-size:13px; font-weight:600; letter-spacing:.02em; padding-top:1px; }
-.ev .t b { font-weight:600; }
-@media (max-width:560px){ .ev{ grid-template-columns:1fr; gap:2px; } }
 .strip { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; }
 .stat { border:1px solid var(--line); border-radius:12px; padding:14px 16px; }
 .stat .n { font-family:var(--display); font-size:30px; line-height:1.1; color:var(--accent); }
@@ -130,6 +122,7 @@ footer { border-top:1px solid var(--line); padding-top:20px; color:var(--muted);
 
   <nav class="nav" aria-label="Pages">
     <a href="../">AI visibility report</a>
+    <a href="../diagnosis/">Diagnosis</a>
     <a href="../pilot/">60-day pilot deck</a>
     <a class="here" href="./">Status board</a>
   </nav>
@@ -166,23 +159,7 @@ footer { border-top:1px solid var(--line); padding-top:20px; color:var(--muted);
   </section>
 
   <section>
-    <p class="eyebrow"><span class="dot"></span><span class="knum">02</span>How we got here</p>
-    <div class="tl">
-      <div class="ev"><div class="d">17 Dec</div><div class="t"><b>Clinic claimed on app.glace.sh</b> from the website funnel. Tenant, Aria agent and booking page created.</div></div>
-      <div class="ev"><div class="d">20 Dec</div><div class="t"><b>Technical audit of the website</b>: 23 pages, placeholder doctor on 22, spam comments, footer 404s, no hours, no prices, no area pages.</div></div>
-      <div class="ev"><div class="d">21 Dec</div><div class="t"><b>India profile applied and 080 3135 6161 wired.</b> Hours, time zone, Hindi and Kannada voices, emergency number 112. First live call booked.</div></div>
-      <div class="ev"><div class="d">22 Dec</div><div class="t"><b>WhatsApp alerts live. AI visibility scan</b>: 72 answers, named in 5. Story page published.</div></div>
-      <div class="ev"><div class="d">22 Dec</div><div class="t"><b>Service × area matrix</b>: 160 more answers. Brookefield 17 of 40, Kundalahalli 3, Marathahalli 0, Whitefield 0. Merged report 23 of 216.</div></div>
-      <div class="ev"><div class="d">23 Dec</div><div class="t"><b>Dr. Shwetha forwards the clinic number to Aria</b> and offers a 60-day pilot. Pilot deck built. First real patient booked the same morning.</div></div>
-      <div class="ev"><div class="d">23 Dec</div><div class="t"><b>Her two suggestions built</b>: language choice at the start, new or returning patient in the alerts. Tested on a staging line, not on hers.</div></div>
-      <div class="ev"><div class="d">24 Dec</div><div class="t"><b>Everything rolled to her live line</b>: language, patient status, shorter waits with spoken wait lines, a stronger model for her agent only, booking safety net, PMS link built and tested against the vendor's test account. New WhatsApp wording filed with Meta.</div></div>
-      <div class="ev"><div class="d">25 Dec</div><div class="t"><b>Code merged.</b> Update note sent to the doctor. Agreed with Prashant at the PMS vendor that the production key comes from her login.</div></div>
-      <div class="ev next"><div class="d">Next</div><div class="t"><b>Clinic visit</b>: create the PMS key and switch the PMS on; confirm Sunday hours; collect the pilot access items; attach her portal login.</div></div>
-    </div>
-  </section>
-
-  <section>
-    <p class="eyebrow"><span class="dot"></span><span class="knum">03</span>The numbers the pilot answers</p>
+    <p class="eyebrow"><span class="dot"></span><span class="knum">02</span>The numbers the pilot answers</p>
     <div class="strip">
       <div class="stat"><div class="n you">23 <span style="font-size:16px;color:var(--muted)">of 216</span></div><div class="l">AI answers that name Smiles On, 54 patient questions, ChatGPT and Gemini</div></div>
       <div class="stat"><div class="n">17</div><div class="l">of 40 in Brookefield. She leads here.</div></div>
@@ -193,11 +170,11 @@ footer { border-top:1px solid var(--line); padding-top:20px; color:var(--muted);
       <div class="stat"><div class="n">47</div><div class="l">area pages on Smaya's two websites, versus one area name anywhere about her</div></div>
       <div class="stat"><div class="n">56</div><div class="l">of 216 answers quoted Practo. She has a clinic page, no doctor profile.</div></div>
     </div>
-    <p class="aside">Full evidence and method in the <a href="../">AI visibility report</a>. The same 54 questions get asked again on day 30 and day 60.</p>
+    <p class="aside">Every test in one place, AI answers, Google Maps, Google Search and the website: <a href="../diagnosis/">Diagnosis</a>. The same questions get asked again on day 30 and day 60.</p>
   </section>
 
   <section>
-    <p class="eyebrow"><span class="dot"></span><span class="knum">04</span>The six pilot moves</p>
+    <p class="eyebrow"><span class="dot"></span><span class="knum">03</span>The six pilot moves</p>
     <div class="wcard">
       <table>
         <colgroup><col class="c-n"><col class="c-m"><col class="c-w hide-sm"><col class="c-s"><col></colgroup>
@@ -216,7 +193,7 @@ footer { border-top:1px solid var(--line); padding-top:20px; color:var(--muted);
   </section>
 
   <section>
-    <p class="eyebrow"><span class="dot"></span><span class="knum">05</span>To collect at the clinic</p>
+    <p class="eyebrow"><span class="dot"></span><span class="knum">04</span>To collect at the clinic</p>
     <div class="check">
       <div class="ck"><span class="box"></span><div>PMS production key<small>Created inside her Smart Dental Desk login, with her present. Switches the PMS on.</small></div></div>
       <div class="ck"><span class="box"></span><div>Sunday hours<small>9 to 2, or 10:30 to 8:30?</small></div></div>
