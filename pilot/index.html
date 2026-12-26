@@ -109,6 +109,16 @@ h3 { font-family:var(--display); font-weight:500; font-size:clamp(1.2rem,2.2vw,1
 .move h3 { font-size:1.2rem; }
 .move .when { font-size:12.5px; color:var(--muted); font-weight:600; letter-spacing:.04em; text-transform:uppercase; }
 .move p { font-size:14.5px; color:var(--muted); }
+#s7 .move { cursor:pointer; transition:transform .25s ease, border-color .25s ease, box-shadow .25s ease; gap:8px; }
+#s7 .move h3 { transition:color .25s ease; }
+#s7 .move p { max-height:0; opacity:0; overflow:hidden; margin:0; transition:max-height .45s cubic-bezier(.2,.7,.2,1), opacity .3s ease, margin .3s ease; }
+#s7 .move:hover, #s7 .move:focus-visible, #s7 .move.open { transform:translateY(-4px); border-color:#246085; box-shadow:0 10px 28px rgba(16,23,42,.10); outline:none; }
+#s7 .move:hover h3, #s7 .move:focus-visible h3, #s7 .move.open h3 { color:#246085; }
+#s7 .move:hover p, #s7 .move:focus-visible p, #s7 .move.open p { max-height:240px; opacity:1; margin-top:4px; }
+#s7 .move::after { content:"+"; position:absolute; right:16px; top:14px; color:var(--muted); font-size:20px; line-height:1; transition:transform .3s ease, color .3s ease; }
+#s7 .move:hover::after, #s7 .move:focus-visible::after, #s7 .move.open::after { transform:rotate(45deg); color:#246085; }
+#s7 .move { position:relative; }
+@media (hover:none){ #s7 .move p { max-height:none; opacity:1; } #s7 .move::after { display:none; } }
 
 /* two-col detail */
 .detail { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.1fr); gap:40px; align-items:center; }
@@ -537,12 +547,12 @@ h3 { font-family:var(--display); font-weight:500; font-size:clamp(1.2rem,2.2vw,1
   <div class="inner">
     <p class="mapline pos rv">The plan: put your name next to <em>Whitefield and Marathahalli</em> everywhere machines read, and answer every call that comes.</p>
     <div class="moves">
-      <div class="move rv"><span class="n hot">1</span><span class="when">Week 1 · patients immediately</span><h3>Google Ads with the right searches</h3><p>Whitefield and Marathahalli only, on the exact phrases people there type: "dentist in Whitefield", "braces cost", "Invisalign Marathahalli". Landing on your new area pages, not the homepage. Every call and booking visible in your portal.</p></div>
-      <div class="move rv"><span class="n">2</span><span class="when">Week 1</span><h3>Fix the website</h3><p>Spam and the placeholder doctor gone. Hours, address, your name and "Dental clinic" written in so machines can read them.</p></div>
-      <div class="move rv"><span class="n">3</span><span class="when">Weeks 2 to 6 · Whitefield first</span><h3>Area pages with honest prices</h3><p>Dentist, orthodontist, Invisalign, braces, root canal for each area, each answering the questions patients actually ask.</p></div>
-      <div class="move rv"><span class="n">4</span><span class="when">Week 1 onward</span><h3>Fix your Google listing, add one for Dr. Shwetha</h3><p>Primary category to "Dental clinic", the four areas named in the description, every service listed with a price range, real hours. Then a separate doctor listing, "Dr. Shwetha B, Orthodontist", at the same address, the way Dr. Mahantesh has. A WhatsApp review request after each visit.</p></div>
-      <div class="move rv"><span class="n">5</span><span class="when">Weeks 3 to 4</span><h3>One name, one address, everywhere</h3><p>Google, Justdial, your own site and the map apps all say the same clinic name, address, hours and doctor. No Practo. Your listing and your pages do the work.</p></div>
-      <div class="move rv"><span class="n">6</span><span class="when">Day 30 and day 60</span><h3>The same map, again</h3><p>Same searches, same AI questions. We look at this map together and watch the red circles change.</p></div>
+      <div class="move rv" tabindex="0"><span class="n hot">1</span><h3>Google Ads with the right searches</h3><p>Whitefield and Marathahalli only, on the exact phrases people there type: "dentist in Whitefield", "braces cost", "Invisalign Marathahalli". Landing on your new area pages, not the homepage. Every call and booking visible in your portal.</p></div>
+      <div class="move rv" tabindex="0"><span class="n">2</span><h3>Fix the website</h3><p>Spam and the placeholder doctor gone. Hours, address, your name and "Dental clinic" written in so machines can read them.</p></div>
+      <div class="move rv" tabindex="0"><span class="n">3</span><h3>Area pages with honest prices</h3><p>Dentist, orthodontist, Invisalign, braces, root canal for each area, each answering the questions patients actually ask.</p></div>
+      <div class="move rv" tabindex="0"><span class="n">4</span><h3>Fix your Google listing, add one for Dr. Shwetha</h3><p>Primary category to "Dental clinic", the four areas named in the description, every service listed with a price range, real hours. Then a separate doctor listing, "Dr. Shwetha B, Orthodontist", at the same address, the way Dr. Mahantesh has. A WhatsApp review request after each visit.</p></div>
+      <div class="move rv" tabindex="0"><span class="n">5</span><h3>One name, one address, everywhere</h3><p>Google, Justdial, your own site and the map apps all say the same clinic name, address, hours and doctor. No Practo. Your listing and your pages do the work.</p></div>
+      <div class="move rv" tabindex="0"><span class="n">6</span><h3>The same map, again</h3><p>Same searches, same AI questions. We look at this map together and watch the red circles change.</p></div>
     </div>
   </div>
 </section>
@@ -630,6 +640,7 @@ h3 { font-family:var(--display); font-weight:500; font-size:clamp(1.2rem,2.2vw,1
   function countUp(el){ var t=+el.getAttribute('data-count'), s=performance.now(), d=1100; function f(n){ var p=Math.min(1,(n-s)/d); p=1-Math.pow(1-p,3); el.textContent=Math.round(t*p); if(p<1) requestAnimationFrame(f); } requestAnimationFrame(f); }
   var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); e.target.querySelectorAll('[data-count]').forEach(function(c){ if(!c._done){ c._done=1; countUp(c); } }); var i=slides.indexOf(e.target); dots.forEach(function(d,j){ d.classList.toggle('on',j===i); }); counter.textContent=(i+1)+' / '+slides.length; } }); },{threshold:.12});
   slides.forEach(function(s){ io.observe(s); });
+  document.querySelectorAll('#s7 .move').forEach(function(m){ m.addEventListener('click',function(){ m.classList.toggle('open'); }); });
   function cur(){ var y=window.scrollY+window.innerHeight/2; for(var i=slides.length-1;i>=0;i--){ if(slides[i].offsetTop<=y) return i; } return 0; }
   function go(i){ i=Math.max(0,Math.min(slides.length-1,i)); slides[i].scrollIntoView({behavior:'smooth',block:'start'}); }
   document.getElementById('next').onclick=function(){ go(cur()+1); };
