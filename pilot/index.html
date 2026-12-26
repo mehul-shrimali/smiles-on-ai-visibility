@@ -215,6 +215,13 @@ h3 { font-family:var(--display); font-weight:500; font-size:clamp(1.2rem,2.2vw,1
 </style>
 <style>
 .brandrow { gap:14px; }
+.cover .inner { gap:34px; }
+.cover h1 { font-weight:400; font-size:clamp(2.2rem,5.1vw,3.9rem); line-height:1.1; letter-spacing:-0.02em; max-width:19ch; }
+.cover h1 em { font-weight:500; }
+@media (min-width:900px){ .cover h1 em { white-space:nowrap; } }
+.cover .lead { font-size:clamp(1.05rem,1.7vw,1.25rem); max-width:50ch; line-height:1.6; color:var(--muted); }
+.cover .lead b { color:var(--ink); }
+.cover .meta { letter-spacing:.01em; }
 .brandrow .glace { display:flex; align-items:center; gap:10px; }
 .brandrow .glace .brandword { font-family:var(--body); font-weight:600; font-size:1.05rem; letter-spacing:.34em; }
 .brandrow .so { height:44px; width:auto; display:block; }
@@ -282,7 +289,7 @@ h3 { font-family:var(--display); font-weight:500; font-size:clamp(1.2rem,2.2vw,1
       <img class="so" src="smileson-logo.svg" alt="Smiles On Dental Clinic">
     </div>
     <h1 class="rv">Let people in <em>Whitefield and Marathahalli</em> find you the way people in Brookefield already do.</h1>
-    <p class="lead rv">Brookefield and Kundalahalli find you first today. Whitefield and Marathahalli, where seven in ten of the searches happen, don't see you at all.</p>
+    <p class="lead rv"><b>Brookefield and Kundalahalli find you first today.</b> Whitefield and Marathahalli, where seven in ten of the searches happen, don't see you at all.</p>
     <p class="meta rv">Prepared by Glace · Bangalore · December 2026 · Every number here was measured, not estimated</p>
   </div>
 </section>
