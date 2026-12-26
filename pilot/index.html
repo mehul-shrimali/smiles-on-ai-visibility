@@ -338,7 +338,7 @@ h3 { font-family:var(--display); font-weight:500; font-size:clamp(1.2rem,2.2vw,1
     <div class="mapkey rv">
       <span><i class="k-ok"></i>Green: when people in these areas search for a dentist, your clinic shows up</span>
       <span><i class="k-bad"></i>Red: when people in these areas search, your clinic does not show up</span>
-      <span><i class="k-ring" style="border-color:#1d242b"></i>Dotted circle: 6 km from the clinic, an easy drive for a patient</span>
+      <span><i class="k-ring" style="border-color:#1d242b"></i>Lines: straight-line distance from your clinic to the centre of each area. Dotted arc: 6 km, an easy drive</span>
     </div>
   </div>
 </section>
@@ -490,7 +490,7 @@ h3 { font-family:var(--display); font-weight:500; font-size:clamp(1.2rem,2.2vw,1
   if(!window.L) return;
   var clinic=[12.9589632,77.7179459];
   var areas=[
-    {n:"Whitefield",c:[12.9820,77.7470],d:160,ok:false,t:"0 of 32 Maps searches in the top 3"},
+    {n:"Whitefield",c:[12.9830,77.7440],d:160,ok:false,t:"0 of 32 Maps searches in the top 3"},
     {n:"Marathahalli",c:[12.9585,77.6905],d:63,ok:false,t:"0 of 32 Maps searches in the top 3"},
     {n:"Brookefield",c:[12.9760,77.7085],d:24,ok:true,t:"First on 15 of 16 braces and aligner searches"},
     {n:"Kundalahalli",c:[12.9465,77.7230],d:23,ok:true,t:"First on 15 of 16 braces and aligner searches"}
@@ -512,9 +512,14 @@ h3 { font-family:var(--display); font-weight:500; font-size:clamp(1.2rem,2.2vw,1
     });
   }).catch(function(){ areas.forEach(function(a){ var c=a.ok?col.ok:col.bad; L.circle(a.c,{radius:380+Math.sqrt(a.d)*95,color:c,weight:2,fillColor:c,fillOpacity:.27}).addTo(map); }); });
   L.circle(clinic,{radius:6000,color:'#1d242b',weight:1.6,dashArray:'4 7',fill:false,opacity:.8,interactive:false}).addTo(map);
-  L.marker([12.9589632-0.030,77.7179459+6000/(111320*0.9744)-0.004],{icon:L.divIcon({className:'ringlbl',html:'<span>6 km from the clinic</span>',iconSize:[0,0]}),interactive:false}).addTo(map);
+  [{n:"Whitefield",c:[12.9698,77.7500],km:"3.7 km"},{n:"Marathahalli",c:[12.9565,77.7010],km:"1.9 km"}].forEach(function(d){
+    L.polyline([clinic,d.c],{color:'#1d242b',weight:2,opacity:.85,interactive:false}).addTo(map);
+    L.circleMarker(d.c,{radius:4,color:'#1d242b',weight:2,fillColor:'#fff',fillOpacity:1,interactive:false}).addTo(map);
+    var mid=[(clinic[0]+d.c[0])/2,(clinic[1]+d.c[1])/2];
+    L.marker(mid,{icon:L.divIcon({className:'ringlbl',html:'<span>'+d.km+'</span>',iconSize:[0,0]}),interactive:false,zIndexOffset:800}).addTo(map);
+  });
   L.marker(clinic,{icon:L.divIcon({className:'clinicpin',html:'<div class="pin"></div><div class="pt">Smiles On</div>',iconSize:[18,18],iconAnchor:[9,18]}),zIndexOffset:1000}).addTo(map).bindPopup('<b>Smiles On Dental Clinic</b><br>4.9 stars, 713 reviews');
-  map.fitBounds(L.latLngBounds([[12.918,77.672],[13.014,77.786]]),{padding:[4,4]});
+  map.fitBounds(L.latLngBounds([[12.940,77.682],[13.014,77.786]]),{padding:[6,6]});
   var s2=document.getElementById('s2'); new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting) setTimeout(function(){ map.invalidateSize(); },50); }); }).observe(s2);
 })();
 </script>
